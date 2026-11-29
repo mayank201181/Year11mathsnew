@@ -1496,7 +1496,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 3,
         explanation:
-          "Expand each part first: {{5(x^2 - 6x + 9) - (2x^2 + 7x - 4) = 5x^2 - 30x + 45 - 2x^2 - 7x + 4 = 3x^2 - 37x + 49}}. {{3x^2 - 37x + 41}} forgets that subtracting {{-4}} gives {{+4}}, while {{23x^2 - 37x + 49}} squares the {{5}}.",
+          "Expand each part first: {{5(x^2 - 6x + 9) - (2x^2 + 7x - 4) = 5x^2 - 30x + 45 - 2x^2 - 7x + 4 = 3x^2 - 37x + 49}}. {{3x^2 - 37x + 41}} forgets that subtracting {{-4}} gives {{+4}}, while {{23x^2 - 37x + 49}} wrongly uses {{25x^2}} (squaring the {{5}}) for the {{x^2}} term.",
         difficulty: "core",
         guideRef: "expanding-three-brackets",
         hints: [

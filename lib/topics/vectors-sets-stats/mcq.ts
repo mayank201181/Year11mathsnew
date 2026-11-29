@@ -27,7 +27,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{13}}", "{{7}}", "{{17}}", "{{23}}"],
         answerIndex: 2,
         explanation:
-          "By Pythagoras, {{|v| = sqrt((-8)^2 + 15^2) = sqrt(64 + 225) = sqrt(289) = 17}}. {{13}} comes from typing {{-8^2 = -64}} without brackets around {{-8}}, giving {{sqrt(225 - 64)}}.",
+          "By Pythagoras, {{|v| = sqrt((-8)^2 + 15^2) = sqrt(64 + 225) = sqrt(289) = 17}}. {{7}} comes from subtracting {{15 - 8}} and {{23}} from adding {{8 + 15}}: each component must be squared before adding and square-rooting. (Typing {{-8^2 = -64}} gives {{sqrt(161)}}, which is not a whole number.)",
         difficulty: "warmup",
         guideRef: "vector-geometry-proofs",
         hints: ["Use Pythagoras' theorem {{sqrt(x^2 + y^2)}}.", "Remember squaring {{-8}} gives {{+64}}, not {{-64}}."],

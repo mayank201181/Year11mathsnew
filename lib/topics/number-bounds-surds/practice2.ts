@@ -12,7 +12,7 @@ export const morePapers: Paper[] = [
           "A digital scale displays a parcel's mass {{m}} as {{4.60}} kg, **rounded** to 2 decimal places. A second scale **truncates** a parcel's mass {{n}} to 1 decimal place and displays {{4.6}} kg. Write down the error interval for {{m}} and the error interval for {{n}}, and explain why their upper boundaries are different.",
         marks: 2,
         modelAnswer:
-          "For {{m}} rounded to 2 d.p. (unit {{0.01}} kg, half-unit {{0.005}} kg), the error interval is {{4.595 <= m < 4.605}}. For {{n}} truncated to 1 d.p., every digit after the tenths place is chopped off rather than rounded, so any value from {{4.6}} up to (but not including) {{4.7}} truncates to {{4.6}}, giving {{4.6 <= n < 4.7}}.",
+          "For {{m}} rounded to 2 d.p. (unit {{0.01}} kg, half-unit {{0.005}} kg), the error interval is {{4.595 <= m < 4.605}}. For {{n}} truncated to 1 d.p., every digit after the tenths place is chopped off rather than rounded, so any value from {{4.6}} up to (but not including) {{4.7}} truncates to {{4.6}}, giving {{4.6 <= n < 4.7}}. The upper boundaries differ because rounding only allows values up to half a unit ({{0.005}} kg) above the displayed value, whereas truncation allows values up to a whole unit of the last kept place ({{0.1}} kg) above it.",
         markScheme: [
           {
             point: "States correct rounding error interval 4.595 <= m < 4.605 with strict < at upper boundary",
@@ -71,7 +71,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "number-bounds-surds-p3-q03",
         question:
-          "Prove algebraically that the recurring decimal {{0.346666...}} (where only the `6` recurs) can be written as a fraction in its simplest form.",
+          "Prove algebraically that the recurring decimal {{0.346666...}} (where only the `6` recurs) can be written as a fraction, and find this fraction in its simplest form.",
         marks: 3,
         modelAnswer:
           "Let {{x = 0.346666...}}. Multiply by 100 so the recurring tail starts straight after the decimal point: {{100x = 34.6666...}}, and multiply by 1000: {{1000x = 346.6666...}}. Subtracting gives {{1000x - 100x = 900x = 312}}, so {{x = 312 / 900}}. Dividing numerator and denominator by 12 gives {{x = 26 / 75}}.",

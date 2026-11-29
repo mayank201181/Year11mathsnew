@@ -400,7 +400,7 @@ export const practice: TopicPractice = {
             "Points {{A, B, C, D}} lie on a circle with centre {{O}}, with {{C}} on the major arc {{AB}} and {{D}} on the minor arc {{AB}}. Given {{∠OAB = 27°}}, work out {{∠ADB}}, stating a geometric reason for every step.",
           marks: 4,
           modelAnswer:
-            "Since {{OA = OB}} because radii are equal, triangle {{OAB}} is isosceles so {{∠OBA = 27°}} and {{∠AOB = 180° - 54° = 126°}}. Next, {{∠ACB = 126° / 2 = 63°}} because the angle at the centre is twice the angle at the circumference. Finally, {{ABCD}} is a cyclic quadrilateral, and opposite angles of a cyclic quadrilateral sum to {{180°}}, giving {{∠ADB = 180° - 63° = 117°}}.",
+            "Since {{OA = OB}} because radii are equal, triangle {{OAB}} is isosceles so {{∠OBA = 27°}} and {{∠AOB = 180° - 54° = 126°}}. Next, {{∠ACB = 126° / 2 = 63°}} because the angle at the centre is twice the angle at the circumference. Finally, {{ADBC}} is a cyclic quadrilateral, and opposite angles of a cyclic quadrilateral sum to {{180°}}, giving {{∠ADB = 180° - 63° = 117°}}.",
           markScheme: [
             {
               point: "Uses equal radii / isosceles triangle OAB to obtain ∠AOB = 126°",
@@ -424,7 +424,7 @@ export const practice: TopicPractice = {
           guideRef: "circle-theorems-angles",
           hints: [
             "Use {{OA = OB}} (equal radii) to find {{∠AOB}} in isosceles {{△OAB}}.",
-            "Halve {{∠AOB}} for {{∠ACB}}, then use cyclic quadrilateral {{ABCD}} for {{∠ADB}}.",
+            "Halve {{∠AOB}} for {{∠ACB}}, then use cyclic quadrilateral {{ADBC}} for {{∠ADB}}.",
           ],
         },
         {

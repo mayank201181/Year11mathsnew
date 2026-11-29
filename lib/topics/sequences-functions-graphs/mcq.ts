@@ -521,7 +521,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{12}}", "{{15}}", "{{10}}", "{{21}}"],
         answerIndex: 2,
         explanation:
-          "With {{a = 3}} and {{d = 4}}, {{(n/2)(6 + 4(n - 1)) = 210 => n(2n + 1) = 210 => 2n^2 + n - 210 = 0 => (n - 10)(2n + 21) = 0}}. Rejecting {{n = -10.5}} leaves {{n = 10}}. {{21}} comes from forgetting the factor {{2}} on {{2n^2}}.",
+          "With {{a = 3}} and {{d = 4}}, {{(n/2)(6 + 4(n - 1)) = 210 => n(2n + 1) = 210 => 2n^2 + n - 210 = 0 => (n - 10)(2n + 21) = 0}}. Rejecting {{n = -10.5}} leaves {{n = 10}}. {{21}} is the value of the factor {{2n + 1}} when {{n = 10}}, not the number of terms.",
         difficulty: "challenge",
         guideRef: "arithmetic-sequences-series",
         hints: ["Substitute {{a = 3, d = 4, S_n = 210}} into {{S_n = (n/2)(2a + (n - 1)d)}}.", "Simplify {{(n/2)(4n + 2) = n(2n + 1) = 210}}.", "Solve {{2n^2 + n - 210 = 0}} for positive integer {{n}}."],
@@ -533,7 +533,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{4}}", "{{5}}", "{{1}}", "{{2}}"],
         answerIndex: 0,
         explanation:
-          "In an AP, consecutive differences are equal: {{(3k + 2) - (2k - 1) = (6k - 3) - (3k + 2) => k + 3 = 3k - 5 => 2k = 8 => k = 4}} (giving {{7, 14, 21}}). {{k = 1}} comes from writing {{2k - 1 = k + 1}} via a sign error on {{-(-1)}}.",
+          "In an AP, consecutive differences are equal: {{(3k + 2) - (2k - 1) = (6k - 3) - (3k + 2) => k + 3 = 3k - 5 => 2k = 8 => k = 4}} (giving {{7, 14, 21}}). {{k = 1}} fails the check: it gives {{1, 5, 3}}, which is not arithmetic.",
         difficulty: "challenge",
         guideRef: "arithmetic-sequences-series",
         hints: ["In any arithmetic sequence, {{u_2 - u_1 = u_3 - u_2}}.", "Use brackets when subtracting: {{(3k + 2) - (2k - 1) = (6k - 3) - (3k + 2)}}.", "Simplify to {{k + 3 = 3k - 5}} and solve."],
@@ -557,7 +557,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{1 + sqrt(2)}}", "{{2 + sqrt(2)}}", "{{1 + sqrt(3)}}", "{{2}}"],
         answerIndex: 0,
         explanation:
-          "{{fg(x) = 2(x^2 + 4) - 1 = 2x^2 + 7}} and {{gf(x) = (2x - 1)^2 + 4 = 4x^2 - 4x + 5}}. Equating gives {{2x^2 - 4x - 2 = 0 => x^2 - 2x - 1 = 0 => (x - 1)^2 = 2}}, so the positive root is {{1 + sqrt(2)}}. {{2}} comes from expanding {{(2x - 1)^2}} wrongly as {{4x^2 + 1}}.",
+          "{{fg(x) = 2(x^2 + 4) - 1 = 2x^2 + 7}} and {{gf(x) = (2x - 1)^2 + 4 = 4x^2 - 4x + 5}}. Equating gives {{2x^2 - 4x - 2 = 0 => x^2 - 2x - 1 = 0 => (x - 1)^2 = 2}}, so the positive root is {{1 + sqrt(2)}}. {{2}} is not a root: {{2^2 - 2(2) - 1 = -1}}, not {{0}}.",
         difficulty: "challenge",
         guideRef: "composite-inverse-functions",
         hints: ["Form {{fg(x) = 2(x^2 + 4) - 1}} and {{gf(x) = (2x - 1)^2 + 4}} separately.", "Expand {{(2x - 1)^2 = 4x^2 - 4x + 1}} carefully.", "Simplify {{4x^2 - 4x + 5 = 2x^2 + 7}} to {{x^2 - 2x - 1 = 0}} and complete the square."],
@@ -618,7 +618,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{3}}", "{{1.5}}", "{{-6}}", "{{6}}"],
         answerIndex: 0,
         explanation:
-          "Dividing {{a * b^4 = 96}} by {{a * b^1 = 12}} gives {{b^3 = 8 => b = 2}}, so {{a(2) = 12 => a = 6}}. At {{x = -1}}, {{y = 6 * 2^(-1) = 6 * (1/2) = 3}}. {{-6}} mistakes {{2^(-1)}} for {{-2}}.",
+          "Dividing {{a * b^4 = 96}} by {{a * b^1 = 12}} gives {{b^3 = 8 => b = 2}}, so {{a(2) = 12 => a = 6}}. At {{x = -1}}, {{y = 6 * 2^(-1) = 6 * (1/2) = 3}}. {{-6}} mistakes {{2^(-1)}} for {{-1}}.",
         difficulty: "challenge",
         guideRef: "cubic-reciprocal-exponential",
         hints: ["Divide {{ab^4 = 96}} by {{ab = 12}} to eliminate {{a}} and find {{b^3}}.", "Once {{b = 2}}, find {{a}} from {{2a = 12}}.", "Evaluate {{6 * 2^(-1)}} remembering {{2^(-1) = 1/2}}."],
@@ -1127,7 +1127,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{y = 2x - 3}}", "{{y = -4x + 6}}", "{{y = -2x + 3}}", "{{y = -x + 8}}"],
         answerIndex: 2,
         explanation:
-          "First divide {{2x^2 - 2x - 10 = 0}} by {{2}} so the {{x^2}} coefficient matches {{1}}: {{x^2 - x - 5 = 0}}. Subtracting {{2x}} and adding {{3}} to both sides gives {{x^2 - 3x - 2 = -2x + 3}}, so draw {{y = -2x + 3}}. {{y = -4x + 6}} forgets to divide by {{2}}, and {{y = 2x - 3}} reverses the signs.",
+          "First divide {{2x^2 - 2x - 10 = 0}} by {{2}} so the {{x^2}} coefficient matches {{1}}: {{x^2 - x - 5 = 0}}. Subtracting {{2x}} and adding {{3}} to both sides gives {{x^2 - 3x - 2 = -2x + 3}}, so draw {{y = -2x + 3}}. {{y = -4x + 6}} is double the correct line (the halving step was not applied consistently), and {{y = 2x - 3}} reverses the signs.",
         difficulty: "core",
         guideRef: "cubic-reciprocal-exponential",
         hints: ["Divide {{2x^2 - 2x - 10 = 0}} by {{2}} first so it starts with {{x^2}}.", "Rearrange {{x^2 - x - 5 = 0}} until the left-hand side reads {{x^2 - 3x - 2}}."],
@@ -1248,7 +1248,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{-2}}", "{{2}}", "{{-4}}", "{{6}}"],
         answerIndex: 0,
         explanation:
-          "Compute both composites: {{fg(x) = 2(3x - 4) + k = 6x - 8 + k}} and {{gf(x) = 3(2x + k) - 4 = 6x + 3k - 4}}. Equating the constant terms gives {{-8 + k = 3k - 4 => -4 = 2k => k = -2}}. {{-4}} forgets to multiply {{k}} by {{3}} inside {{3(2x + k) - 4}}.",
+          "Compute both composites: {{fg(x) = 2(3x - 4) + k = 6x - 8 + k}} and {{gf(x) = 3(2x + k) - 4 = 6x + 3k - 4}}. Equating the constant terms gives {{-8 + k = 3k - 4 => -4 = 2k => k = -2}}. {{-4}} fails the check: it gives {{fg(x) = 6x - 12}} but {{gf(x) = 6x - 16}}.",
         difficulty: "challenge",
         guideRef: "composite-inverse-functions",
         hints: ["Form {{fg(x) = 2(3x - 4) + k}} and expand it.", "Form {{gf(x) = 3(2x + k) - 4}} and expand it, multiplying {{k}} by {{3}}.", "Set the constant parts equal: {{-8 + k = 3k - 4}}."],
@@ -1285,7 +1285,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{y = -x^2 + 6x - 7}}", "{{y = -x^2 - 6x + 3}}", "{{y = x^2 - 6x + 3}}", "{{y = x^2 + 6x + 3}}"],
         answerIndex: 3,
         explanation:
-          "Reflection in the {{y}}-axis replaces every {{x}} with {{(-x)}}: {{y = (-x)^2 - 6(-x) + 5 = x^2 + 6x + 5}}. Translating {{2}} units down subtracts {{2}}, giving {{y = x^2 + 6x + 3}}. {{y = -x^2 + 6x - 7}} reflects in the {{x}}-axis instead, and {{y = -x^2 - 6x + 3}} wrongly simplifies {{(-x)^2}} as {{-x^2}}.",
+          "Reflection in the {{y}}-axis replaces every {{x}} with {{(-x)}}: {{y = (-x)^2 - 6(-x) + 5 = x^2 + 6x + 5}}. Translating {{2}} units down subtracts {{2}}, giving {{y = x^2 + 6x + 3}}. {{y = -x^2 + 6x - 7}} reflects in the {{x}}-axis instead, and {{y = -x^2 - 6x + 3}} wrongly changes the signs of both the {{x^2}} and {{x}} terms.",
         difficulty: "challenge",
         guideRef: "graph-transformations",
         hints: ["Reflection in the {{y}}-axis gives {{y = f(-x)}} — replace every {{x}} with {{(-x)}} in brackets.", "Simplify {{(-x)^2 = +x^2}} and {{-6(-x) = +6x}} carefully.", "Subtract {{2}} from the constant term for the downward translation."],

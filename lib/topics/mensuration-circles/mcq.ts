@@ -837,7 +837,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{5}}", "{{2}}", "{{1}}", "{{3}}"],
         answerIndex: 3,
         explanation:
-          "Using {{AP * PB = CP * PD}}: {{6(x + 1) = 3(3x - 1) => 6x + 6 = 9x - 3 => 3x = 9 => x = 3}}. {{1}} comes from forgetting to multiply the second term inside each bracket.",
+          "Using {{AP * PB = CP * PD}}: {{6(x + 1) = 3(3x - 1) => 6x + 6 = 9x - 3 => 3x = 9 => x = 3}}. {{1}} comes from wrongly setting {{AP = PD}} ({{x + 1 = 3x - 1}}) instead of equating products.",
         difficulty: "core",
         guideRef: "tangents-alternate-chords",
         hints: [
@@ -870,7 +870,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{1 : 2 : 3}}", "{{2 : 3 : 6}}", "{{1 : 3 : 6}}", "{{1 : 4 : 6}}"],
         answerIndex: 0,
         explanation:
-          "{{V_\"cone\" = (1/3) * pi * r^2 * (2r) = (2/3) * pi * r^3}}, {{V_\"sphere\" = (4/3) * pi * r^3}}, and {{V_\"cylinder\" = pi * r^2 * (2r) = (6/3) * pi * r^3}}. Dividing through by {{(2/3) * pi * r^3}} gives {{1 : 2 : 3}}. {{1 : 4 : 6}} forgets the height of the cone and cylinder is {{2r}}, not {{r}}.",
+          "{{V_\"cone\" = (1/3) * pi * r^2 * (2r) = (2/3) * pi * r^3}}, {{V_\"sphere\" = (4/3) * pi * r^3}}, and {{V_\"cylinder\" = pi * r^2 * (2r) = (6/3) * pi * r^3}}. Dividing through by {{(2/3) * pi * r^3}} gives {{1 : 2 : 3}}. {{1 : 4 : 6}} forgets that the cone's height is {{2r}}, not {{r}}.",
         difficulty: "challenge",
         guideRef: "cones-spheres-frustums",
         hints: [

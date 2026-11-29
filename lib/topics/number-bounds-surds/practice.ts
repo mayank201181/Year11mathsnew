@@ -286,7 +286,7 @@ export const practice: TopicPractice = {
         {
           kind: "written",
           id: "number-bounds-surds-p1-q06",
-          question: "Prove algebraically that the recurring decimal {{0.2636363...}} (where `63` recurs) can be written as a fraction in its simplest form.",
+          question: "Prove algebraically that the recurring decimal {{0.2636363...}} (where `63` recurs) can be written as a fraction, and find this fraction in its simplest form.",
           marks: 3,
           modelAnswer:
             "Let {{x = 0.2636363...}}. Multiply by 10 to shift the non-recurring digit: {{10x = 2.636363...}}, and multiply by 1000: {{1000x = 263.636363...}}. Subtracting gives {{1000x - 10x = 990x = 261}}, so {{x = 261 / 990}}. Dividing numerator and denominator by 9 gives {{x = 29 / 110}}.",

@@ -487,7 +487,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "trigonometry-3d-p2-q04",
-          question: "A right-angled triangular prism (wedge) has a horizontal rectangular base {{ABCD}} with {{AB = 10}} cm and {{BC = 7}} cm, and vertical rectangle {{CDFE}} of height {{6}} cm along {{CD}} ({{7}} cm). Calculate the angle between space diagonal {{AF}} and the horizontal base {{ABCD}}, in degrees correct to 1 decimal place.",
+          question: "A right-angled triangular prism (wedge) has a horizontal rectangular base {{ABCD}} with {{AB = 10}} cm and {{BC = 7}} cm, and vertical rectangle {{BCFE}} of height {{6}} cm along {{BC}} ({{7}} cm), with {{F}} directly above {{C}}. Calculate the angle between space diagonal {{AF}} and the horizontal base {{ABCD}}, in degrees correct to 1 decimal place.",
           answer: { type: "number", value: 26.2, tolerance: 0.1, display: "26.2°" },
           traps: [
             { spec: { type: "number", value: 31.0, tolerance: 0.15 }, feedback: "Drop from {{F}} vertically to {{C}} on the base: the horizontal shadow is diagonal {{AC = sqrt(149)}} cm, not {{10}} cm!" },
@@ -672,7 +672,7 @@ export const practice: TopicPractice = {
           markScheme: [
             { point: "Uses parallel North lines / back-bearing 220° to deduce interior angle ABC = 70°", keywords: ["220", "70"] },
             { point: "Applies Cosine Rule to obtain AC = 13.0 km (13.04 km)", keywords: ["169.9", "170", "13.0", "13.04"] },
-            { point: "Applies Sine (or Cosine) Rule to find angle BAC ≈ 69.6°", keywords: ["69.6", "69.5", "70°"] },
+            { point: "Applies Sine (or Cosine) Rule to find angle BAC ≈ 69.6°", keywords: ["69.6", "69.5", "69.56"] },
             { point: "Adds 040° + 69.6° to give bearing 110° (accept 109.6°)", keywords: ["110", "109.6"] },
           ],
           commonError: "Reporting {{angle BAC = 70°}} as the bearing without adding the initial {{040°}} clockwise from North at {{A}}.",

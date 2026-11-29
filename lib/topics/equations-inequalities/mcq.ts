@@ -285,7 +285,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = 11/5}} only", "{{x = 2}} or {{x = -1}}", "{{x = -3/5}} only", "{{x = -11/5}} only"],
         answerIndex: 3,
         explanation:
-          "Multiply every term by {{(x - 2)(x + 1)}}: {{7(x + 1) + 2x(x - 2) = 2(x - 2)(x + 1) => 7x + 7 + 2x^2 - 4x = 2x^2 - 2x - 4}}. The {{2x^2}} terms cancel, leaving {{3x + 7 = -2x - 4 => 5x = -11 => x = -11/5}} (not excluded). {{-3/5}} comes from forgetting to multiply the RHS {{2}} by {{(x - 2)(x + 1)}}.",
+          "Multiply every term by {{(x - 2)(x + 1)}}: {{7(x + 1) + 2x(x - 2) = 2(x - 2)(x + 1) => 7x + 7 + 2x^2 - 4x = 2x^2 - 2x - 4}}. The {{2x^2}} terms cancel, leaving {{3x + 7 = -2x - 4 => 5x = -11 => x = -11/5}} (not excluded). {{-3/5}} comes from a sign slip in the constant term, writing {{3x + 7 = -2x + 4}} instead of {{3x + 7 = -2x - 4}}.",
         difficulty: "core",
         guideRef: "algebraic-fraction-equations",
         hints: ["Multiply every term on both sides by {{(x - 2)(x + 1)}}.", "Notice {{2x^2}} cancels on both sides!"],
@@ -924,7 +924,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = 6, y = -0.5}}", "{{x = 3.5, y = 4.25}}", "{{x = 7, y = -1}}", "{{x = 6, y = 0.5}}"],
         answerIndex: 3,
         explanation:
-          "Because {{+2y}} and {{-2y}} have opposite signs, add the equations: {{4x = 24 => x = 6}}. Substitute into {{x - 2y = 5}}: {{6 - 2y = 5 => 2y = 1 => y = 0.5}}. {{x = 6, y = -0.5}} drops a minus sign when rearranging {{6 - 2y = 5}}, while {{x = 7, y = -1}} subtracts instead of adding.",
+          "Because {{+2y}} and {{-2y}} have opposite signs, add the equations: {{4x = 24 => x = 6}}. Substitute into {{x - 2y = 5}}: {{6 - 2y = 5 => 2y = 1 => y = 0.5}}. {{x = 6, y = -0.5}} drops a minus sign when rearranging {{6 - 2y = 5}}, while {{x = 7, y = -1}} satisfies only the first equation ({{7 - 2(-1) = 9 != 5}}).",
         difficulty: "warmup",
         guideRef: "linear-simultaneous",
         hints: ["Different Signs Add: add the two equations to eliminate {{2y}} immediately!"],
@@ -1443,7 +1443,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{6}} hours", "{{12}} hours", "{{8}} hours", "{{5}} hours"],
         answerIndex: 0,
         explanation:
-          "Add fill rates (fraction of tank per hour): {{1/t + 1/(t + 6) = 1/4}}. Multiply by {{4t(t + 6)}}: {{4(t + 6) + 4t = t(t + 6) => t^2 - 2t - 24 = 0 => (t - 6)(t + 4) = 0}}. Since {{t > 0}}, {{t = 6}} hours. {{12}} hours is the slower pipe's time {{t + 6}}, while {{5}} hours wrongly averages times instead of adding rates.",
+          "Add fill rates (fraction of tank per hour): {{1/t + 1/(t + 6) = 1/4}}. Multiply by {{4t(t + 6)}}: {{4(t + 6) + 4t = t(t + 6) => t^2 - 2t - 24 = 0 => (t - 6)(t + 4) = 0}}. Since {{t > 0}}, {{t = 6}} hours. {{12}} hours is the slower pipe's time {{t + 6}}, while {{5}} hours fails the check {{1/5 + 1/11 = 16/55 != 1/4}}.",
         difficulty: "challenge",
         guideRef: "algebraic-fraction-equations",
         hints: [

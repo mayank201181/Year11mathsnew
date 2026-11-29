@@ -440,7 +440,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{36}} m/s", "{{21}} m/s", "{{1}} m/s", "{{18}} m/s"],
         answerIndex: 1,
         explanation:
-          "Velocity is {{v = ds/dt = 18 + 6t - 3t^2}}. Maximum **velocity** occurs when {{dv/dt = a = 0}}: {{6 - 6t = 0 => t = 1}} s (with {{(d^2 v)/(dt^2) = -6 < 0}}). At {{t = 1}}, {{v = 18 + 6 - 3 = 21}} m/s. {{36}} comes from finding maximum displacement ({{v = 0}} at {{t = 3}}) instead!",
+          "Velocity is {{v = ds/dt = 18 + 6t - 3t^2}}. Maximum **velocity** occurs when {{dv/dt = a = 0}}: {{6 - 6t = 0 => t = 1}} s (with {{(d^2 v)/(dt^2) = -6 < 0}}). At {{t = 1}}, {{v = 18 + 6 - 3 = 21}} m/s. {{18}} m/s is only the initial velocity {{v(0)}}; setting {{v = 0}} (at {{t = 3}}) finds the time of maximum displacement, not maximum velocity.",
         difficulty: "core",
         guideRef: "kinematics-calculus",
         hints: [
@@ -601,7 +601,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{64}} cm²", "{{32}} cm²", "{{4}} cm²", "{{48}} cm²"],
         answerIndex: 3,
         explanation:
-          "From {{x^2 h = 32}}, we get {{h = 32/x^2}}. Since the box is open-topped, {{A = x^2 + 4xh = x^2 + 128/x}}. Setting {{dA/dx = 2x - 128/x^2 = 0}} gives {{x^3 = 64 => x = 4}} cm (with {{(d^2 A)/(dx^2) = 2 + 256/x^3 > 0}}). Minimum area is {{4^2 + 128/4 = 16 + 32 = 48}} cm². {{64}} cm² mistakenly adds a top lid.",
+          "From {{x^2 h = 32}}, we get {{h = 32/x^2}}. Since the box is open-topped, {{A = x^2 + 4xh = x^2 + 128/x}}. Setting {{dA/dx = 2x - 128/x^2 = 0}} gives {{x^3 = 64 => x = 4}} cm (with {{(d^2 A)/(dx^2) = 2 + 256/x^3 > 0}}). Minimum area is {{4^2 + 128/4 = 16 + 32 = 48}} cm². {{64}} cm² adds a lid's area ({{16}} cm²) on top of the correct {{x = 4}} answer.",
         difficulty: "core",
         guideRef: "stationary-points-optimisation",
         hints: [
@@ -972,7 +972,7 @@ export const mcqPapers: Paper[] = [
         options: ["£{{60}}", "£{{72}}", "£{{48}}", "£{{96}}"],
         answerIndex: 1,
         explanation:
-          "From {{x^2 h = 4}}, we have {{h = 4/x^2}}. Base plus lid area is {{2x^2}} (cost £{{6x^2}}), and four sides have area {{4xh}} (cost £{{24xh = 96/x}}). Total cost {{C = 6x^2 + 96/x}}. Setting {{dC/dx = 12x - 96/x^2 = 0}} gives {{x^3 = 8 => x = 2}} m (with {{(d^2 C)/(dx^2) = 12 + 192/x^3 > 0}}), so min cost {{= 6(4) + 96/2 = 24 + 48 = }}£{{72}}. £{{60}} forgets to include the lid.",
+          "From {{x^2 h = 4}}, we have {{h = 4/x^2}}. Base plus lid area is {{2x^2}} (cost £{{6x^2}}), and four sides have area {{4xh}} (cost £{{24xh = 96/x}}). Total cost {{C = 6x^2 + 96/x}}. Setting {{dC/dx = 12x - 96/x^2 = 0}} gives {{x^3 = 8 => x = 2}} m (with {{(d^2 C)/(dx^2) = 12 + 192/x^3 > 0}}), so min cost {{= 6(4) + 96/2 = 24 + 48 = }}£{{72}}. £{{60}} leaves out the lid's cost (£{{12}}) at {{x = 2}}.",
         difficulty: "challenge",
         guideRef: "stationary-points-optimisation",
         hints: [

@@ -674,7 +674,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{63/99}}", "{{211/330}}", "{{71/110}}", "{{64/99}}"],
         answerIndex: 1,
         explanation:
-          "{{0.272727... = 27/99 = 3/11}} and {{0.366666... = (36 - 3)/90 = 33/90 = 11/30}}. Adding over common denominator {{330}} gives {{(90 + 121)/330 = 211/330}}. {{64/99}} treats the second number as {{0.363636...}} instead of {{0.366666...}}.",
+          "{{0.272727... = 27/99 = 3/11}} and {{0.366666... = (36 - 3)/90 = 33/90 = 11/30}}. Adding over common denominator {{330}} gives {{(90 + 121)/330 = 211/330}}. {{63/99}} treats the second number as {{0.363636...}} instead of {{0.366666...}}.",
         difficulty: "challenge",
         guideRef: "standard-form-recurring",
         hints: [
