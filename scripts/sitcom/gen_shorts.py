@@ -28,6 +28,12 @@ WHO_NAMES = {
     "cashier": "Kai",
 }
 
+# Clip end times fixed by hand so a short never stops on an uncorrected wrong method.
+END_OVERRIDES = {
+    "sequences-functions-graphs-s4": 137.0,  # stop after the S12 = 258 answer, before Dad's wrong fg(3) method
+    "mensuration-circles-s1": 70.2,  # run on to the 3 pi r^2 = 48 pi correction
+}
+
 ns = {}
 exec(open(os.path.join(HERE, "common.py")).read(), ns)
 
@@ -68,6 +74,7 @@ for num, topic, short_label, ep_title in ns["SEASON"]:
     for idx, (ctitle, csum, w0, w1) in enumerate(windows, start=1):
         w0 = round(max(0.0, w0), 1)
         w1 = round(min(dur, max(w0 + 20.0, w1)), 1)
+        w1 = END_OVERRIDES.get(f"{topic}-s{idx}", w1)
         caps = [
             dict(t=round(ct - w0, 2), who=cwho, text=ctext)
             for (ct, cwho, ctext) in all_caps
