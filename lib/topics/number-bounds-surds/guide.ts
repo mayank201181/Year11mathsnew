@@ -25,14 +25,14 @@ export const guide: TopicGuide = {
       diagramCaption: "Rounding centres the interval around 4.7; truncating starts at 4.7 and stretches a full tenth forward.",
       workedExamples: [
         {
-          title: "Bounds in subtraction and division + suitable accuracy",
+          title: "Bounds in division + suitable accuracy",
           problem:
             "Given {{p = 84.6}} (correct to 1 d.p.) and {{q = 12.4}} (correct to 1 d.p.), find the upper and lower bounds of {{w = p / q}}, and hence give {{w}} to a suitable degree of accuracy.",
           steps: [
             "Write individual bounds first (this earns the first M1 mark!): {{84.55 <= p < 84.65}} and {{12.35 <= q < 12.45}}.",
             "Upper bound of {{p / q}} uses {{UB(p) / LB(q)}}: {{UB(w) = 84.65 / 12.35 = 6.85425...}}",
             "Lower bound of {{p / q}} uses {{LB(p) / UB(q)}}: {{LB(w) = 84.55 / 12.45 = 6.79116...}}",
-            "Compare roundings: to 2 s.f., {{UB = 6.9}} and {{LB = 6.8}} (disagree). To 1 s.f., both {{6.854...}} and {{6.791...}} round to {{7}} (Wait — check 1 d.p.: 6.9 vs 6.8; check integer/1 s.f.: both round to 7!).",
+            "Compare roundings: to 2 s.f., {{UB = 6.9}} and {{LB = 6.8}} (disagree). To 1 s.f., both {{6.854...}} and {{6.791...}} round to {{7}} (agree).",
           ],
           answer: "{{w = 7}} (to 1 s.f., as both UB and LB round to 7)",
           yourTurn: {

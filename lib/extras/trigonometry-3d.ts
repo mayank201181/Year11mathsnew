@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "How did nineteenth-century surveyors measure the exact height of Mount Everest down to a few feet without anyone climbing within miles of its summit? By chaining 3D elevation angles and the Sine Rule across 150 miles of Indian plains!",
   didYouKnow: [
-    "In 1852, Radhanath Sikdar of the Great Trigonometrical Survey of India computed Peak XV's height as 29,002 ft (just 26 ft off modern GPS!) purely from Sine Rule triangles and atmospheric refraction corrections.",
+    "In 1852, Radhanath Sikdar of the Great Trigonometrical Survey of India computed Peak XV's height as 29,002 ft (within about 30 ft of the modern figure of roughly 29,032 ft!) purely from Sine Rule triangles and atmospheric refraction corrections.",
     "The word 'sine' comes from a medieval Latin mistranslation: Sanskrit *jya-ardha* ('half-chord') was transliterated into Arabic *jiba*, misread as *jayb* ('bay' or 'fold'), and translated into Latin *sinus*!",
     "Aviation runways are numbered by dropping the last digit of their three-figure magnetic bearing: Runway 09 points due East (090°) and its opposite end is Runway 27 (270° = 090° + 180°).",
     "Every pure note played on a tuning fork is a physical graph of y = A sin(360 f t) — concert A4 oscillates 440 full 360° cycles every single second.",

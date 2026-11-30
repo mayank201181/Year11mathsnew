@@ -4,7 +4,7 @@ export const extras: TopicExtras = {
   hook:
     "How can a radar gun clock a Formula 1 car at 312 km/h in a single instant when speed is 'distance divided by time' and zero time has elapsed? Differentiation solves Zeno's 2,400-year-old paradox of motion.",
   didYouKnow: [
-    "Isaac Newton (in Cambridge during the 1665 plague) and Gottfried Wilhelm Leibniz (in Germany) invented calculus independently — we still use Leibniz's fraction-like notation dy/dx because it reminds us of rise δy over run δx!",
+    "Isaac Newton (at home in Woolsthorpe while Cambridge was closed by the 1665 plague) and Gottfried Wilhelm Leibniz (in Germany) invented calculus independently — we still use Leibniz's fraction-like notation dy/dx because it reminds us of rise δy over run δx!",
     "Honeycomb cells and beverage cans are natural and industrial calculus optimisation problems: minimising surface area for a fixed volume occurs where dA/dr = 0.",
     "At the exact apex of a basketball's arc, its vertical velocity ds/dt is zero for a single instant, yet gravity still pulls down with acceleration dv/dt = −9.8 m/s² — if acceleration were also zero, the ball would hover in mid-air forever!",
     "In physics, differentiating acceleration a(t) one more time gives da/dt, officially called **jerk** — rollercoaster engineers cap jerk so riders aren't thrown sideways entering a loop.",
@@ -15,9 +15,9 @@ export const extras: TopicExtras = {
       emoji: "📦",
       materials: ["Two A4 sheets of paper (roughly 30 cm × 21 cm)", "Ruler", "Scissors", " sticky tape"],
       steps: [
-        "Use calculus first: write V(x) = x(30 − 2x)(21 − 2x) = 4x³ − 102x² + 630x and solve dV/dx = 12x² − 204x + 630 = 0 to predict the optimal corner square size x ≈ 4.0 cm.",
+        "Use calculus first: write V(x) = x(30 − 2x)(21 − 2x) = 4x³ − 102x² + 630x and solve dV/dx = 12x² − 204x + 630 = 0 to predict the optimal corner square size x ≈ 4.1 cm.",
         "From Sheet 1, cut 4 cm × 4 cm squares from all four corners and tape up the walls; from Sheet 2, cut 7 cm × 7 cm squares.",
-        "Measure length × width × height of both trays (4 cm gives ~1,128 cm³ vs 7 cm giving ~784 cm³) — your derivative nailed the peak!",
+        "Measure length × width × height of both trays (4 cm gives ~1,144 cm³ vs 7 cm giving ~784 cm³) — your derivative nailed the peak!",
       ],
       maths:
         "Cutting tiny x makes a wide but paper-thin tray (V → 0); cutting huge x makes a tall but narrow tray (V → 0). By Rolle's Theorem, a smooth peak with dV/dx = 0 must sit strictly in between.",

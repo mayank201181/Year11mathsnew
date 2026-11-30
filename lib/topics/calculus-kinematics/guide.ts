@@ -90,7 +90,7 @@ export const guide: TopicGuide = {
           answer: "{{(3, -3)}} and {{(-1, 13)}}",
         },
         {
-          title: "Equation of a normal in integer form",
+          title: "Equation of a normal in the form y = mx + c",
           problem: "Find the equation of the normal to {{y = x^2 - 6x + 11}} at the point where {{x = 4}}, giving your answer in the form {{y = mx + c}}.",
           steps: [
             "Find {{y_1}} from the curve: {{y = 4^2 - 6(4) + 11 = 16 - 24 + 11 = 3}}, so the point is {{(4, 3)}}.",

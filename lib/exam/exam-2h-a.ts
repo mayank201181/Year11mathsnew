@@ -257,7 +257,7 @@ export const paper: ExamPaper = {
       options: ["{{160}}", "{{80}}", "{{65}}", "{{320}}"],
       answerIndex: 0,
       explanation:
-        "Substituting {{(0, 5)}} gives {{5 = k * a^0 = k}}. Then {{(3, 40)}} gives {{40 = 5 * a^3 => a^3 = 8 => a = 2}}. When {{x = 5}}, {{y = 5 * 2^5 = 5 * 32 = 160}}. ({{65}} treats the curve as linear; {{320}} uses {{x = 6}}.)",
+        "Substituting {{(0, 5)}} gives {{5 = k * a^0 = k}}. Then {{(3, 40)}} gives {{40 = 5 * a^3 => a^3 = 8 => a = 2}}. When {{x = 5}}, {{y = 5 * 2^5 = 5 * 32 = 160}}. ({{80}} uses {{x = 4}}; {{320}} uses {{x = 6}}.)",
       hints: ["Use {{a^0 = 1}} at {{(0, 5)}} to find {{k}} immediately.", "Substitute {{(3, 40)}} to solve {{5 * a^3 = 40}} for {{a}}."],
     },
     {

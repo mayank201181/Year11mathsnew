@@ -443,7 +443,7 @@ export const guide: TopicGuide = {
     mnemonics: [
       {
         topic: "Graph transformations: Inside vs Outside",
-        device: "IVO & IHO — Inside Horizontal Opposite, Outside Vertical Obeys",
+        device: "IHO & OVO — Inside Horizontal Opposite, Outside Vertical Obeys",
         explanation:
           "Anything **Inside** {{f(...)}} affects **Horizontal ({{x}})** in the **Opposite** way ({{+a}} goes left, {{*k}} divides by {{k}}). Anything **Outside** affects **Vertical ({{y}})** and **Obeys** the sign.",
       },

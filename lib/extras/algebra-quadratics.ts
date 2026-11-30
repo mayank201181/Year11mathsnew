@@ -50,6 +50,6 @@ export const extras: TopicExtras = {
   history: {
     title: "From Rhetorical Words in Baghdad to Viète's Symbolic Revolution",
     story:
-      "When al-Khwarizmi wrote *The Compendious Book on Calculation by Completion and Balancing* in Baghdad around 820 CE, symbols like x², + and = did not exist anywhere on Earth. Every equation was written in full Arabic prose — 'a square and ten roots are equal to thirty-nine dirhams' — and justified by slicing and rearranging geometric squares. Seven centuries later, French lawyer-cryptographer François Viète (1591) took the decisive leap of using letters not only for unknowns, but for general coefficients too. That single breakthrough turned one-off arithmetic recipes into universal algebraic proofs that hold for infinitely many numbers at once.",
+      "When al-Khwarizmi wrote *The Compendious Book on Calculation by Completion and Balancing* in Baghdad around 820 CE, symbols like x², + and = did not exist anywhere on Earth. Every equation was written in full Arabic prose — 'a square and ten roots are equal to thirty-nine dirhams' — and justified by slicing and rearranging geometric squares. Nearly eight centuries later, French lawyer-cryptographer François Viète (1591) took the decisive leap of using letters not only for unknowns, but for general coefficients too. That single breakthrough turned one-off arithmetic recipes into universal algebraic proofs that hold for infinitely many numbers at once.",
   },
 };

@@ -254,7 +254,7 @@ export const paper: ExamPaper = {
         { point: "Interprets the median IN CONTEXT (e.g. on average Office B commutes are longer / Office A commutes are shorter)", keywords: ["on average", "longer", "shorter", "quicker"] },
         { point: "Interprets the IQR IN CONTEXT (e.g. Office A commute times are more consistent / less varied / less spread out)", keywords: ["consistent", "varied", "spread", "variation"] },
       ],
-      commonError: "Writing 'Office B has a higher median and higher IQR' with zero real-world context ('on average longer' / 'more consistent') — scores 0 in Edexcel 4MA1!",
+      commonError: "Writing 'Office B has a higher median and higher IQR' with zero real-world context ('on average longer' / 'more consistent') — loses the in-context marks in Edexcel 4MA1!",
       hints: [
         "Always pair one comparison of **average** (median) with one comparison of **spread/consistency** (IQR).",
         "Translate median into 'on average, commute times are longer/shorter...'.",
@@ -277,7 +277,7 @@ export const paper: ExamPaper = {
       traps: [
         { spec: { type: "number", value: 19.4, tolerance: 0.1 }, feedback: "19.4° is the angle of the space diagonal CE — for the angle between TWO PLANES, measure perpendicular to their line of intersection BC!" },
       ],
-      commonError: "Using the space diagonal AC = 17 cm instead of taking lines AB and EB perpendicular to the intersection edge BC.",
+      commonError: "Using the base diagonal AC = 17 cm instead of taking lines AB and EB perpendicular to the intersection edge BC.",
       hints: ["To find the angle between two planes, pick two lines perpendicular to their shared edge {{BC}}.", "Look at the vertical end triangle {{ABE}} where {{AB = 8}} cm and {{AE = 6}} cm."],
     },
     {
