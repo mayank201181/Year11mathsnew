@@ -22,6 +22,7 @@ import { emptyProgress, mergeProgress, normalizeProgress, progressDelta, samePro
 import { createProgressSaveQueue, withProgressTimeout, type ProgressSaveSnapshot } from "./progressSaveQueue";
 import { DRILL_STAR_CAP, nextSrs, skillLevel, slipKey, starsFor, updateSkill } from "./learning";
 import { todayISO } from "./dates";
+import { readVisitorName, subscribeVisitorName } from "./visitor";
 
 export type Status = "loading" | "anon" | "no-profile" | "ready" | "load-error";
 export type Mode = "cloud" | "guest";
@@ -32,7 +33,9 @@ const IDLE_MS = 120000;
 const INPUT_EVENTS = ["pointerdown", "keydown", "touchstart", "wheel", "scroll"] as const;
 /** Browsers cap request bodies that may outlive the page (keepalive) at 64 KiB. */
 const KEEPALIVE_MAX = 60000;
-const GUEST_PROFILE: Profile = { id: "guest", name: "Vanishree", avatar: "🌟", createdAt: 0 };
+const GUEST_PROFILE: Profile = { id: "guest", name: "Guest", avatar: "🌟", createdAt: 0 };
+/** The on-device learner, named after the visitor (lib/visitor). Progress is keyed by the id, never the name. */
+const guestProfile = (): Profile => ({ ...GUEST_PROFILE, name: readVisitorName() ?? GUEST_PROFILE.name });
 
 const k = {
   cache: (acc: string, pid: string) => `y11maths.cache.${acc}.${pid}`,
@@ -321,7 +324,20 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }, []);
 
   // ---------------------------------------------------------------- loading
-  const loadGuest = useCallback(() => {
+  // The guest learner carries the visitor's first name; follow it when it is given or changed.
+    useEffect(
+      () =>
+        subscribeVisitorName(() => {
+          setActiveProfile((cur) => {
+            if (!cur || cur.id !== GUEST_PROFILE.id || modeRef.current !== "guest") return cur;
+            const next = guestProfile();
+            return next.name === cur.name ? cur : next;
+          });
+        }),
+      [],
+    );
+
+    const loadGuest = useCallback(() => {
     ++loadVersion.current;
     let doc: ProgressDoc | null = null;
     const raw = lsGet(k.guest) ?? lsGet(k.legacyProgress("guest"));
@@ -336,7 +352,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     doc = { ...doc, analytics: pushLog({ ...doc, analytics: { ...doc.analytics, sessionCount: doc.analytics.sessionCount + 1 } }, "start") };
     setMode("guest");
     setAccount(null);
-    setActiveProfile(GUEST_PROFILE);
+    setActiveProfile(guestProfile());
     setData(doc);
     lsSet(k.mode, "guest");
     canSaveRef.current = true;
@@ -416,7 +432,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     [loadProfile],
   );
 
-  // Boots immediately into Vanishree's local guest storage (zero network wait), then checks optional cloud session in background.
+  // Boots immediately into the visitor's local guest storage (zero network wait), then checks optional cloud session in background.
   const bootstrap = useCallback(async () => {
     loadGuest();
     const r = await callJson("/api/auth/me", "GET");
@@ -565,7 +581,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setActiveProfile(null);
     setData(emptyProgress());
     lsDel(k.mode);
-    // Zero-login: signing out drops straight back into Vanishree's on-device progress.
+    // Zero-login: signing out drops straight back into the visitor's on-device progress.
     loadGuest();
   }, [getSaver, loadGuest]);
 

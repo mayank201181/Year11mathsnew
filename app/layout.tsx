@@ -9,7 +9,7 @@ const nunito = Nunito({ subsets: ["latin"], variable: "--font-nunito", display: 
 
 export const metadata: Metadata = {
   title: { default: "Year 11 IGCSE Maths (4MA1 Higher)", template: "%s · IGCSE Maths 4MA1 Higher" },
-  description: "Pearson Edexcel IGCSE Mathematics Higher (4MA1) study guide, exam traps vault, interactive explorables, adaptive drills, 60s sprints, mock papers & narrated sitcoms — built for Vanishree.",
+  description: "Pearson Edexcel IGCSE Mathematics Higher (4MA1) study guide, exam traps vault, interactive explorables, adaptive drills, 60s sprints, mock papers & narrated sitcoms.",
   applicationName: "IGCSE Maths 4MA1",
   appleWebApp: { capable: true, statusBarStyle: "default", title: "IGCSE Maths 4MA1" },
   formatDetection: { telephone: false },

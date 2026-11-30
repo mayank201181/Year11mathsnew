@@ -387,7 +387,7 @@ export function HomeDashboard({ summaries }: { summaries: TopicSummary[] }) {
   // ---- focus topics ----
   const focusList = focusTopics.map((id) => byId.get(id)).filter((s): s is TopicSummary => !!s?.ready);
 
-  const name = activeProfile?.name ?? "Vanishree";
+  const name = activeProfile?.name ?? "there";
   const avatar = activeProfile?.avatar ?? "🌟";
   const showGuestNote = mode === "guest" && accountsAvailable && !guestNoteHidden;
 

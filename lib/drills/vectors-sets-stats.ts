@@ -310,7 +310,7 @@ export const drills: Drill[] = [
         const rowTrap = roundTo(sumFx / 3, 1);
         return {
           prompt: `Heights {{h}} (cm) of **${total}** seedlings: {{0 < h <= 10}} ({{f = ${f1}}}), {{10 < h <= 20}} ({{f = ${f2}}}), {{20 < h <= 40}} ({{f = ${f3}}}). Calculate an estimate for the **mean** height.`,
-          answer: { type: "number", value: mean },
+          answer: { type: "number", value: mean, tolerance: 0.051 },
           solution: [
             `Class midpoints are {{5}}, {{15}}, and {{30}} (note the third class has width 20).`,
             `{{sum(f * x) = ${f1}(5) + ${f2}(15) + ${f3}(30) = ${f1 * 5} + ${f2 * 15} + ${f3 * 30} = ${sumFx}}}.`,
@@ -333,7 +333,7 @@ export const drills: Drill[] = [
         const upperTrap = clean((f1 * 10 + f2 * 20 + f3 * 40 + f4 * 60) / total);
         return {
           prompt: `Times {{t}} (mins) for **${total}** cyclists: {{0 < t <= 10}} ({{f = ${f1}}}), {{10 < t <= 20}} ({{f = ${f2}}}), {{20 < t <= 40}} ({{f = ${f3}}}), {{40 < t <= 60}} ({{f = ${f4}}}). Work out an estimate for the **mean** time.`,
-          answer: { type: "number", value: mean },
+          answer: { type: "number", value: mean, tolerance: 0.051 },
           solution: [
             `Midpoints are {{5}}, {{15}}, {{30}}, and {{50}}.`,
             `{{sum(f * x) = ${f1 * 5} + ${f2 * 15} + ${f3 * 30} + ${f4 * 50} = ${sumFx}}}.`,

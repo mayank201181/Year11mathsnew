@@ -2,11 +2,13 @@
 // Welcome screen: sign in, create a family account, or practise as a guest.
 import { useState } from "react";
 import { useStore } from "@/lib/store";
+import { useVisitorName } from "./NameGate";
 
 type Tab = "welcome" | "login" | "signup";
 
 export function AuthGate() {
   const { login, signup, startGuest, accountsAvailable, aiAvailable } = useStore();
+  const who = useVisitorName();
   const [tab, setTab] = useState<Tab>("welcome");
   const [name, setName] = useState("");
   const [password, setPassword] = useState("");
@@ -36,7 +38,7 @@ export function AuthGate() {
       {tab === "welcome" ? (
         <div className="mt-8 space-y-3">
           <button type="button" className="btn btn-primary w-full text-lg" onClick={startGuest}>
-            Continue as Vanishree (saved on this device)
+            {who ? `Continue as ${who} (saved on this device)` : "Continue (saved on this device)"}
           </button>
           {accountsAvailable ? (
             <>

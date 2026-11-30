@@ -149,7 +149,7 @@ export function ProgressView({ summaries }: { summaries: TopicSummary[] }) {
   return (
     <div className="space-y-6">
       <header>
-        <h1 className="text-2xl font-black sm:text-3xl">{name ? `${name}'s progress` : `${activeProfile?.name ?? "Vanishree"}'s progress`}</h1>
+        <h1 className="text-2xl font-black sm:text-3xl">{name ? `${name}'s progress` : "Your progress"}</h1>
         <p className="mt-1 text-ink-2">Everything you&apos;ve mastered across Pearson Edexcel IGCSE Maths Higher (4MA1).</p>
       </header>
 
