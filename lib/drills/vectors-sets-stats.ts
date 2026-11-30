@@ -169,7 +169,7 @@ export const drills: Drill[] = [
       const c1 = rng.pick([2, 3, 4]);
       const d1 = rng.int(1, 8);
       const c2 = rng.pick([1, 2, 3]);
-      const d2 = rng.int(1, 7);
+      const d2 = rng.int(1, Math.min(7, c2 * x - 1));
       const out = rng.int(2, 12);
       const aOnly = c1 * x + d1;
       const bOnly = c2 * x - d2;
@@ -180,7 +180,7 @@ export const drills: Drill[] = [
         answer: { type: "number", value: nA },
         solution: [
           `Sum all four disjoint regions: {{(${c1}x + ${d1}) + x + (${c2 === 1 ? "x" : `${c2}x`} - ${d2}) + ${out} = ${total}}}.`,
-          `Simplify: {{${c1 + 1 + c2}x + ${d1 - d2 + out} = ${total} => ${c1 + 1 + c2}x = ${total - (d1 - d2 + out)} => x = ${x}}}.`,
+          `Simplify: {{${c1 + 1 + c2}x${d1 - d2 + out === 0 ? "" : d1 - d2 + out > 0 ? ` + ${d1 - d2 + out}` : ` - ${d2 - d1 - out}`} = ${total} => ${c1 + 1 + c2}x = ${total - (d1 - d2 + out)} => x = ${x}}}.`,
           `{{n(A) = (${c1}(${x}) + ${d1}) + ${x} = ${aOnly} + ${x} = ${nA}}}.`,
         ],
         hint: "Sum all four regions equal to n(ξ) to find x, then remember n(A) includes BOTH 'A only' AND x!",
@@ -306,7 +306,7 @@ export const drills: Drill[] = [
         const f2 = rng.int(4, Math.floor(total * 0.45));
         const f3 = total - f1 - f2;
         const sumFx = f1 * 5 + f2 * 15 + f3 * 30;
-        const mean = roundTo(sumFx / total, 2);
+        const mean = clean(sumFx / total);
         const rowTrap = roundTo(sumFx / 3, 1);
         return {
           prompt: `Heights {{h}} (cm) of **${total}** seedlings: {{0 < h <= 10}} ({{f = ${f1}}}), {{10 < h <= 20}} ({{f = ${f2}}}), {{20 < h <= 40}} ({{f = ${f3}}}). Calculate an estimate for the **mean** height.`,

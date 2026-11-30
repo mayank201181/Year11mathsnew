@@ -285,7 +285,7 @@ export const drills: Drill[] = [
             answer: { type: "fraction", n: 1, d: powered, simplest: true },
             solution: [
               `Negative index gives the reciprocal: {{1 / ${base}^(${m}/${n})}}.`,
-              `Take the ${n === 2 ? "square" : n === 3 ? "cube" : "4th"} root of {{${base}}} to get {{${r}}}, then raise to power {{${m}}}: {{1 / ${powered}}}.`,
+              `Take the ${n === 2 ? "square" : n === 3 ? "cube" : n === 4 ? "4th" : "5th"} root of {{${base}}} to get {{${r}}}, then raise to power {{${m}}}: {{1 / ${powered}}}.`,
             ],
             hint: "Flip -> Root -> Power: reciprocal for minus, n-th root for denominator, power for numerator.",
             traps: [
@@ -298,10 +298,10 @@ export const drills: Drill[] = [
           prompt: `Work out the exact value of {{${base}^(${m}/${n})}}.`,
           answer: { type: "number", value: powered },
           solution: [
-            `Take the ${n === 2 ? "square" : n === 3 ? "cube" : "4th"} root first: {{${base}^(1/${n}) = ${r}}}.`,
+            `Take the ${n === 2 ? "square" : n === 3 ? "cube" : n === 4 ? "4th" : "5th"} root first: {{${base}^(1/${n}) = ${r}}}.`,
             `Raise to power {{${m}}}: {{${r}^${m} = ${powered}}}.`,
           ],
-          hint: `Take the ${n === 2 ? "square" : n === 3 ? "cube" : "4th"} root of ${base} first, then raise to the power ${m}.`,
+          hint: `Take the ${n === 2 ? "square" : n === 3 ? "cube" : n === 4 ? "4th" : "5th"} root of ${base} first, then raise to the power ${m}.`,
           traps:
             clean((base * m) / n) !== powered
               ? [

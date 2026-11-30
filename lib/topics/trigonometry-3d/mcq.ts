@@ -584,7 +584,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "trigonometry-3d-m3-q08",
-        question: "Vanishree stands on flat ground looking at the top of a vertical mast. When she walks {{30}} m directly towards the mast, the angle of elevation increases from {{25°}} to {{42°}}. What is the height of the mast to 1 decimal place?",
+        question: "Maya stands on flat ground looking at the top of a vertical mast. When she walks {{30}} m directly towards the mast, the angle of elevation increases from {{25°}} to {{42°}}. What is the height of the mast to 1 decimal place?",
         options: ["{{29.0}} m", "{{21.4}} m", "{{9.2}} m", "{{40.5}} m"],
         answerIndex: 0,
         explanation:

@@ -756,7 +756,7 @@ export const practice: TopicPractice = {
     {
       kind: "short",
       id: "trigonometry-3d-ch-q04",
-      question: "Vanishree walks {{30}} m directly towards a vertical clock tower on level ground, and the angle of elevation of its top rises from {{25°}} to {{42°}}. Calculate the height of the clock tower in metres, correct to 1 decimal place.",
+      question: "Maya walks {{30}} m directly towards a vertical clock tower on level ground, and the angle of elevation of its top rises from {{25°}} to {{42°}}. Calculate the height of the clock tower in metres, correct to 1 decimal place.",
       answer: { type: "number", value: 29.0, tolerance: 0.15, display: "29.0 m" },
       traps: [
         { spec: { type: "number", value: 16.8, tolerance: 0.2 }, feedback: "{{tan A - tan B != tan(A - B)}} — express both horizontal distances as {{h / tan theta}}!" },

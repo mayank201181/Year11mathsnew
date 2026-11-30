@@ -318,7 +318,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "vectors-sets-stats-p1-q06",
           question:
-            "A biscuit tin holds 5 custard creams and 4 bourbons. Vani takes two biscuits at random **without replacement**. Calculate the probability that she takes **one of each type**, giving your answer as a fraction in simplest form.",
+            "A biscuit tin holds 5 custard creams and 4 bourbons. Maya takes two biscuits at random **without replacement**. Calculate the probability that she takes **one of each type**, giving your answer as a fraction in simplest form.",
           answer: { type: "fraction", n: 5, d: 9, simplest: true },
           traps: [
             { spec: { type: "fraction", n: 5, d: 18 }, feedback: "5/18 only counts Custard then Bourbon — double it to include Bourbon then Custard as well!" },

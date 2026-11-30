@@ -988,8 +988,8 @@ export const SHORTS: ShortClip[] = [
     "title": "Functions & Graphs: 5-Second Challenge Showdown",
     "summary": "Pause and beat Vanishree on an exam-grade Series, Functions & Curves question.",
     "startSec": 108.0,
-    "endSec": 152.0,
-    "durationSec": 44,
+    "endSec": 137.0,
+    "durationSec": 29,
     "src": "/videos/sequences-functions-graphs.mp4",
     "poster": "/videos/posters/sequences-functions-graphs.jpg",
     "captions": [
@@ -1002,21 +1002,6 @@ export const SHORTS: ShortClip[] = [
         "t": 16.59,
         "who": "Sigma",
         "text": "First term five, common difference three: twelve halves is six, times ten plus thirty-three gives six times forty-three, which is two hundred and fifty-eight!"
-      },
-      {
-        "t": 29.38,
-        "who": "Dad",
-        "text": "Time to redeem myself! I wrote two functions on my tablet for Mum's online cushion shop."
-      },
-      {
-        "t": 35.62,
-        "who": "Dad",
-        "text": "Function f of x is three x minus five, and function g of x is x squared plus two."
-      },
-      {
-        "t": 41.87,
-        "who": "Dad",
-        "text": "To evaluate f g of three, I read left to right!"
       }
     ]
   },
@@ -1283,8 +1268,8 @@ export const SHORTS: ShortClip[] = [
     "title": "3D & Circle Theorems: Cold Open: Real-World Disaster",
     "summary": "Watch the chaos before 3D Mensuration & Circles saves the day in “Frustum Of Frustration”.",
     "startSec": 0.6,
-    "endSec": 46.2,
-    "durationSec": 46,
+    "endSec": 70.2,
+    "durationSec": 70,
     "src": "/videos/mensuration-circles.mp4",
     "poster": "/videos/posters/mensuration-circles.jpg",
     "captions": [
@@ -1327,6 +1312,26 @@ export const SHORTS: ShortClip[] = [
         "t": 40.77,
         "who": "Sigma",
         "text": "Vanishree, confiscate your father's geometry licence immediately."
+      },
+      {
+        "t": 50.83,
+        "who": "Sigma",
+        "text": "Slice a solid sphere in half: the dome is two pi r squared, yes."
+      },
+      {
+        "t": 56.16,
+        "who": "Sigma",
+        "text": "But the saw exposes a flat circular base of pi r squared!"
+      },
+      {
+        "t": 60.49,
+        "who": "Vanishree",
+        "text": "Two pi r squared plus pi r squared gives three pi r squared!"
+      },
+      {
+        "t": 64.61,
+        "who": "Vanishree",
+        "text": "For radius four, that is forty-eight pi. Dad, you are sixteen pi short!"
       }
     ]
   },
