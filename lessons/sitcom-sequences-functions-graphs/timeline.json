@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Wrong-Way Shift",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 65.64,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.008,
+     "cap": "Room M9. IGCSE Higher Maths Clinic, Singapore. Ten minutes before mock paper four, and a parabola has been shoved the wrong way.",
+     "who": "narr"
+    },
+    {
+     "id": "ananya1",
+     "start": 10.308,
+     "end": 21.124,
+     "cap": "**Ananya:** It says **y = f(x + 3)**! Plus three means right three, so **(2, 5)** becomes **(5, 5)** — and **f⁻¹(x)** is **1 / f(x)**, right?",
+     "who": "ananya"
+    },
+    {
+     "id": "grad1",
+     "start": 21.424,
+     "end": 31.323,
+     "cap": "**Gradient:** STOP! Inside the bracket acts **oppositely**: **f(x + 3)** slides **(2, 5)** **left** to **(−1, 5)**! And **f⁻¹(x)** is an inverse, NEVER a reciprocal!",
+     "who": "grad"
+    },
+    {
+     "id": "surd1",
+     "start": 31.623,
+     "end": 40.412,
+     "cap": "**Surd:** Wait till you see question one! She added **1 to 100** by hand instead of Gauss pairing for **5,050** — and dropped the **2** in **2a**!",
+     "who": "surd"
+    },
+    {
+     "id": "bound1",
+     "start": 40.712,
+     "end": 49.395,
+     "cap": "**Bound:** Plus she ignored excluded domain values like **x ≠ 4**, and kept a negative term count **n = −12.5**! Illegal!",
+     "who": "bound"
+    },
+    {
+     "id": "tan1",
+     "start": 49.695,
+     "end": 60.041,
+     "cap": "**Dr Tan:** Deep breath, Room M9. Today algebra fuses with geometry: arithmetic series, functions, quadratics, curve families, and graph transformations.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "title",
+     "start": 60.341,
+     "end": 63.84,
+     "cap": "**Q.E.D. PANIC** — Episode 4: The Wrong-Way Shift.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "series",
+   "title": "Arithmetic series & quadratic sequences",
+   "short": "Series & APs",
+   "card": true,
+   "start": 65.64,
+   "end": 175.935,
+   "lines": [
+    {
+     "id": "gauss",
+     "start": 67.44,
+     "end": 78.896,
+     "cap": "**Dr Tan:** Young Gauss summed **1 to 100** forwards and backwards. Every pair adds to **101**; **100** pairs make **10,100**, so half is **5,050**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "stair",
+     "start": 79.196,
+     "end": 92.849,
+     "cap": "**Surd:** Stack a reversed copy onto any **arithmetic series** (sum of an AP) for an **n × (a + l)** rectangle! Halving gives **Sₙ = (n/2)(a + l) = (n/2)(2a + (n − 1)d)**.",
+     "who": "surd"
+    },
+    {
+     "id": "defs",
+     "start": 93.149,
+     "end": 104.925,
+     "cap": "**Dr Tan:** An **arithmetic sequence** starts at **a** and adds constant **common difference d**: **uₙ = a + (n − 1)d** — never **nd**! Wrap negative **d** in brackets, and never drop the **2** in **2a**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "auditorium",
+     "start": 105.225,
+     "end": 112.735,
+     "cap": "**Ananya:** Just like stadium tiers and concert halls! Each row adds **d** extra seats, and **Sₙ** computes total capacity in seconds!",
+     "who": "ananya"
+    },
+    {
+     "id": "sim1",
+     "start": 113.035,
+     "end": 126.667,
+     "cap": "**Dr Tan:** Clues: 5th term is **23** and **S₁₀ = 240**. Write **a + 4d = 23** and **5(2a + 9d) = 240**, so **2a + 9d = 48**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "sim2",
+     "start": 126.967,
+     "end": 137.655,
+     "cap": "**Ananya:** Double equation 1 to **2a + 8d = 46**. Subtract from **2a + 9d = 48** for **d = 2**, then **a + 8 = 23** gives **a = 15**!",
+     "who": "ananya"
+    },
+    {
+     "id": "quadn",
+     "start": 137.955,
+     "end": 149.368,
+     "cap": "**Bound:** Solving **Sₙ = K** gives a quadratic like **(n − 12)(2n + 25) = 0**. Reject **n = −12.5** — term count **n** must be a positive integer, so **n = 12**!",
+     "who": "bound"
+    },
+    {
+     "id": "qseq1",
+     "start": 149.668,
+     "end": 161.444,
+     "cap": "**Gradient:** Quadratic sequence **5, 12, 23, 38, 57**: first differences **7, 11, 15, 19**; constant **second difference 4**. Remember second difference equals **2a**, NOT **a** — so **a = 2**!",
+     "who": "grad"
+    },
+    {
+     "id": "qseq2",
+     "start": 161.744,
+     "end": 175.035,
+     "cap": "**Surd:** Subtract **2n²** (**2, 8, 18, 32, 50**) from **5, 12, 23, 38, 57**. Remainder **3, 4, 5, 6, 7** is **n + 2**, giving **uₙ = 2n² + n + 2**!",
+     "who": "surd"
+    }
+   ]
+  },
+  {
+   "id": "functions",
+   "title": "Domain, composite & inverse functions",
+   "short": "Functions",
+   "card": true,
+   "start": 175.935,
+   "end": 289.92,
+   "lines": [
+    {
+     "id": "domdef",
+     "start": 177.735,
+     "end": 190.94,
+     "cap": "**Bound:** A **function** maps inputs (**domain**) to single outputs (**range**). Exclude zero denominators — **5/(2x − 7)** excludes **x = 3.5** — and negative roots — **√(x − 4)** requires **x ≥ 4**.",
+     "who": "bound"
+    },
+    {
+     "id": "qrange",
+     "start": 191.24,
+     "end": 202.632,
+     "cap": "**Dr Tan:** Complete the square for a quadratic's **range**: **f(x) = (x − 3)² + 5** has range **f(x) ≥ 5**. Always use **f(x)** or **y** — NEVER **x ≥ 5**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "compdisc",
+     "start": 202.932,
+     "end": 216.585,
+     "cap": "**Ananya:** A **composite function** chains rules! For **f(x) = x²**, **g(x) = x + 3** at **2**: **g(2) = 5**, then **f(5) = 25**, so **fg(2) = 25**, while **gf(2) = 7**. **Hug x First!**",
+     "who": "ananya"
+    },
+    {
+     "id": "compwarn",
+     "start": 216.885,
+     "end": 227.872,
+     "cap": "**Gradient:** Never go left to right! For **f(x) = 2x**, **g(x) = x + 5**, **fg(x) = 2(x + 5) = 2x + 10** — NOT **2x + 5**! Like currency conversion (**0.58x**) before a £3 fee.",
+     "who": "grad"
+    },
+    {
+     "id": "compwork",
+     "start": 228.172,
+     "end": 244.449,
+     "cap": "**Dr Tan:** For **f(x) = x² − 4**, **g(x) = 2x + 1**: **fg(x) = (2x + 1)² − 4 = 4x² + 4x − 3**. Solving **fg(x) = 21**: **(2x + 1)² = 25**, so **2x + 1 = ±5**, giving **x = 2** or **−3**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "invmirror",
+     "start": 244.749,
+     "end": 254.285,
+     "cap": "**Gradient:** **f⁻¹(x)** reverses **f** (**ff⁻¹(x) = x**) — NEVER **1/f(x)**! Swapping **x** and **y** reflects **y = f(x)** across **y = x**, with **Domain(f⁻¹) = Range(f)**.",
+     "who": "grad"
+    },
+    {
+     "id": "invshort",
+     "start": 254.585,
+     "end": 263.14,
+     "cap": "**Ananya:** Exam shortcut: to solve **f⁻¹(x) = k**, apply **f** to both sides so **x = f(k)** — zero algebra needed!",
+     "who": "ananya"
+    },
+    {
+     "id": "invwork1",
+     "start": 263.44,
+     "end": 276.432,
+     "cap": "**Dr Tan:** When **x** appears twice — **f(x) = (2x + 3)/(x − 4)** — swap: **x = (2y + 3)/(y − 4)**, then clear and expand: **xy − 4x = 2y + 3**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "invwork2",
+     "start": 276.732,
+     "end": 289.02,
+     "cap": "**Surd:** Collect **y** left: **xy − 2y = 4x + 3**. Factorise **y(x − 2) = 4x + 3**, giving **f⁻¹(x) = (4x + 3)/(x − 2)** — exclude **x = 2**!",
+     "who": "surd"
+    }
+   ]
+  },
+  {
+   "id": "quadratics",
+   "title": "Quadratics, turning points & normals",
+   "short": "Quadratics & ⊥",
+   "card": true,
+   "start": 289.92,
+   "end": 384.916,
+   "lines": [
+    {
+     "id": "landmarks",
+     "start": 291.72,
+     "end": 306.653,
+     "cap": "**Dr Tan:** Sketch quadratics with four landmarks! For **y = x² − 4x − 5**: U-shape (**a > 0**), **y**-intercept **(0, −5)**, roots **(−1, 0)** and **(5, 0)**, symmetry **x = 2**, and vertex **(2, −9)** from **(x − 2)² − 9**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "ctsa1",
+     "start": 306.953,
+     "end": 320.969,
+     "cap": "**Ananya:** For **y = 2x² − 12x + 11**, factor **2** from the first two terms: **2(x² − 6x) + 11**, then complete inside: **2[(x − 3)² − 9] + 11**.",
+     "who": "ananya"
+    },
+    {
+     "id": "ctsa2",
+     "start": 321.269,
+     "end": 332.555,
+     "cap": "**Surd:** Multiply **2** onto **−9**! **2(x − 3)² − 18 + 11 = 2(x − 3)² − 7**! Flip inside, keep outside: minimum **(3, −7)**!",
+     "who": "surd"
+    },
+    {
+     "id": "perprot",
+     "start": 332.855,
+     "end": 342.284,
+     "cap": "**Gradient:** Rotate **(0, 0) → (3, 1)** (gradient **1/3**) by **90°** anticlockwise to **(−1, 3)** (gradient **−3**). Product: **(1/3)(−3) = −1**!",
+     "who": "grad"
+    },
+    {
+     "id": "perprule",
+     "start": 342.584,
+     "end": 357.859,
+     "cap": "**Ananya:** Perpendicular gradients satisfy **m₁ m₂ = −1** — **Flip It and Switch It**! **2/5** becomes **−5/2**! A **normal** meets a tangent at **90°**; use **y − y₁ = m(x − x₁)**.",
+     "who": "ananya"
+    },
+    {
+     "id": "bisect1",
+     "start": 358.159,
+     "end": 370.34,
+     "cap": "**Dr Tan:** **Perpendicular bisector** of **A(−2, 7)** and **B(4, 3)** in **ax + by + c = 0** form: midpoint **M = (1, 5)**; gradient **m_AB = −4/6 = −2/3**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "bisect2",
+     "start": 370.64,
+     "end": 384.016,
+     "cap": "**Gradient:** Flip and switch to **+3/2**! Through **(1, 5)**: **y − 5 = (3/2)(x − 1)** → **2y − 10 = 3x − 3** → **3x − 2y + 7 = 0**!",
+     "who": "grad"
+    }
+   ]
+  },
+  {
+   "id": "curves",
+   "title": "Cubic, reciprocal & exponential graphs",
+   "short": "Curve families",
+   "card": true,
+   "start": 384.916,
+   "end": 462.972,
+   "lines": [
+    {
+     "id": "asymp",
+     "start": 386.716,
+     "end": 399.196,
+     "cap": "**Dr Tan:** Four curves and their **asymptotes** — lines approached without touching: **cubic** S-waves, **k/x** hyperbolas, **k/x²** volcanoes, and **exponential a · bˣ** growth or decay.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "cubicnote",
+     "start": 399.496,
+     "end": 410.269,
+     "cap": "**Gradient:** Positive cubics rise left to right with up to 3 roots and 2 turning points. A repeated factor **(x + 2)(x − 1)²** **bounces** at **x = 1**. Draw smooth curves — NEVER ruler lines!",
+     "who": "grad"
+    },
+    {
+     "id": "recipshift",
+     "start": 410.569,
+     "end": 419.529,
+     "cap": "**Bound:** Shifted reciprocal **y = k/(x − p) + q** has asymptotes **x = p** and **y = q**. NEVER join the two branches across the asymptote!",
+     "who": "bound"
+    },
+    {
+     "id": "expwork",
+     "start": 419.829,
+     "end": 435.189,
+     "cap": "**Ananya:** **y = a · bˣ** crosses **(0, a)** with asymptote **y = 0** — like Carbon-14 decay! Through **(0, 6)** and **(3, 48)**: **a = 6**, **48 = 6b³ → b³ = 8**, so **b = 2**!",
+     "who": "ananya"
+    },
+    {
+     "id": "graphdisc",
+     "start": 435.489,
+     "end": 448.609,
+     "cap": "**Dr Tan:** Graphical solve! Plotted **y = x³ − 4x + 1**; solve **x³ − 6x − 2 = 0**. Add **2x + 3** to both sides: **x³ − 4x + 1 = 2x + 3** — draw **y = 2x + 3**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "graphwork",
+     "start": 448.909,
+     "end": 462.072,
+     "cap": "**Surd:** Plotted **y = x³ − 3x² + 2** solving **x³ − 3x² − 2x + 5 = 0**: add **2x − 3** to draw **y = 2x − 3**, and read **only the x-coordinates**!",
+     "who": "surd"
+    }
+   ]
+  },
+  {
+   "id": "transforms",
+   "title": "Transformations of graphs y = f(x)",
+   "short": "Transformations",
+   "card": true,
+   "start": 462.972,
+   "end": 548.409,
+   "lines": [
+    {
+     "id": "discshift",
+     "start": 464.772,
+     "end": 477.636,
+     "cap": "**Dr Tan:** On **y = (x + 3)²**, minimum needs **x + 3 = 0**, so **x = −3** — three **left**! Golden rule: **IHO & OVO — Inside Horizontal Opposite, Outside Vertical Obeys**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "shiftanim",
+     "start": 477.936,
+     "end": 490.928,
+     "cap": "**Gradient:** Watch **(2, −2)** on **f(x)**: inside **f(x + 4)** slides left to **(−2, −2)**; outside **f(x) + a** shifts up **a**; outside **−f(x)** reflects across the **x-axis** to **(2, 2)**!",
+     "who": "grad"
+    },
+    {
+     "id": "refstr",
+     "start": 491.228,
+     "end": 505.607,
+     "cap": "**Ananya:** **−f(x)** flips in the **x-axis**; **f(−x)** flips in the **y-axis**. Outside **k f(x)** multiplies **y** by **k**; inside **f(kx)** stretches horizontally by **1/k** — divide **x** by **k**!",
+     "who": "ananya"
+    },
+    {
+     "id": "tpwork",
+     "start": 505.907,
+     "end": 520.883,
+     "cap": "**Dr Tan:** Track **A(6, −4)**: (a) **f(x + 2) − 5** moves to **(4, −9)**; (b) **f(3x)** divides **x** by 3 to **(2, −4)**; (c) **−f(−x)** negates both to **(−6, 4)**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "multistep",
+     "start": 521.183,
+     "end": 535.945,
+     "cap": "**Surd:** Boss move: minimum **P(4, −6)** on **y = −2f(x − 1) + 5**. Inside **x − 1 = 4 → x = 5**; outside **−2(−6) + 5 = 17** — flipping to **maximum (5, 17)**!",
+     "who": "surd"
+    },
+    {
+     "id": "trigword",
+     "start": 536.245,
+     "end": 547.509,
+     "cap": "**Bound:** NEVER write 'shifted'! **y = cos(x − 60°)** is a **translation by column vector (60, 0)**, moving max **(0°, 1)** to **(60°, 1)** — like audio equalisers: volume **k f(t)**, octave **f(2t)**, delay **f(t − d)**.",
+     "who": "bound"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 548.409,
+   "end": 626.489,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 550.209,
+     "end": 556.908,
+     "cap": "**Dr Tan:** Final whistle in Room M9 — three memory hooks and six classic Edexcel 4MA1 traps.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 557.208,
+     "end": 570.093,
+     "cap": "**Ananya:** Hook 1: **IHO & OVO** — Inside Horizontal Opposite, Outside Vertical Obeys. Hook 2: **Hug x First!** for **fg(x)**. Hook 3: **Flip It and Switch It** for **m₂ = −1/m₁**!",
+     "who": "ananya"
+    },
+    {
+     "id": "t1",
+     "start": 570.393,
+     "end": 579.417,
+     "cap": "**Surd:** Trap 1: using **a + nd** or dropping the **2** in **Sₙ = (n/2)(2a + (n − 1)d)** — and always reject negative **n** like **n = −12.5**!",
+     "who": "surd"
+    },
+    {
+     "id": "t2",
+     "start": 579.717,
+     "end": 587.76,
+     "cap": "**Bound:** Trap 2: working **fg(x)** left to right, writing **f⁻¹(x) = 1/f(x)**, or writing range as **x ≥ 4** instead of **f(x) ≥ 4**!",
+     "who": "bound"
+    },
+    {
+     "id": "t3",
+     "start": 588.06,
+     "end": 595.825,
+     "cap": "**Gradient:** Trap 3: forgetting to multiply **a** onto the constant in **2[(x − 3)² − 9] + 11 = 2(x − 3)² − 7**, or forgetting BOTH flip and switch on **−1/m**!",
+     "who": "grad"
+    },
+    {
+     "id": "t4",
+     "start": 596.125,
+     "end": 607.005,
+     "cap": "**Dr Tan:** Trap 4: joining cubic points with ruler lines, bridging **k/x** across **x = 0**, or giving **(x, y)** pairs when only **x**-solutions are asked!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "t5",
+     "start": 607.305,
+     "end": 616.073,
+     "cap": "**Ananya:** Trap 5: shifting **f(x + 3)** right instead of **left** (**−3**), or multiplying **x** by 2 for **f(2x)** instead of **dividing** by 2!",
+     "who": "ananya"
+    },
+    {
+     "id": "t6",
+     "start": 616.373,
+     "end": 625.589,
+     "cap": "**Gradient:** Trap 6: calling **−f(x)** a **y**-axis reflection — it's the **x-axis**! And write **'translation by column vector (−3, 0)'**, never 'shifted'!",
+     "who": "grad"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 626.489,
+   "end": 776.355,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 628.289,
+     "end": 635.095,
+     "cap": "**Ananya:** Five rapid-fire IGCSE Higher questions! Say each answer out loud before the timer finishes.",
+     "who": "ananya"
+    },
+    {
+     "id": "q1",
+     "start": 635.395,
+     "end": 643.459,
+     "cap": "**Surd:** In an arithmetic series, the 4th term is **19** and **S₈ = 164**. Find **a** and **d**.",
+     "who": "surd"
+    },
+    {
+     "id": "a1",
+     "start": 647.759,
+     "end": 658.639,
+     "cap": "**Surd:** **a = 10, d = 3**! **2a + 7d = 41** minus **2a + 6d = 38** gives **d = 3**, then **a = 19 − 9 = 10**!",
+     "who": "surd"
+    },
+    {
+     "id": "q2",
+     "start": 658.939,
+     "end": 668.539,
+     "cap": "**Dr Tan:** Given **f(x) = 3x − 5** and **g(x) = x² + 2**, evaluate **fg(−3)**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a2",
+     "start": 672.839,
+     "end": 679.58,
+     "cap": "**Ananya:** **28**! Hug **x** first: **g(−3) = 9 + 2 = 11**, then **f(11) = 3(11) − 5 = 28**!",
+     "who": "ananya"
+    },
+    {
+     "id": "q3",
+     "start": 679.88,
+     "end": 688.008,
+     "cap": "**Gradient:** Find the turning point of **y = 3x² + 12x + 5**, and the gradient perpendicular to **y = −4x + 9**.",
+     "who": "grad"
+    },
+    {
+     "id": "a3",
+     "start": 692.308,
+     "end": 702.569,
+     "cap": "**Gradient:** **(−2, −7)** and **m = 1/4**! **3[(x + 2)² − 4] + 5 = 3(x + 2)² − 7**, and flip-switch **−4** to **+1/4**!",
+     "who": "grad"
+    },
+    {
+     "id": "q4",
+     "start": 702.869,
+     "end": 713.045,
+     "cap": "**Dr Tan:** You plotted **y = x³ − 5x + 1**. Which straight line solves **x³ − 8x − 3 = 0**?",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a4",
+     "start": 717.345,
+     "end": 724.791,
+     "cap": "**Surd:** **y = 3x + 4**! Add **3x + 4** to both sides of **x³ − 8x − 3 = 0** to get **x³ − 5x + 1 = 3x + 4**!",
+     "who": "surd"
+    },
+    {
+     "id": "q5",
+     "start": 725.091,
+     "end": 734.605,
+     "cap": "**Bound:** **P(−3, 8)** lies on **y = f(x)** — find its image on **y = 2f(x − 5) + 1**, and the maximum of **y = 3 sin(2x)**.",
+     "who": "bound"
+    },
+    {
+     "id": "a5",
+     "start": 738.905,
+     "end": 751.087,
+     "cap": "**Ananya:** **(2, 17)** and **(45°, 3)**! **x − 5 = −3 → x = 2**, **2(8) + 1 = 17**; and for **3 sin(2x)**, halve **90°** and triple **1**!",
+     "who": "ananya"
+    },
+    {
+     "id": "outro",
+     "start": 751.387,
+     "end": 757.253,
+     "cap": "**Ananya:** How many did you nail? Head to **Practise** now for skill drills and IGCSE exam questions!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting1",
+     "start": 757.553,
+     "end": 769.692,
+     "cap": "**Ananya:** Peace offering, Gradient — **(2, 5)** translated cleanly by column vector **(−3, 0)** to **(−1, 5)**, and **f⁻¹(x)** reflected across **y = x**!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting2",
+     "start": 769.992,
+     "end": 775.155,
+     "cap": "**Bound:** With **x = 2** safely excluded from the domain?! Zero illegal shifts — **Q.E.D.!**",
+     "who": "bound"
+    }
+   ]
+  }
+ ],
+ "total": 776.355
+}

@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Obtuse 55.5° Incident",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 54.568,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 10.285,
+     "cap": "Room M9. IGCSE Higher Maths Clinic, Singapore. Five minutes after the trigonometry mock, and Ananya's calculator is on trial.",
+     "who": "narr"
+    },
+    {
+     "id": "ananya1",
+     "start": 10.585,
+     "end": 18.841,
+     "cap": "**Ananya:** I pressed **sin⁻¹(0.8243…)** and wrote **55.5°**! Why didn't it warn me about a second angle?",
+     "who": "ananya"
+    },
+    {
+     "id": "bound1",
+     "start": 19.141,
+     "end": 25.563,
+     "cap": "**Bound:** OBJECTION! The paper says **angle PRQ is obtuse** — over **90°**! Fifty-five point five is acute!",
+     "who": "bound"
+    },
+    {
+     "id": "surd1",
+     "start": 25.863,
+     "end": 32.903,
+     "cap": "**Surd:** Worse! You wrote **sin 60° = 0.87** instead of **√3/2**! You murdered an exact surd!",
+     "who": "surd"
+    },
+    {
+     "id": "grad1",
+     "start": 33.203,
+     "end": 39.731,
+     "cap": "**Gradient:** Across **0°–360°**, trig waves hit each height twice. Calculators only confess half the story.",
+     "who": "grad"
+    },
+    {
+     "id": "tan1",
+     "start": 40.031,
+     "end": 47.22,
+     "cap": "**Dr Tan:** Deep breath. Higher trig needs two habits: **extract a clean 2D triangle**, and **check symmetry for hidden angles**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "title",
+     "start": 47.52,
+     "end": 52.768,
+     "cap": "**Q.E.D. PANIC** — Episode 7: The Obtuse 55.5° Incident.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "exact",
+   "title": "Exact trig surds & elevation",
+   "short": "Exact trig",
+   "card": true,
+   "start": 54.568,
+   "end": 155.496,
+   "lines": [
+    {
+     "id": "soh",
+     "start": 56.368,
+     "end": 69.531,
+     "cap": "**Dr Tan:** In right triangles, label **Hypotenuse (H)** opposite **90°**, **Opposite (O)** across from **θ**, and **Adjacent (A)** beside **θ**: **sin θ = O/H**, **cos θ = A/H**, **tan θ = O/A**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "tri1",
+     "start": 69.831,
+     "end": 80.54,
+     "cap": "**Surd:** Slice a side-**2** equilateral triangle down its middle! Base splits into **1** and **1**, so height is **√(2² − 1²) = √3** — giving **30°** and **60°**!",
+     "who": "surd"
+    },
+    {
+     "id": "tri2",
+     "start": 80.84,
+     "end": 96.52,
+     "cap": "**Ananya:** Pair it with the **1–1–√2** isosceles right triangle for **45°**! Straight off both: **sin 60° = √3/2**, **cos 60° = ½**, **sin 45° = √2/2**, **tan 30° = √3/3**.",
+     "who": "ananya"
+    },
+    {
+     "id": "ladder",
+     "start": 96.82,
+     "end": 112.308,
+     "cap": "**Dr Tan:** Hook — the **Root Ladder** (**0°, 30°, 45°, 60°, 90°**): **sin θ** climbs **√0/2, √1/2, √2/2, √3/2, √4/2**! Cosine counts backwards (**sin 30° = cos 60° = ½**); **tan 90°** is undefined.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "work1",
+     "start": 112.608,
+     "end": 124.085,
+     "cap": "**Surd:** Non-calculator show-that: **sin 60° × cos 30° + tan 45° = 7/4**. Substitute exact surds: **√3/2 × √3/2 + 1**.",
+     "who": "surd"
+    },
+    {
+     "id": "work2",
+     "start": 124.385,
+     "end": 132.001,
+     "cap": "**Ananya:** Multiply: **(√3/2)(√3/2) = 3/4**. Add **1**: **3/4 + 4/4 = 7/4**! Zero decimals harmed!",
+     "who": "ananya"
+    },
+    {
+     "id": "elev",
+     "start": 132.301,
+     "end": 140.792,
+     "cap": "**Gradient:** Angles of **elevation** (up) and **depression** (down) are ALWAYS measured from the **horizontal**, never a vertical cliff! Parallel horizontals make them equal alternate angles.",
+     "who": "grad"
+    },
+    {
+     "id": "cliff",
+     "start": 141.092,
+     "end": 154.596,
+     "cap": "**Dr Tan:** Top of a **42 m** cliff, depression **28°** to a buoy. Alternate elevation is **28°**, so **tan 28° = 42/d** → **d = 42 ÷ tan 28° = 79.0 m** (1 d.p.).",
+     "who": "dr_tan"
+    }
+   ]
+  },
+  {
+   "id": "threed",
+   "title": "3D Pythagoras & shadow angles",
+   "short": "3D trig",
+   "card": true,
+   "start": 155.496,
+   "end": 259.005,
+   "lines": [
+    {
+     "id": "pencil",
+     "start": 157.296,
+     "end": 167.173,
+     "cap": "**Ananya:** Cuboid pencil case: **12 cm × 9 cm × 8 cm**. Will a **16.5 cm** pencil fit from bottom-front-left **A** to top-back-right **G**?",
+     "who": "ananya"
+    },
+    {
+     "id": "diag",
+     "start": 167.473,
+     "end": 185.543,
+     "cap": "**Dr Tan:** Floor diagonal: **AC = √(12² + 9²) = 15 cm**. Vertical triangle **ACG**: **AG = √(15² + 8²) = 17 cm** — fits with **0.5 cm** spare! Formula: **d = √(l² + w² + h²)**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "proj",
+     "start": 185.843,
+     "end": 196.232,
+     "cap": "**Gradient:** For the angle between line **AG** and plane **ABCD**, drop perpendicular **GC** to foot **C**. Segment **AC** is the **orthogonal projection** — the straight-down shadow on the floor.",
+     "who": "grad"
+    },
+    {
+     "id": "angle1",
+     "start": 196.532,
+     "end": 210.207,
+     "cap": "**Ananya:** The angle is ALWAYS **∠GAC** — line to shadow! Pull out flat 2D right triangle **ACG** (**15 cm**, **8 cm**): **tan(∠GAC) = 8/15**, so **∠GAC = 28.1°** (1 d.p.)!",
+     "who": "ananya"
+    },
+    {
+     "id": "mem",
+     "start": 210.507,
+     "end": 219.296,
+     "cap": "**Bound:** Keep unrounded diagonals like **√85** in calculator memory! Rounding halfway drifts your final angle outside mark-scheme tolerance!",
+     "who": "bound"
+    },
+    {
+     "id": "pyr1",
+     "start": 219.596,
+     "end": 230.476,
+     "cap": "**Dr Tan:** Huge pyramid trap! Angle of a **sloping EDGE VC** to base **ABCD** drops to corner **C** and uses half-diagonal **OC** in triangle **VOC**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "pyr2",
+     "start": 230.776,
+     "end": 241.165,
+     "cap": "**Surd:** Angle of a **sloping FACE VBC** to base **ABCD** drops to edge **midpoint M** of **BC** (at **90°**) and uses **OM** in triangle **VOM**!",
+     "who": "surd"
+    },
+    {
+     "id": "pyrwork",
+     "start": 241.465,
+     "end": 258.105,
+     "cap": "**Ananya:** Square pyramid **VABCD**: **10 cm** base, height **VO = 12 cm**. Midpoint **M** gives **OM = 5 cm**, so **tan(∠VMO) = 12/5 = 2.4** → **67.4°** (1 d.p.) — real roof-pitch maths!",
+     "who": "ananya"
+    }
+   ]
+  },
+  {
+   "id": "sinerule",
+   "title": "Sine Rule & the obtuse trap",
+   "short": "Sine Rule",
+   "card": true,
+   "start": 259.005,
+   "end": 362.472,
+   "lines": [
+    {
+     "id": "choose",
+     "start": 260.805,
+     "end": 269.147,
+     "cap": "**Dr Tan:** Non-right triangles! Draw arrows from angles to opposite sides. Have a **complete opposite pair** plus one piece? Use the **Sine Rule**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "form",
+     "start": 269.447,
+     "end": 281.863,
+     "cap": "**Gradient:** Unknown on top: **a / sin A = b / sin B** for sides, **sin A / a = sin B / b** for angles. It comes from **h = b sin A = a sin B** — key in GPS surveying.",
+     "who": "grad"
+    },
+    {
+     "id": "side1",
+     "start": 282.163,
+     "end": 297.309,
+     "cap": "**Ananya:** Triangle **ABC**: **∠A = 42°**, **∠B = 73°**, **BC = 11 cm** opposite **42°**. Unknown **AC = b** sits opposite **73°**: **b / sin 73° = 11 / sin 42°**.",
+     "who": "ananya"
+    },
+    {
+     "id": "side2",
+     "start": 297.609,
+     "end": 305.823,
+     "cap": "**Ananya:** Multiply by **sin 73°**: **b = (11 sin 73°) ÷ sin 42° = 15.72… = 15.7 cm** (1 d.p.)!",
+     "who": "ananya"
+    },
+    {
+     "id": "ambig1",
+     "start": 306.123,
+     "end": 320.608,
+     "cap": "**Bound:** Grade 9 **ambiguous case**! Both **sin 50°** and **sin 130°** equal **0.7660…**! Since **sin(180° − θ) = sin θ**, every sine below 1 hides acute **θ** AND obtuse **180° − θ**!",
+     "who": "bound"
+    },
+    {
+     "id": "ambig2",
+     "start": 320.908,
+     "end": 334.817,
+     "cap": "**Dr Tan:** In **SSA** — two sides and a non-included acute angle — swinging the shorter opposite side like a compass arc hits the base **twice**: acute **R₂** and obtuse **R₁**. Yet **sin⁻¹** only outputs acute!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "obt1",
+     "start": 335.117,
+     "end": 348.771,
+     "cap": "**Surd:** Ananya's mock! In **PQR**, **PQ = 14 cm**, **QR = 9 cm**, **∠QPR = 32°**, and **angle PRQ is obtuse**. Write **sin R / 14 = sin 32° / 9**.",
+     "who": "surd"
+    },
+    {
+     "id": "obt2",
+     "start": 349.071,
+     "end": 361.572,
+     "cap": "**Ananya:** **sin R = (14 sin 32°) ÷ 9 = 0.8243…**, giving acute **55.519…°**. Spot **obtuse**, subtract from **180°**: **180° − 55.519…° = 124.5°** (1 d.p.)!",
+     "who": "ananya"
+    }
+   ]
+  },
+  {
+   "id": "cosarea",
+   "title": "Cosine Rule & area ½ab sin C",
+   "short": "Cosine & area",
+   "card": true,
+   "start": 362.472,
+   "end": 464.232,
+   "lines": [
+    {
+     "id": "choose",
+     "start": 364.272,
+     "end": 374.085,
+     "cap": "**Dr Tan:** No opposite pair? Have **SAS** — two sides and their **included angle** sandwiched between them — or **SSS** — all three sides? Use the **Cosine Rule**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "sas",
+     "start": 374.385,
+     "end": 384.732,
+     "cap": "**Gradient:** Side formula: **a² = b² + c² − 2bc cos A**. At **A = 90°**, **cos 90° = 0**, returning straight to Pythagoras! The **−2bc cos A** term adjusts for tilting away from **90°**.",
+     "who": "grad"
+    },
+    {
+     "id": "obt1",
+     "start": 385.032,
+     "end": 399.005,
+     "cap": "**Surd:** Open compass arms **7 cm** and **8 cm** past **90°** to obtuse **120°** — **BC** stretches past **√113**! Plug in: **BC² = 7² + 8² − 2(7)(8) cos 120°**.",
+     "who": "surd"
+    },
+    {
+     "id": "obt2",
+     "start": 399.305,
+     "end": 413.215,
+     "cap": "**Bound:** BIDMAS ALERT! Never do **49 + 64 − 112** first! Since **cos 120° = −½**, **−2(56)(−½) = +56**, so **BC² = 49 + 64 + 56 = 169**. Square-root: **BC = 13 cm**!",
+     "who": "bound"
+    },
+    {
+     "id": "sss1",
+     "start": 413.515,
+     "end": 426.229,
+     "cap": "**Dr Tan:** Angle from **SSS**: **cos A = (b² + c² − a²) ÷ (2bc)**. Subtracted **−a²** MUST match angle **A**, and the **largest angle** always faces the **longest side**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "sss2",
+     "start": 426.529,
+     "end": 443.447,
+     "cap": "**Ananya:** Sides **8 m, 11 m, 15 m**: largest angle **C** faces **15 m**. **cos C = (8² + 11² − 15²) ÷ (2 × 8 × 11) = −40/176 = −5/22** → obtuse **103.1366…° = 103.1°**!",
+     "who": "ananya"
+    },
+    {
+     "id": "area1",
+     "start": 443.747,
+     "end": 452.216,
+     "cap": "**Gradient:** Area of ANY triangle: **Area = ½ab sin C**, where **C** MUST be the **included angle** sandwiched between **a** and **b** — that exact SAS V-sandwich!",
+     "who": "grad"
+    },
+    {
+     "id": "area2",
+     "start": 452.516,
+     "end": 463.332,
+     "cap": "**Ananya:** Keep unrounded **103.1366…°** in memory: **Area = ½ × 8 × 11 × sin(103.1366…°) = 42.848… = 42.8 m²** (1 d.p.)!",
+     "who": "ananya"
+    }
+   ]
+  },
+  {
+   "id": "beargraphs",
+   "title": "Bearings & trig graphs (0°–360°)",
+   "short": "Bearings & waves",
+   "card": true,
+   "start": 464.232,
+   "end": 575.101,
+   "lines": [
+    {
+     "id": "nc3",
+     "start": 466.032,
+     "end": 475.227,
+     "cap": "**Bound:** Bearings obey **N-C-3**: from **North**, **Clockwise**, **3 digits** (**065°**, never **65°**). Bearing of **B from A** plants the North arrow at **A**!",
+     "who": "bound"
+    },
+    {
+     "id": "back",
+     "start": 475.527,
+     "end": 488.519,
+     "cap": "**Dr Tan:** Draw parallel North arrows at EVERY point! Co-interior angles sum to **180°**, so back-bearings differ by **±180°**. From **050°**, back-bearing of **A from B** is **230°**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "ferry",
+     "start": 488.819,
+     "end": 508.104,
+     "cap": "**Ananya:** Ferry sails **10 km** **A → B** on **050°**, then **16 km** **B → C** on **170°**. At **B**, **∠ABC = 230° − 170° = 60°**. Cosine Rule: **AC² = 100 + 256 − 160 = 196** → **AC = 14 km**!",
+     "who": "ananya"
+    },
+    {
+     "id": "waves",
+     "start": 508.404,
+     "end": 518.815,
+     "cap": "**Gradient:** Now **trig graphs** on **0° ≤ x ≤ 360°** — modelling sound waves and AC electricity! A wave's **period** is one full cycle; **sin x** and **cos x** stay in **−1 ≤ y ≤ 1**.",
+     "who": "grad"
+    },
+    {
+     "id": "sinw",
+     "start": 519.115,
+     "end": 534.859,
+     "cap": "**Dr Tan:** **y = sin x** has period **360°**, peak **(90°, 1)**, trough **(270°, −1)**; pair **x** with **180° − x** (or **540° − x** past 180°). So **sin x = 0.5** gives **30°** and **150°**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "cosw",
+     "start": 535.159,
+     "end": 550.924,
+     "cap": "**Ananya:** **y = cos x** has period **360°**, symmetric about **x = 180°**, trough **(180°, −1)** — pair **x** with **360° − x**! For **cos x = −0.5**: **120°** and **240°**!",
+     "who": "ananya"
+    },
+    {
+     "id": "tanw",
+     "start": 551.224,
+     "end": 563.021,
+     "cap": "**Surd:** **y = tan x** has period **180°** and all real **y**! Vertical **asymptotes** — lines the curve nears forever without touching — sit at **90°** and **270°**. Pair **x** with **x + 180°**!",
+     "who": "surd"
+    },
+    {
+     "id": "cast",
+     "start": 563.321,
+     "end": 574.201,
+     "cap": "**Gradient:** Remember **CAST — All Students Take Calculus**: **0°–90°** All, **90°–180°** Sine (**180° − θ**), **180°–270°** Tan (**180° + θ**), **270°–360°** Cos (**360° − θ**). Sketch the wave and catch BOTH roots!",
+     "who": "grad"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 575.101,
+   "end": 657.939,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 576.901,
+     "end": 583.067,
+     "cap": "**Dr Tan:** Final whistle in Room M9 — three memory hooks and six Edexcel 4MA1 traps.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 583.367,
+     "end": 595.569,
+     "cap": "**Ananya:** Hook 1: **Root Ladder** **√0/2** to **√4/2** (**cos** backwards). Hook 2: **N-C-3** — North, Clockwise, 3 Digits. Hook 3: **CAST** for **0°–360°** symmetry!",
+     "who": "ananya"
+    },
+    {
+     "id": "t1",
+     "start": 595.869,
+     "end": 604.211,
+     "cap": "**Bound:** Trap 1: calculator in **RAD** or **GRAD** mode — check **sin 30° = 0.5** first — and NEVER round intermediate diagonals!",
+     "who": "bound"
+    },
+    {
+     "id": "t2",
+     "start": 604.511,
+     "end": 613.812,
+     "cap": "**Dr Tan:** Trap 2: depression from a vertical cliff (ALWAYS horizontal!), or half-diagonal **OC** for a pyramid **FACE** (use midpoint **M** and **OM**!).",
+     "who": "dr_tan"
+    },
+    {
+     "id": "t3",
+     "start": 614.112,
+     "end": 623.669,
+     "cap": "**Surd:** Trap 3: leaving acute **55.5°** when the stem states **angle R is obtuse**! Subtract from **180°**: **124.5°**!",
+     "who": "surd"
+    },
+    {
+     "id": "t4",
+     "start": 623.969,
+     "end": 635.191,
+     "cap": "**Gradient:** Trap 4: Cosine Rule BIDMAS crash (**49 + 64 − 112** before **cos 120°**), negative cosine sign errors, or forgetting **√169 = 13**!",
+     "who": "grad"
+    },
+    {
+     "id": "t5",
+     "start": 635.491,
+     "end": 645.176,
+     "cap": "**Bound:** Trap 5: using **½ab sin C** with a non-included angle, or writing **65°** instead of **065°** and putting North at the wrong vertex!",
+     "who": "bound"
+    },
+    {
+     "id": "t6",
+     "start": 645.476,
+     "end": 657.039,
+     "cap": "**Ananya:** Trap 6: giving only **40°** for **sin x = 0.643** (missing **140°**!), or using **180° − x** on **tan x** instead of **x + 180°**!",
+     "who": "ananya"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 657.939,
+   "end": 786.62,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 659.739,
+     "end": 667.312,
+     "cap": "**Ananya:** Five rapid-fire IGCSE Higher trig questions! Say each answer out loud before the timer finishes.",
+     "who": "ananya"
+    },
+    {
+     "id": "q1",
+     "start": 667.612,
+     "end": 675.271,
+     "cap": "**Surd:** Exact value of **2 cos 60° + (sin 45°)²** as a simplest improper fraction.",
+     "who": "surd"
+    },
+    {
+     "id": "a1",
+     "start": 679.571,
+     "end": 682.835,
+     "cap": "**Surd:** **3/2**! **2(½) + (√2/2)² = 1 + 2/4 = 3/2**.",
+     "who": "surd"
+    },
+    {
+     "id": "q2",
+     "start": 683.135,
+     "end": 689.897,
+     "cap": "**Dr Tan:** Cuboid **8 cm × 6 cm × 24 cm**. Find its exact space diagonal.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a2",
+     "start": 694.197,
+     "end": 702.88,
+     "cap": "**Ananya:** **26 cm**! Floor diagonal **10 cm**, then **√(10² + 24²) = √676 = 26 cm**!",
+     "who": "ananya"
+    },
+    {
+     "id": "q3",
+     "start": 703.18,
+     "end": 710.028,
+     "cap": "**Bound:** In a triangle, **sin θ = 0.5** and **θ** is **obtuse**. Exact size of **θ**?",
+     "who": "bound"
+    },
+    {
+     "id": "a3",
+     "start": 714.328,
+     "end": 719.149,
+     "cap": "**Bound:** **150°**! Acute is **30°**, so obtuse supplement is **180° − 30° = 150°**!",
+     "who": "bound"
+    },
+    {
+     "id": "q4",
+     "start": 719.449,
+     "end": 727.556,
+     "cap": "**Gradient:** In **PQR**, **PQ = 3 cm**, **PR = 5 cm**, included **∠QPR = 120°**. Exact **QR**?",
+     "who": "grad"
+    },
+    {
+     "id": "a4",
+     "start": 731.856,
+     "end": 739.109,
+     "cap": "**Ananya:** **7 cm**! **QR² = 9 + 25 − 30(−½) = 49**, so **QR = 7 cm**!",
+     "who": "ananya"
+    },
+    {
+     "id": "q5",
+     "start": 739.409,
+     "end": 749.585,
+     "cap": "**Dr Tan:** Solve **cos x = −0.5** on **0° ≤ x ≤ 360°**, and state the period of **y = tan x**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a5",
+     "start": 753.885,
+     "end": 759.155,
+     "cap": "**Gradient:** **120° and 240°** (**360° − 120°**), and **y = tan x** has period **180°**!",
+     "who": "grad"
+    },
+    {
+     "id": "outro",
+     "start": 759.455,
+     "end": 765.641,
+     "cap": "**Ananya:** How many did you ace? Head to **Practise** now for skill drills and IGCSE exam questions!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting1",
+     "start": 765.941,
+     "end": 776.672,
+     "cap": "**Ananya:** Corrected mock handed in — **DEG** checked (**sin 30° = 0.5**), obtuse **124.5°**, and exact **√3/2** untouched!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting2",
+     "start": 776.972,
+     "end": 785.42,
+     "cap": "**Surd:** Exact surds, obtuse angles, zero premature rounding… I'm not crying, my angle of elevation is just ninety degrees — **Q.E.D.!**",
+     "who": "surd"
+    }
+   ]
+  }
+ ],
+ "total": 786.62
+}

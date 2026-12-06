@@ -1,0 +1,577 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Missing Shared Point",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 58.835,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.389,
+     "cap": "Room M9. IGCSE Higher Maths Clinic, Singapore. The final mock paper is back — and three topics just tripped the alarm.",
+     "who": "narr"
+    },
+    {
+     "id": "ananya1",
+     "start": 9.689,
+     "end": 18.82,
+     "cap": "**Ananya:** Relax! I proved **OQ = 3 OP** so they're collinear, kept denominator **10** on both counter picks, and drew both histogram bars height **20**!",
+     "who": "ananya"
+    },
+    {
+     "id": "surd1",
+     "start": 19.12,
+     "end": 27.035,
+     "cap": "**Surd:** Parallel does NOT mean collinear! Railway tracks are parallel — omit the **shared point**, and Edexcel withholds the final mark!",
+     "who": "surd"
+    },
+    {
+     "id": "bound1",
+     "start": 27.335,
+     "end": 33.415,
+     "cap": "**Bound:** Without replacement, grab one counter from **10** and only **9** stay! Where did your phantom tenth counter come from?!",
+     "who": "bound"
+    },
+    {
+     "id": "grad1",
+     "start": 33.715,
+     "end": 41.181,
+     "cap": "**Gradient:** And **20** people across **20** years is four times less crowded than **20** across **5** — your histogram inflated a wide bar by four!",
+     "who": "grad"
+    },
+    {
+     "id": "tan1",
+     "start": 41.481,
+     "end": 53.172,
+     "cap": "**Dr Tan:** Breathe, Room M9. Today we master five high-tariff 4MA1 skills: **vectors**, **Venn sets**, **conditional probability**, **cumulative frequency**, and **histograms**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "title",
+     "start": 53.472,
+     "end": 57.035,
+     "cap": "**Q.E.D. PANIC** — Episode 8: The Missing Shared Point.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "vectors",
+   "title": "Vectors, ratios & collinearity",
+   "short": "Vectors & proofs",
+   "card": true,
+   "start": 58.835,
+   "end": 165.716,
+   "lines": [
+    {
+     "id": "def",
+     "start": 60.635,
+     "end": 71.109,
+     "cap": "**Dr Tan:** A **vector** has **magnitude** (size) and **direction**; a **scalar** has size only. Column vector **(x, y)** shifts **x** horizontally and **y** vertically.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "mag",
+     "start": 71.409,
+     "end": 82.311,
+     "cap": "**Surd:** By Pythagoras, its **magnitude** is **|v| = √(x² + y²)**. Square negatives carefully: for **(3, −4)**, **3² + (−4)² = 9 + 16 = 25**, so **|v| = 5**!",
+     "who": "surd"
+    },
+    {
+     "id": "rev",
+     "start": 82.611,
+     "end": 93.533,
+     "cap": "**Gradient:** Reversing flips the sign: **BA = −AB**. A non-zero scalar multiple **k a** is **parallel** to **a** and **|k|** times as long — reversed if **k < 0**.",
+     "who": "grad"
+    },
+    {
+     "id": "disc",
+     "start": 93.833,
+     "end": 105.225,
+     "cap": "**Dr Tan:** With **OA = a** and **OB = b**, route **AB** nose-to-tail: backwards **A → O** (**−a**), then forwards **O → B** (**+b**), giving **AB = b − a** — destination minus start!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "ratio",
+     "start": 105.525,
+     "end": 115.403,
+     "cap": "**Bound:** If **P** divides **AB** in ratio **AP : PB = m : n**, total parts are **m + n**, so **AP = (m / (m + n)) AB** — for **2 : 3**, use **2/5**, NEVER **2/3**!",
+     "who": "bound"
+    },
+    {
+     "id": "work1",
+     "start": 115.703,
+     "end": 127.948,
+     "cap": "**Ananya:** Worked proof! In **OAB**, **AP : PB = 2 : 3** and **OQ = (9/5)a + (6/5)b**. First **AB = b − a**, so **AP = (2/5)(b − a)**.",
+     "who": "ananya"
+    },
+    {
+     "id": "work2",
+     "start": 128.248,
+     "end": 142.029,
+     "cap": "**Ananya:** Route **OP = OA + AP = a + (2/5)(b − a) = (3/5)a + (2/5)b**. Factorise both: **OP = (1/5)(3a + 2b)** and **OQ = (3/5)(3a + 2b)**!",
+     "who": "ananya"
+    },
+    {
+     "id": "collin",
+     "start": 142.329,
+     "end": 153.487,
+     "cap": "**Dr Tan:** **Collinear** means on one straight line. Since **OQ = 3 OP**, **OQ** is **parallel** to **OP**, AND they share **common point O** — therefore **O, P, Q** are collinear!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "realv",
+     "start": 153.787,
+     "end": 164.816,
+     "cap": "**Gradient:** Lock in **P + P = Parallel + Point**! Aircraft add airspeed and crosswind nose-to-tail, while ray-tracers check collinear hits with **OP = a + t(b − a)**!",
+     "who": "grad"
+    }
+   ]
+  },
+  {
+   "id": "sets",
+   "title": "Set notation & Venn diagrams",
+   "short": "Sets & Venns",
+   "card": true,
+   "start": 165.716,
+   "end": 273.621,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 167.516,
+     "end": 177.799,
+     "cap": "**Dr Tan:** Thirty students: **18** take Spanish, **15** take History, **5** take neither. Why does **18 + 15 + 5 = 38** beat **30**?",
+     "who": "dr_tan"
+    },
+    {
+     "id": "overlap",
+     "start": 178.099,
+     "end": 191.283,
+     "cap": "**Ananya:** Students taking **both** were counted twice! Call the overlap **x**: **(18 − x) + x + (15 − x) + 5 = 30**, so **38 − x = 30 → x = 8**!",
+     "who": "ananya"
+    },
+    {
+     "id": "check30",
+     "start": 191.583,
+     "end": 201.844,
+     "cap": "**Bound:** Four **disjoint** (non-overlapping) regions: Spanish only **10**, both **8**, History only **7**, outside **5**. Sum **10 + 8 + 7 + 5 = 30**!",
+     "who": "bound"
+    },
+    {
+     "id": "sym1",
+     "start": 202.144,
+     "end": 213.109,
+     "cap": "**Dr Tan:** Core symbols: **ξ** is the **universal set** (all elements). **x ∈ A** means member of (**∉** not a member); **A ⊂ B** means **subset** (all of **A** inside **B**).",
+     "who": "dr_tan"
+    },
+    {
+     "id": "sym2",
+     "start": 213.409,
+     "end": 220.855,
+     "cap": "**Gradient:** **A ∩ B** is **intersection** — **A AND B** (**Cap** traps overlap). **A ∪ B** is **union** — **A OR B OR both** (**Cup** holds all)!",
+     "who": "grad"
+    },
+    {
+     "id": "sym3",
+     "start": 221.155,
+     "end": 233.528,
+     "cap": "**Surd:** **A′** is **complement** (in **ξ**, NOT **A**), so **n(A) + n(A′) = n(ξ)**. **∅** is the **empty set** (**n(∅) = 0** — never **{0}**!). **n(A)** is **cardinality**: how many, not a list!",
+     "who": "surd"
+    },
+    {
+     "id": "work1",
+     "start": 233.828,
+     "end": 245.305,
+     "cap": "**Ananya:** Worked example: **n(ξ) = 50**, **n(A) = 26**, **n(B) = 22**, **n((A ∪ B)′) = 9**. Inside the circles: **n(A ∪ B) = 50 − 9 = 41**!",
+     "who": "ananya"
+    },
+    {
+     "id": "work2",
+     "start": 245.605,
+     "end": 261.691,
+     "cap": "**Dr Tan:** Inclusion–exclusion gives **26 + 22 − x = 41 → 48 − x = 41**, so **n(A ∩ B) = 7**. And **A′ ∩ B** (**B** only) is **22 − 7 = 15**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "three",
+     "start": 261.991,
+     "end": 272.721,
+     "cap": "**Bound:** Golden Rule for 2- or 3-circle Venns: always work from the **innermost intersection outward** — **A ∩ B ∩ C** first, then pairwise petals, then \"only\" regions!",
+     "who": "bound"
+    }
+   ]
+  },
+  {
+   "id": "prob",
+   "title": "Trees & conditional probability",
+   "short": "Conditional prob",
+   "card": true,
+   "start": 273.621,
+   "end": 378.709,
+   "lines": [
+    {
+     "id": "bag",
+     "start": 275.421,
+     "end": 284.531,
+     "cap": "**Dr Tan:** A bag holds **4** red and **6** blue counters (**10** total). Two picks **without replacement** are **dependent events**: pick one changes pick two.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "drop",
+     "start": 284.831,
+     "end": 295.519,
+     "cap": "**Bound:** **(4/10) × (4/10)** is impossible! With one red gone, **3** reds stay out of **9**: **P(RR) = (4/10)(3/9) = 12/90 = 2/15**!",
+     "who": "bound"
+    },
+    {
+     "id": "tree",
+     "start": 295.819,
+     "end": 308.085,
+     "cap": "**Gradient:** **Multiply** along branches for **AND**; **add** branches for **OR**; each fork sums to **1**. Keep denominator **90** while adding: **12 + 24 + 24 + 30 = 90/90 = 1**!",
+     "who": "grad"
+    },
+    {
+     "id": "traps",
+     "start": 308.385,
+     "end": 318.284,
+     "cap": "**Ananya:** Two key habits! \"One of each colour\" needs **BOTH** orders: **RB + BR = 24/90 + 24/90 = 48/90**. For **\"at least one\"**, use **1 − P(none)**!",
+     "who": "ananya"
+    },
+    {
+     "id": "cond",
+     "start": 318.584,
+     "end": 331.811,
+     "cap": "**Dr Tan:** **Conditional probability**, **P(A | B)**, means **A given B has happened** — shrinking the denominator purely to **B**: **P(A ∩ B) ÷ P(B)**, or **n(A ∩ B) ÷ n(B)**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "choc1",
+     "start": 332.111,
+     "end": 349.135,
+     "cap": "**Ananya:** Maya eats two from **5** dark and **7** milk chocolates (**12** total; 2nd denominator **11**). One of each? **(5/12)(7/11) + (7/12)(5/11) = 70/132 = 35/66**!",
+     "who": "ananya"
+    },
+    {
+     "id": "choc2",
+     "start": 349.435,
+     "end": 364.645,
+     "cap": "**Surd:** Now **P(MM | same type)**! **P(DD) = 20/132** and **P(MM) = 42/132**, so **P(same) = 62/132**. Dividing gives **(42/132) ÷ (62/132) = 42/62 = 21/31**!",
+     "who": "surd"
+    },
+    {
+     "id": "algmed",
+     "start": 364.945,
+     "end": 377.809,
+     "cap": "**Dr Tan:** Algebraic counter questions clear **n(n − 1)** into a quadratic. And in medicine, doctors need **P(condition | positive test)**, preventing false-positive panic!",
+     "who": "dr_tan"
+    }
+   ]
+  },
+  {
+   "id": "cumfreq",
+   "title": "Grouped mean, CF curves & IQR",
+   "short": "CF & IQR",
+   "card": true,
+   "start": 378.709,
+   "end": 472.683,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 380.509,
+     "end": 389.555,
+     "cap": "**Dr Tan:** Eighteen runners finish in **10 < t ≤ 20** mins. Plot cumulative frequency **18** at midpoint **15** or upper boundary **20**?",
+     "who": "dr_tan"
+    },
+    {
+     "id": "ceil",
+     "start": 389.855,
+     "end": 399.903,
+     "cap": "**Ananya:** **Cumulative frequency** asks \"how many in **t** mins **or less**?\" All **18** finished by **20**, never by **15**! **Mean = Midpoints · Cumul = Ceilings**!",
+     "who": "ananya"
+    },
+    {
+     "id": "mean1",
+     "start": 400.203,
+     "end": 407.968,
+     "cap": "**Gradient:** For **estimated mean**, put each class at its **midpoint x**, compute **Σ(f × x) ÷ Σf** — dividing by total frequency **Σf**, NEVER the number of rows!",
+     "who": "grad"
+    },
+    {
+     "id": "mean2",
+     "start": 408.268,
+     "end": 423.713,
+     "cap": "**Ananya:** Forty parcels: **0–10** (**6 × 5 = 30**), **10–20** (**14 × 15 = 210**), **20–40** (**12 × 30 = 360**), **40–60** (**8 × 50 = 400**).",
+     "who": "ananya"
+    },
+    {
+     "id": "mean3",
+     "start": 424.013,
+     "end": 432.141,
+     "cap": "**Surd:** Watch the wider last two classes! Sum **30 + 210 + 360 + 400 = 1000**, divided by **Σf = 40** parcels gives estimated mean **25 g**!",
+     "who": "surd"
+    },
+    {
+     "id": "cfplot",
+     "start": 432.441,
+     "end": 443.471,
+     "cap": "**Dr Tan:** For a **Cumulative Frequency (CF)** curve, keep a running total, start at **(lowest boundary, 0)**, plot **(upper boundary, CF)**, and draw a smooth S-curve!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "quart",
+     "start": 443.771,
+     "end": 457.893,
+     "cap": "**Bound:** For **N = 80**: read **Q₁** at **N/4 = 20** (**16**), **median** at **N/2 = 40** (**25**), **Q₃** at **3N/4 = 60** (**35**). **IQR = Q₃ − Q₁ = 35 − 16 = 19**!",
+     "who": "bound"
+    },
+    {
+     "id": "more",
+     "start": 458.193,
+     "end": 471.783,
+     "cap": "**Dr Tan:** **IQR** measures the spread of the middle **50%**. For \"**more than k**\", take **N − CF(k)**! Compare **median** AND **IQR** in context — smaller IQR means **more consistent**, NEVER \"more accurate\"!",
+     "who": "dr_tan"
+    }
+   ]
+  },
+  {
+   "id": "histograms",
+   "title": "Histograms & frequency density",
+   "short": "Histograms",
+   "card": true,
+   "start": 472.683,
+   "end": 562.367,
+   "lines": [
+    {
+     "id": "disc",
+     "start": 474.483,
+     "end": 484.851,
+     "cap": "**Gradient:** Compare **20** people aged **15 ≤ a < 20** (width **5**) and **20** aged **20 ≤ a < 40** (width **20**). Equal height **20** makes the wide bar look four times bigger by **area**!",
+     "who": "grad"
+    },
+    {
+     "id": "fddef",
+     "start": 485.151,
+     "end": 496.351,
+     "cap": "**Dr Tan:** Unequal-width histograms have **no gaps** and plot **Frequency Density (FD) = Frequency ÷ Class Width** — items per unit: **20 ÷ 5 = 4** per year versus **20 ÷ 20 = 1**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "area",
+     "start": 496.651,
+     "end": 509.472,
+     "cap": "**Surd:** Rearrange: **Frequency = Class Width × FD = Area of bar**! For integer gaps like **1–5, 6–10**, expand to continuous boundaries **0.5–5.5, 5.5–10.5** first!",
+     "who": "surd"
+    },
+    {
+     "id": "calib",
+     "start": 509.772,
+     "end": 520.055,
+     "cap": "**Bound:** Unlabelled vertical axis? Match ONE known row to its bar! Width **10**, frequency **30** gives **FD = 3**; if it's **6** squares tall, **2** squares = **1** unit of **FD**!",
+     "who": "bound"
+    },
+    {
+     "id": "work1",
+     "start": 520.355,
+     "end": 534.243,
+     "cap": "**Ananya:** Hospital wait times! **0–5** (**5 × 2.4 = 12**), **5–15** (**10 × 3.2 = 32**), **15–30** (**15 × 1.6 = 24**), **30–50** (**20 × 0.6 = 12**). Total = **80** patients!",
+     "who": "ananya"
+    },
+    {
+     "id": "slice",
+     "start": 534.543,
+     "end": 547.556,
+     "cap": "**Dr Tan:** Estimate how many waited **over 20 mins**! Slice **15–30** at **20**: remaining width **10 × 1.6 = 16**, plus the **30–50** bar (**12**) = **28** patients!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "medinc",
+     "start": 547.856,
+     "end": 561.467,
+     "cap": "**Gradient:** For the **median** from a histogram, slice where cumulative area hits **N/2**! Statistics agencies use **FD** on wide income brackets (**$100k–$250k**) so top bars stay honest!",
+     "who": "grad"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 562.367,
+   "end": 637.887,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 564.167,
+     "end": 570.737,
+     "cap": "**Dr Tan:** Final bell in Room M9 — three memory hooks and six classic Edexcel 4MA1 traps.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 571.037,
+     "end": 583.048,
+     "cap": "**Ananya:** **1.** **P + P = Parallel + Point**. **2.** **∪ = Cup holds ALL · ∩ = Cap traps OVERLAP**. **3.** **Mean = Midpoints · Cumul = Ceilings**!",
+     "who": "ananya"
+    },
+    {
+     "id": "t1",
+     "start": 583.348,
+     "end": 593.247,
+     "cap": "**Surd:** Trap 1: writing **AB = a − b** (it's **b − a**!), using **2/3** instead of **2/5** on **2 : 3**, or omitting the **shared point**!",
+     "who": "surd"
+    },
+    {
+     "id": "t2",
+     "start": 593.547,
+     "end": 601.653,
+     "cap": "**Bound:** Trap 2: putting **n(A) = 18** straight into \"**A** only\" instead of **18 − x**, or writing **{0}** instead of **∅**!",
+     "who": "bound"
+    },
+    {
+     "id": "t3",
+     "start": 601.953,
+     "end": 613.004,
+     "cap": "**Ananya:** Trap 3: keeping denominator **10** without replacement, forgetting **RB + BR** for different colours, or using **n(ξ)** instead of **n(B)** in **P(A | B)**!",
+     "who": "ananya"
+    },
+    {
+     "id": "t4",
+     "start": 613.304,
+     "end": 618.061,
+     "cap": "**Gradient:** Trap 4: dividing **Σ(f × x)** by the number of rows instead of total frequency **Σf**!",
+     "who": "grad"
+    },
+    {
+     "id": "t5",
+     "start": 618.361,
+     "end": 627.769,
+     "cap": "**Dr Tan:** Trap 5: plotting CF at midpoints, forgetting **N − CF(k)** for \"more than **k**\", or saying \"more accurate\" instead of **more consistent**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "t6",
+     "start": 628.069,
+     "end": 636.987,
+     "cap": "**Bound:** Trap 6: plotting raw frequency on unequal-width histograms! Always use **FD = Frequency ÷ Width** so **area = frequency**!",
+     "who": "bound"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 637.887,
+   "end": 783.869,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 639.687,
+     "end": 646.449,
+     "cap": "**Ananya:** Five rapid-fire IGCSE questions! Say each answer out loud before the timer finishes.",
+     "who": "ananya"
+    },
+    {
+     "id": "q1",
+     "start": 646.749,
+     "end": 653.704,
+     "cap": "**Surd:** In **OAB**, **OA = a**, **OB = b**, and **AM : MB = 1 : 3**. Find **OM**.",
+     "who": "surd"
+    },
+    {
+     "id": "a1",
+     "start": 658.004,
+     "end": 665.705,
+     "cap": "**Ananya:** **(3/4)a + (1/4)b**! **AM = (1/4)(b − a)**, so **OM = a + (1/4)(b − a) = (3/4)a + (1/4)b**!",
+     "who": "ananya"
+    },
+    {
+     "id": "q2",
+     "start": 666.005,
+     "end": 674.837,
+     "cap": "**Dr Tan:** Club of **40**: **n(P) = 21**, **n(Q) = 19**, **n((P ∪ Q)′) = 6**. Find **n(P ∩ Q)**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a2",
+     "start": 679.137,
+     "end": 686.711,
+     "cap": "**Dr Tan:** **6**! **n(P ∪ Q) = 40 − 6 = 34**, so **21 + 19 − x = 34 → x = 6**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "q3",
+     "start": 687.011,
+     "end": 693.859,
+     "cap": "**Bound:** Bag of **3** green and **5** yellow marbles. Pick two **without replacement**. Find **P(different colours)**.",
+     "who": "bound"
+    },
+    {
+     "id": "a3",
+     "start": 698.159,
+     "end": 706.159,
+     "cap": "**Bound:** **15/28**! **(3/8)(5/7) + (5/8)(3/7) = 15/56 + 15/56 = 30/56 = 15/28**!",
+     "who": "bound"
+    },
+    {
+     "id": "q4",
+     "start": 706.459,
+     "end": 715.739,
+     "cap": "**Gradient:** Twenty rods (cm): **0–10** (**f = 4**), **10–30** (**f = 10**), **30–50** (**f = 6**). Estimate the mean length.",
+     "who": "grad"
+    },
+    {
+     "id": "a4",
+     "start": 720.039,
+     "end": 731.388,
+     "cap": "**Ananya:** **23 cm**! Midpoints **5, 20, 40**: **(20 + 200 + 240) ÷ 20 = 460 ÷ 20 = 23 cm**!",
+     "who": "ananya"
+    },
+    {
+     "id": "q5",
+     "start": 731.688,
+     "end": 742.803,
+     "cap": "**Dr Tan:** Histogram: **10 ≤ x < 25** has **FD = 2.8**; **25 ≤ x < 45** has **FD = 1.5**. Estimate items with **15 ≤ x < 45**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a5",
+     "start": 747.103,
+     "end": 753.609,
+     "cap": "**Gradient:** **58**! **10 × 2.8 = 28** plus **20 × 1.5 = 30** gives **28 + 30 = 58**!",
+     "who": "grad"
+    },
+    {
+     "id": "outro",
+     "start": 753.909,
+     "end": 759.413,
+     "cap": "**Ananya:** How many did you score? Head to **Practise** now for the Quick check and IGCSE drills!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting1",
+     "start": 759.713,
+     "end": 770.721,
+     "cap": "**Ananya:** Peace offering, Room M9 — **OQ = 3 OP** with shared point **O** circled in gold, a shrinking-denominator bag, and every bar scaled by **Frequency Density**.",
+     "who": "ananya"
+    },
+    {
+     "id": "sting2",
+     "start": 771.021,
+     "end": 782.669,
+     "cap": "**Bound:** Zero phantom counters, exact fractions **35/66** and **21/31**, and a smaller **IQR** than yesterday?! Room M9 is officially **more consistent** — **Q.E.D.!**",
+     "who": "bound"
+    }
+   ]
+  }
+ ],
+ "total": 783.869
+}

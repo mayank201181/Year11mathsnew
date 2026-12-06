@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "The Vanishing Zero",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 56.808,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 9.112,
+     "cap": "Room M9. IGCSE Higher Maths Clinic, Singapore. Ten minutes before mock paper three, and a root has vanished.",
+     "who": "narr"
+    },
+    {
+     "id": "ananya1",
+     "start": 9.412,
+     "end": 16.964,
+     "cap": "**Ananya:** To solve **x² = 5x**, I divided both sides by **x** and got **x = 5**! Why is everyone staring?",
+     "who": "ananya"
+    },
+    {
+     "id": "surd1",
+     "start": 17.264,
+     "end": 26.779,
+     "cap": "**Surd:** YOU WIPED OUT **x = 0**! Plug **0** into **x² = 5x**: **0 = 0** works! Dividing by **x** assumed **x ≠ 0**!",
+     "who": "surd"
+    },
+    {
+     "id": "grad1",
+     "start": 27.079,
+     "end": 33.905,
+     "cap": "**Gradient:** Worse — she plugged **x = −2** back into circle **x² + y² = 29** and invented fake point **(−2, +5)** off my line **y = 2x − 1**.",
+     "who": "grad"
+    },
+    {
+     "id": "bound1",
+     "start": 34.205,
+     "end": 40.307,
+     "cap": "**Bound:** And she wrote **(x + 3)(x − 5) > 0** as **−3 > x > 5**! No number is less than **−3** AND greater than **5**!",
+     "who": "bound"
+    },
+    {
+     "id": "tan1",
+     "start": 40.607,
+     "end": 51.081,
+     "cap": "**Dr Tan:** Deep breath, Room M9. Higher IGCSE equations and inequalities mean **balancing every term**, **pairing intersections**, and **sketching the parabola**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "title",
+     "start": 51.381,
+     "end": 55.008,
+     "cap": "**Q.E.D. PANIC** — Episode 3: The Vanishing Zero.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "quadratics",
+   "title": "Quadratics & disguised quadratics",
+   "short": "Quadratics",
+   "card": true,
+   "start": 56.808,
+   "end": 170.941,
+   "lines": [
+    {
+     "id": "zeroprod",
+     "start": 58.608,
+     "end": 73.968,
+     "cap": "**Dr Tan:** Rearrange every quadratic to **ax² + bx + c = 0**. On **x² = 5x**, factor **x(x − 5) = 0**. By the **Zero-Product Property** (**AB = 0 ⇒ A = 0 or B = 0**), both **0** and **5** survive!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "threeways",
+     "start": 74.268,
+     "end": 87.921,
+     "cap": "**Ananya:** Three core tools: **factorise** first; **complete the square** with **±√** for exact surds when **a = 1** and **b** is even; or use **x = (−b ± √(b² − 4ac)) ÷ (2a)** for 3 s.f.!",
+     "who": "ananya"
+    },
+    {
+     "id": "facex",
+     "start": 88.221,
+     "end": 103.197,
+     "cap": "**Ananya:** Solve **2x² − 7x − 15 = 0**: **ac = 2 × (−15) = −30** splits as **−10** and **+3**. Grouping gives **(2x + 3)(x − 5) = 0**, so **x = −1.5** or **x = 5**!",
+     "who": "ananya"
+    },
+    {
+     "id": "formex",
+     "start": 103.497,
+     "end": 116.788,
+     "cap": "**Dr Tan:** On “Show clear algebraic working” for **2x² − 5x − 6 = 0** (3 s.f.), keep minus signs (**a = 2, b = −5, c = −6**) and write explicit substitution for **M1** — bare calculator roots score **0**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "formans",
+     "start": 117.088,
+     "end": 130.571,
+     "cap": "**Surd:** Inside the root: **(−5)² − 4(2)(−6) = 25 + 48 = 73**, so **(5 ± √73) ÷ 4** gives **3.39** or **−0.886**. Guard **−b²**: bracket **(−7)² = +49**, NEVER bare **−7² = −49**!",
+     "who": "surd"
+    },
+    {
+     "id": "discrim",
+     "start": 130.871,
+     "end": 142.583,
+     "cap": "**Gradient:** The **discriminant** **Δ = b² − 4ac** counts real roots! **Δ > 0**: 2 distinct roots (crosses twice). **Δ = 0**: 1 repeated root (touches as tangent). **Δ < 0**: 0 real roots (misses x-axis)!",
+     "who": "grad"
+    },
+    {
+     "id": "disguised",
+     "start": 142.883,
+     "end": 158.179,
+     "cap": "**Ananya:** **Disguised quadratics** turn quadratic via substitution! In **x⁴ − 13x² + 36 = 0**, let **u = x²**: **(u − 4)(u − 9) = 0**, so **u = 4, 9**. Undo it: **x = ±2** or **±3**!",
+     "who": "ananya"
+    },
+    {
+     "id": "context",
+     "start": 158.479,
+     "end": 170.041,
+     "cap": "**Bound:** Same on **x − 7√x + 12 = 0** via **u = √x** (**u = 3, 4 → x = 9, 16**). In area, Pythagoras, or kinematics, reject negative roots when length or time needs **x > 0**!",
+     "who": "bound"
+    }
+   ]
+  },
+  {
+   "id": "fractions",
+   "title": "Equations with algebraic fractions",
+   "short": "Alg. fractions",
+   "card": true,
+   "start": 170.941,
+   "end": 263.143,
+   "lines": [
+    {
+     "id": "balance",
+     "start": 172.741,
+     "end": 186.288,
+     "cap": "**Dr Tan:** Algebraic fraction equations carry **4 to 5 marks** on 4MA1. In **6 ÷ (x − 2) − 2 ÷ (x + 3) = 1**, what breaks if you multiply ONLY the left side by **(x − 2)(x + 3)**?",
+     "who": "dr_tan"
+    },
+    {
+     "id": "rhstrap",
+     "start": 186.588,
+     "end": 196.828,
+     "cap": "**Bound:** The balance! Multiply **EVERY** term on **BOTH** sides — including the **1** on the right — by the **LCM** (lowest common multiple), turning **1** into **1(x − 2)(x + 3)**!",
+     "who": "bound"
+    },
+    {
+     "id": "protocol",
+     "start": 197.128,
+     "end": 209.971,
+     "cap": "**Ananya:** First note **excluded values** that zero any denominator (**x ≠ 2, x ≠ −3**). And factorise quadratic denominators like **x² − 9 = (x − 3)(x + 3)** first so your LCM stays quadratic!",
+     "who": "ananya"
+    },
+    {
+     "id": "clear1",
+     "start": 210.271,
+     "end": 222.793,
+     "cap": "**Dr Tan:** Sweep every denominator away at once! Multiply by **(x − 2)(x + 3)** and cancel matching brackets: **6(x + 3) − 2(x − 2) = 1(x − 2)(x + 3)**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "clear2",
+     "start": 223.093,
+     "end": 235.339,
+     "cap": "**Surd:** Guard minus signs with brackets! **−2(x − 2) = −2x + 4**, NOT **−2x − 4**! Expanding gives **6x + 18 − 2x + 4 = x² + x − 6**, simplifying to **4x + 22 = x² + x − 6**.",
+     "who": "surd"
+    },
+    {
+     "id": "clear3",
+     "start": 235.639,
+     "end": 248.481,
+     "cap": "**Ananya:** Collect to zero: **x² − 3x − 28 = 0**, factoring as **(x − 7)(x + 4) = 0**, so **x = 7** or **x = −4**. Neither is excluded (**2, −3**), so both are valid!",
+     "who": "ananya"
+    },
+    {
+     "id": "extrriver",
+     "start": 248.781,
+     "end": 262.243,
+     "cap": "**Gradient:** Watch for **extraneous roots** that zero a denominator! Clearing **2 ÷ (x − 3) + x ÷ (x + 3) = 12 ÷ (x² − 9)** gives **(x − 3)(x + 2) = 0** — reject **x = 3**, keeping **x = −2** only! River journeys **d ÷ (v − c) + d ÷ (v + c) = T** work identically!",
+     "who": "grad"
+    }
+   ]
+  },
+  {
+   "id": "linear",
+   "title": "Linear simultaneous equations",
+   "short": "Linear simul.",
+   "card": true,
+   "start": 263.143,
+   "end": 351.376,
+   "lines": [
+    {
+     "id": "geomdef",
+     "start": 264.943,
+     "end": 272.857,
+     "cap": "**Gradient:** Two linear equations draw two straight lines. Their **simultaneous solution** is the exact intersection point **(x, y)** where both lines cross.",
+     "who": "grad"
+    },
+    {
+     "id": "ssstrap",
+     "start": 273.157,
+     "end": 285.893,
+     "cap": "**Dr Tan:** On **3x − 4y = 18** and **5x − 4y = 26**, adding gives **(−4y) + (−4y) = −8y**, NOT zero! Because the signs match, **Subtract (SSS)**: **2x = 8**, so **x = 4**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "dsasss",
+     "start": 286.193,
+     "end": 297.991,
+     "cap": "**Bound:** Lock in **DSA / SSS**! Align **Ax + By = C**, match one variable, and check ONLY its signs: **Different Signs Add**, **Same Signs Subtract**. Prefer opposite signs so you **ADD** safely!",
+     "who": "bound"
+    },
+    {
+     "id": "elim1",
+     "start": 298.291,
+     "end": 312.115,
+     "cap": "**Ananya:** Solve **3x − 4y = 18** and **5x + 6y = −8**. Match **y** at LCM **12**: multiply by **3** (**9x − 12y = 54**) and by **2** (**10x + 12y = −16**)!",
+     "who": "ananya"
+    },
+    {
+     "id": "elim2",
+     "start": 312.415,
+     "end": 327.028,
+     "cap": "**Dr Tan:** Opposite signs (**−12y, +12y**), so **ADD (DSA)**: **19x = 38 → x = 2**! Sub into **5x + 6y = −8**: **10 + 6y = −8 → y = −3** — meeting at **(2, −3)**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "checkun",
+     "start": 327.328,
+     "end": 340.811,
+     "cap": "**Ananya:** Five-second exam check: plug **(2, −3)** into the **OTHER original equation**! **3(2) − 4(−3) = 6 + 12 = 18** ✔! And if one equation already has **y = …** or **x = …**, use **substitution**.",
+     "who": "ananya"
+    },
+    {
+     "id": "worded",
+     "start": 341.111,
+     "end": 350.476,
+     "cap": "**Bound:** In worded ticket, geometry, or speed-distance-time problems, define letters with units — say **a** = adult price, **c** = child price — translate both clues, clear fractions, solve, and check!",
+     "who": "bound"
+    }
+   ]
+  },
+  {
+   "id": "nonlinear",
+   "title": "Linear–quadratic simultaneous",
+   "short": "Non-linear simul.",
+   "card": true,
+   "start": 351.376,
+   "end": 447.993,
+   "lines": [
+    {
+     "id": "subonly",
+     "start": 353.176,
+     "end": 368.344,
+     "cap": "**Dr Tan:** A **non-linear simultaneous** pair mixes a straight line with **x²**, **xy**, or **y²**. Elimination fails — **always use substitution**, a **5-mark Grade 8–9** staple, just like GPS radar intersecting flight path **y = mx + c** with circle **x² + y² = r²**!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "step12",
+     "start": 368.644,
+     "end": 384.004,
+     "cap": "**Ananya:** Run the **5-step Grade 9 routine** on **y = 2x − 1** and **x² + y² = 29**! Step 1: isolate the easiest letter in the **linear** equation. Step 2: substitute with brackets: **x² + (2x − 1)² = 29**.",
+     "who": "ananya"
+    },
+    {
+     "id": "step34",
+     "start": 384.304,
+     "end": 396.891,
+     "cap": "**Surd:** Step 3: expand **(2x − 1)²** with **FOIL** — **4x² − 4x + 1**, NEVER **4x² + 1**! Step 4: collect to zero: **5x² − 4x − 28 = 0 → (5x − 14)(x + 2) = 0**, so **x = 2.8** or **x = −2**!",
+     "who": "surd"
+    },
+    {
+     "id": "pairlin",
+     "start": 397.191,
+     "end": 407.751,
+     "cap": "**Dr Tan:** Step 5: plug each **x** back into the **LINEAR** equation **y = 2x − 1**! **x = 2.8 → y = 4.6**; **x = −2 → y = −5**. Explicitly pair **(2.8, 4.6)** and **(−2, −5)** — never leave an unsorted pile!",
+     "who": "dr_tan"
+    },
+    {
+     "id": "fakept",
+     "start": 408.051,
+     "end": 419.72,
+     "cap": "**Gradient:** Why NEVER plug **x = −2** into **x² + y² = 29**? Because **(−2)² + y² = 29** gives **y = ±5**, inventing fake point **(−2, +5)** on the circle but NOT on **y = 2x − 1**!",
+     "who": "grad"
+    },
+    {
+     "id": "tangent",
+     "start": 420.02,
+     "end": 432.009,
+     "cap": "**Gradient:** Check intersections with the **discriminant**: **Δ > 0** cuts twice (**secant**); **Δ = 0** touches at **1 point** (**tangent**, repeated factor **(x − k)² = 0**); **Δ < 0** misses completely!",
+     "who": "grad"
+    },
+    {
+     "id": "quadex",
+     "start": 432.309,
+     "end": 447.093,
+     "cap": "**Ananya:** First-quadrant intersection of **y = x + 2** and **x² + y² = 20**? Substituting gives **2x² + 4x − 16 = 0 → (x + 4)(x − 2) = 0**. Taking **x = 2 > 0** gives **y = 4**: **(2, 4)**!",
+     "who": "ananya"
+    }
+   ]
+  },
+  {
+   "id": "inequalities",
+   "title": "Quadratic inequalities & regions",
+   "short": "Inequalities",
+   "card": true,
+   "start": 447.993,
+   "end": 562.297,
+   "lines": [
+    {
+     "id": "bust",
+     "start": 449.793,
+     "end": 461.847,
+     "cap": "**Bound:** Back to **(x + 3)(x − 5) > 0** written as **−3 > x > 5**! Test **x = −4**: **(−1)(−9) = +9 > 0**, so **−4** IS a solution! Never apply **±√** across an inequality or guess from brackets!",
+     "who": "bound"
+    },
+    {
+     "id": "critdef",
+     "start": 462.147,
+     "end": 477.037,
+     "cap": "**Dr Tan:** Use the **4-step routine**! 1. Rearrange to **0** with **a > 0** — multiplying or dividing by a **negative** **flips** **<** and **>**! 2. Solve **ax² + bx + c = 0** for the **critical values** **r₁ < r₂**, where the sign changes.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "parabviz",
+     "start": 477.337,
+     "end": 489.092,
+     "cap": "**Gradient:** Sketch the U-parabola through **−3** and **5** — signs alternate **+, −, +**! Hook: **Less = Linked (1 sandwich)**: **< 0** gives **−3 < x < 5**! **Greater = Gapped (2 tails)**: **> 0** gives **x < −3 or x > 5**!",
+     "who": "grad"
+    },
+    {
+     "id": "tailsex",
+     "start": 489.392,
+     "end": 504.453,
+     "cap": "**Ananya:** Solve **2x² − 5x − 12 > 0**: already **a = 2 > 0**! **(2x + 3)(x − 4) = 0** gives critical values **−1.5** and **4**. Above the axis (**> 0**) means two outer tails: **x < −1.5 or x > 4**!",
+     "who": "ananya"
+    },
+    {
+     "id": "negflip",
+     "start": 504.753,
+     "end": 520.241,
+     "cap": "**Surd:** Negative **x²** trap: **15 + 2x − x² ≥ 0**! Multiply by **−1** and **FLIP ≥ to ≤**: **x² − 2x − 15 ≤ 0 → (x − 5)(x + 3) ≤ 0**. Valley with endpoints: **−3 ≤ x ≤ 5**!",
+     "who": "surd"
+    },
+    {
+     "id": "integers",
+     "start": 520.541,
+     "end": 534.899,
+     "cap": "**Ananya:** Integers satisfying **x² − 3x − 4 < 0**? **(x − 4)(x + 1) < 0** gives strict **−1 < x < 4**, so **0, 1, 2, 3** — excluding **−1** and **4**! Just like rocket safety envelopes finding altitude window **t₁ < t < t₂**!",
+     "who": "ananya"
+    },
+    {
+     "id": "regiondef",
+     "start": 535.199,
+     "end": 547.529,
+     "cap": "**Bound:** Now **graphical linear inequalities** — finding a **feasible region R**, the shaded zone where EVERY inequality holds! Hook: **Extra ink underneath (≤, ≥) = Extra ink on the line (Solid)**; strict **<, >** is **dashed**!",
+     "who": "bound"
+    },
+    {
+     "id": "regiontest",
+     "start": 547.829,
+     "end": 561.397,
+     "cap": "**Dr Tan:** Plot solid **x ≥ 1** and **y ≥ 0**, plus dashed **x + y < 5**. Test a clean point off the line — usually **(0, 0)**: **0 + 0 < 5** ✔! Shade the valid triangle and label region **R**!",
+     "who": "dr_tan"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 562.297,
+   "end": 655.183,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 564.097,
+     "end": 571.799,
+     "cap": "**Dr Tan:** Final bell in Room M9 — three memory hooks and six Edexcel 4MA1 traps that cost easy marks.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "hooks",
+     "start": 572.099,
+     "end": 584.067,
+     "cap": "**Ananya:** Hook 1: **DSA / SSS** — Different Signs Add, Same Signs Subtract. Hook 2: **Less = Linked, Greater = Gapped**. Hook 3: **Extra ink underneath (≤, ≥) = Solid line; strict (<, >) = Dashed**!",
+     "who": "ananya"
+    },
+    {
+     "id": "t1",
+     "start": 584.367,
+     "end": 596.441,
+     "cap": "**Surd:** Trap 1: dividing **x² = 7x** by **x** wipes out **x = 0**! Factor **x(x − 7) = 0** — and on “Show clear algebraic working”, show formula substitution or score **0 marks**!",
+     "who": "surd"
+    },
+    {
+     "id": "t2",
+     "start": 596.741,
+     "end": 608.667,
+     "cap": "**Ananya:** Trap 2: bare **−5² = −25**! Bracket **(−5)² = +25** inside **b² − 4ac**, and expand **(2x − 3)² = 4x² − 12x + 9** — never drop the middle term!",
+     "who": "ananya"
+    },
+    {
+     "id": "t3",
+     "start": 608.967,
+     "end": 619.996,
+     "cap": "**Bound:** Trap 3: on fraction equations, multiply the **RHS constant** (**= 1**) by the LCM too, expand **−3(x − 4) = −3x + 12**, and reject denominator zeros!",
+     "who": "bound"
+    },
+    {
+     "id": "t4",
+     "start": 620.296,
+     "end": 630.472,
+     "cap": "**Gradient:** Trap 4: on linear–quadratic systems, NEVER plug back into the circle or leave **x, y** unsorted! Substitute into the **linear** equation and pair **(x₁, y₁)** and **(x₂, y₂)**!",
+     "who": "grad"
+    },
+    {
+     "id": "t5",
+     "start": 630.772,
+     "end": 640.244,
+     "cap": "**Bound:** Trap 5: NEVER write **−3 > x > 5** or **and** for disjoint tails, and ALWAYS **flip** **<** and **>** when multiplying **−x² + 4x + 5 > 0** by **−1**!",
+     "who": "bound"
+    },
+    {
+     "id": "t6",
+     "start": 640.544,
+     "end": 654.283,
+     "cap": "**Dr Tan:** Trap 6: NEVER write **x² > 9 ⇒ x > ±3**! Sketch for **x < −3 or x > 3** — and draw **dashed** lines for strict inequalities like **y < 2x + 1**!",
+     "who": "dr_tan"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 655.183,
+   "end": 788.451,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 656.983,
+     "end": 663.788,
+     "cap": "**Ananya:** Five rapid-fire IGCSE Higher questions! Say each answer out loud before the timer finishes.",
+     "who": "ananya"
+    },
+    {
+     "id": "q1",
+     "start": 664.088,
+     "end": 673.197,
+     "cap": "**Dr Tan:** Solve **x² = 7x**, and find the discriminant **b² − 4ac** of **2x² − 5x − 6 = 0**.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a1",
+     "start": 677.497,
+     "end": 684.196,
+     "cap": "**Ananya:** **x = 0 or x = 7** (factor **x(x − 7) = 0**!), and **Δ = (−5)² − 4(2)(−6) = 25 + 48 = 73** (2 distinct roots)!",
+     "who": "ananya"
+    },
+    {
+     "id": "q2",
+     "start": 684.496,
+     "end": 692.048,
+     "cap": "**Bound:** Solve **4 ÷ (x − 1) + 3 ÷ (x + 2) = 1** — and state both excluded values first!",
+     "who": "bound"
+    },
+    {
+     "id": "a2",
+     "start": 696.348,
+     "end": 704.519,
+     "cap": "**Bound:** Excluded **x ≠ 1, −2**. Clearing gives **7x + 5 = x² + x − 2 ⇒ (x − 7)(x + 1) = 0**, so **x = 7** or **x = −1**!",
+     "who": "bound"
+    },
+    {
+     "id": "q3",
+     "start": 704.819,
+     "end": 712.264,
+     "cap": "**Gradient:** Solve **3x − 2y = 19** and **4x + 5y = 10**, and state which equation you check your pair in.",
+     "who": "grad"
+    },
+    {
+     "id": "a3",
+     "start": 716.564,
+     "end": 725.332,
+     "cap": "**Ananya:** **(5, −2)**! Scale by **5** and **2**, **ADD (DSA)**: **23x = 115 → x = 5, y = −2** — check in the **other** original equation (**15 + 4 = 19**)!",
+     "who": "ananya"
+    },
+    {
+     "id": "q4",
+     "start": 725.632,
+     "end": 731.84,
+     "cap": "**Surd:** What discriminant condition proves a line is a **tangent** — and which equation gives the partner **y**-values?",
+     "who": "surd"
+    },
+    {
+     "id": "a4",
+     "start": 736.14,
+     "end": 742.028,
+     "cap": "**Gradient:** **b² − 4ac = 0** (one repeated root!) proves tangency — and ALWAYS plug back into the **linear** equation!",
+     "who": "grad"
+    },
+    {
+     "id": "q5",
+     "start": 742.328,
+     "end": 751.117,
+     "cap": "**Dr Tan:** Solve **x² − 9 > 0** cleanly, and state whether **y < 2x + 1** uses a **dashed** or **solid** line.",
+     "who": "dr_tan"
+    },
+    {
+     "id": "a5",
+     "start": 755.417,
+     "end": 762.607,
+     "cap": "**Bound:** **x < −3 or x > 3** (two gapped tails with **or**!), and strict **<** uses a **dashed** line!",
+     "who": "bound"
+    },
+    {
+     "id": "outro",
+     "start": 762.907,
+     "end": 768.773,
+     "cap": "**Ananya:** How many did you nail? Head to **Practise** now for skill drills and IGCSE exam questions!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting1",
+     "start": 769.073,
+     "end": 780.081,
+     "cap": "**Ananya:** Peace offering, Room M9! **x(x − 5) = 0** with **x = 0** rescued in gold, **(2.8, 4.6)** & **(−2, −5)** from the line, and a parabola sketch for **x < −3 or x > 5**!",
+     "who": "ananya"
+    },
+    {
+     "id": "sting2",
+     "start": 780.381,
+     "end": 787.251,
+     "cap": "**Bound:** Zero rescued, **−1** sign-flip honoured, and dashed strict boundaries?! Not a single violation left — **Q.E.D.!**",
+     "who": "bound"
+    }
+   ]
+  }
+ ],
+ "total": 788.451
+}
