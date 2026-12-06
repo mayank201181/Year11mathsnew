@@ -330,7 +330,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
     { id: "rv-tricks", label: "🧩 Memory Tricks", show: mnemonics.length > 0 },
     { id: "rv-cards", label: "🃏 Flashcards", show: flashcards.length > 0 },
     { id: "rv-real", label: "🌍 Real World", show: realWorld.length > 0 },
-    { id: "rv-videos", label: "🎬 Videos", show: videos.length > 0 },
+    { id: "rv-videos", label: "🎬 YouTube searches", show: videos.length > 0 },
   ].filter((n) => n.show);
 
   if (!nav.length) {
@@ -490,7 +490,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
       ) : null}
 
       {videos.length ? (
-        <Block id="rv-videos" icon="🎬" title="Further Video Explainers" intro="Extra exam walkthroughs on YouTube (opens in a new tab).">
+        <Block id="rv-videos" icon="🎬" title="YouTube topic searches" intro="Curated YouTube search queries for this topic. They open YouTube search results in a new tab.">
           <ul className="grid gap-3 sm:grid-cols-2">
             {videos.map((v, i) => (
               <li key={i}>
@@ -500,7 +500,7 @@ export function LearnSmart({ topic }: { topic: Topic }) {
                   </span>
                   <span className="min-w-0 flex-1">
                     <span className="block font-bold leading-snug">{v.title}</span>
-                    <span className="block text-sm text-ink-2">{v.channel}</span>
+                    <span className="block text-sm text-ink-2">YouTube topic search · {v.channel}</span>
                   </span>
                   <span aria-hidden className="text-ink-2">
                     ↗
