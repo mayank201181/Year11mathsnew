@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The 1.414 Incident",
     "dek": "Ananya rounds root two mid-working, Surd stages a protest, Bound slaps error intervals on a sprinter, and Room M9 masters bounds, indices, and surds — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "tep6AL4QaqI"
   },
   "algebra-quadratics": {
     "href": "/lessons/sitcom-algebra-quadratics.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Illegal Cancellation",
     "dek": "Ananya cancels x squared across a plus sign, Gradient defends a parabola vertex, Surd demands full factorisation, and Room M9 conquers quadratics, algebraic fractions, and proof — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Wye-P5uhzWM"
   },
   "equations-inequalities": {
     "href": "/lessons/sitcom-equations-inequalities.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Vanishing Zero",
     "dek": "Ananya divides by x and wipes out zero, Surd guards the discriminant, Gradient intersects lines with circles, and Bound sketches quadratic inequalities and shaded regions — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "yawm7EVeB7M"
   },
   "sequences-functions-graphs": {
     "href": "/lessons/sitcom-sequences-functions-graphs.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Wrong-Way Shift",
     "dek": "Ananya shifts f of x plus three the wrong way, mistakes f inverse for a reciprocal, and Room M9 conquers arithmetic series, functions, curves, and graph transformations — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "y7N4R211mTc"
   },
   "calculus-kinematics": {
     "href": "/lessons/sitcom-calculus-kinematics.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Zero-Gradient Crisis",
     "dek": "Ananya differentiates a fraction top and bottom separately, fires SUVAT at a cubic particle, and pushes Gradient to instantaneous rest before Room M9 masters curves, optimisation, and kinematics — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "oFrjOR_ErAg"
   },
   "mensuration-circles": {
     "href": "/lessons/sitcom-mensuration-circles.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Bowtie Verdict",
     "dek": "Ananya writes bowtie rule on a circle proof, forgets a solid hemisphere's flat base, and skips the linear bridge before Room M9 conquers 3D mensuration, similarity, and circle theorems — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "XasRH_hB_QU"
   },
   "trigonometry-3d": {
     "href": "/lessons/sitcom-trigonometry-3d.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Obtuse 55.5° Incident",
     "dek": "Ananya writes 55.5° for an obtuse angle, Surd rescues exact root-three ratios, 3D shadows unfold off the floor, and Room M9 tames Sine, Cosine, bearings, and trig waves — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "GmOw23exu6I"
   },
   "vectors-sets-stats": {
     "href": "/lessons/sitcom-vectors-sets-stats.html",
@@ -73,6 +81,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "The Missing Shared Point",
     "dek": "Ananya declares parallel vectors collinear without a shared point, conjures a phantom tenth counter without replacement, and draws unequal histogram bars by raw frequency before Room M9 fixes all five skills — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "1eHemTEPhuM"
   }
 };
