@@ -85,7 +85,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m1-q06",
         question:
-          "Which set notation represents the shaded Venn region containing elements that belong to set {{P}} **only** (in {{P}}, and not in {{Q}})?",
+          "Which set notation represents the region of a Venn diagram containing the elements that belong to set {{P}} **only** (in {{P}}, and not in {{Q}})?",
         options: ["{{(P ∩ Q)'}}", "{{P ∩ Q'}}", "{{P ∪ Q'}}", "{{P' ∩ Q}}"],
         answerIndex: 1,
         explanation:
@@ -157,7 +157,7 @@ export const mcqPapers: Paper[] = [
           "Cumulative frequency counts values less than or equal to the **upper class boundary**, so plot at {{(35, 48)}}. {{(27.5, 48)}} uses the midpoint — midpoints are for grouped mean, never cumulative frequency!",
         difficulty: "warmup",
         guideRef: "cumulative-frequency-quartiles",
-        hints: ["Cumulative frequency answers 'how many are <= upper limit?'."],
+        hints: ["Cumulative frequency answers 'how many are ≤ the upper limit?'."],
         strategy: "Plot CF at upper boundaries",
       },
       {
@@ -269,7 +269,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Even numbers {{E}} and odd numbers {{O}} have no elements in common, so their intersection is the empty set {{∅}} with cardinality {{n(∅) = 0}}. Writing `{{ {0} }}` is a classic error because zero is itself an element, so `{{ {0} }}` has cardinality {{1}}.",
+          "Even numbers {{E}} and odd numbers {{O}} have no elements in common, so their intersection is the empty set {{∅}} with cardinality {{n(∅) = 0}}. Writing `{0}` is a classic error because zero is itself an element, so `{0}` has cardinality {{1}}.",
         difficulty: "warmup",
         guideRef: "sets-venn-diagrams",
         hints: [
@@ -517,7 +517,7 @@ export const mcqPapers: Paper[] = [
         options: ["Both sets achieved the same average mark (68%), and Set A's marks were more consistent (smaller IQR).", "Set B performed better overall because its IQR of 24% is higher than 11%.", "Both sets achieved the same average mark, and Set A's marks are more accurate.", "Set B's marks were more consistent because 24% covers a wider range of students."],
         answerIndex: 0,
         explanation:
-          "Median measures central average (equal at {{68%}}), while IQR measures spread of the middle {{50%}}: a **smaller** IQR ({{11% < 24%}}) means **less spread / more consistent** marks. Edexcel explicitly penalises saying 'more accurate' for spread!",
+          "Median measures central average (equal at {{68%}}), while IQR measures spread of the middle {{50%}}: a **smaller** IQR ({{11% < 24%}}) means **less spread / more consistent** marks. 'More accurate' says nothing about spread: accuracy means closeness to a true value.",
         difficulty: "core",
         guideRef: "cumulative-frequency-quartiles",
         hints: [
@@ -1066,7 +1066,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{3*sqrt(5)}}", "{{3*sqrt(3)}}", "{{5*sqrt(3)}}", "{{9}}"],
         answerIndex: 0,
         explanation:
-          "By Pythagoras, {{|w| = sqrt((-6)^2 + 3^2) = sqrt(36 + 9) = sqrt(45) = sqrt(9 * 5) = 3*sqrt(5)}}. {{3*sqrt(3)}} comes from writing {{-6^2 = -36}} and computing {{sqrt(36 - 9) = sqrt(27)}}, while {{9}} adds {{6 + 3}} without squaring.",
+          "By Pythagoras, {{|w| = sqrt((-6)^2 + 3^2) = sqrt(36 + 9) = sqrt(45) = sqrt(9 * 5) = 3*sqrt(5)}}. {{3*sqrt(3)}} comes from subtracting the squares, {{sqrt(36 - 9) = sqrt(27)}}, while {{9}} adds {{6 + 3}} without squaring.",
         difficulty: "core",
         guideRef: "vector-geometry-proofs",
         hints: [
@@ -1096,7 +1096,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m4-q04",
         question:
-          "To prove that points {{D}}, {{E}}, and {{F}} lie on a straight line, Amina correctly simplifies {{DE = 4(2a - b)}} and {{EF = 6(2a - b)}} and writes {{EF = (3/2) * DE}}. Which additional statement is **essential** to earn full marks on Edexcel 4MA1?",
+          "To prove that points {{D}}, {{E}}, and {{F}} lie on a straight line, Amina correctly simplifies {{DE = 4(2a - b)}} and {{EF = 6(2a - b)}} and writes {{EF = (3/2) * DE}}. Which additional statement **completes the proof**?",
         options: [
           "State that {{EF}} is longer than {{DE}} because {{3/2 > 1}}.",
           "State that {{DE}} and {{EF}} are parallel and share the common point {{E}}.",
@@ -1105,7 +1105,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Showing {{EF = (3/2) * DE}} only proves the two segments are **parallel** (like railway tracks). To force them onto the same straight line, Edexcel requires stating BOTH that they are parallel AND that they share the common point {{E}}. Comparing lengths ({{3/2 > 1}}) never proves collinearity.",
+          "Showing {{EF = (3/2) * DE}} only proves the two segments are **parallel** (like railway tracks). To put them on the same straight line you need BOTH facts: they are parallel AND they share the common point {{E}}. Comparing lengths ({{3/2 > 1}}) never proves collinearity.",
         difficulty: "core",
         guideRef: "vector-geometry-proofs",
         hints: [
@@ -1174,7 +1174,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m4-q08",
         question:
-          "Which shaded Venn region is described by the set expression {{(A ∩ B') ∪ (A' ∩ B)}}?",
+          "Which region of a Venn diagram is described by the set expression {{(A ∩ B') ∪ (A' ∩ B)}}?",
         options: [
           "Elements that belong to both {{A}} and {{B}}.",
           "Elements that belong to **exactly one** of {{A}} or {{B}}.",
@@ -2061,7 +2061,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{24.5}}", "{{40}}", "{{20}}", "{{28.5}}"],
         answerIndex: 0,
         explanation:
-          "{{Q_1}} sits at {{CF = 80/4 = 20}} between {{(20, 10)}} and {{(40, 35)}}: {{Q_1 = 20 + ((20 - 10)/(35 - 10)) * 20 = 20 + 8 = 28}}. {{Q_3}} sits at {{CF = 3(80)/4 = 60}} between {{(40, 35)}} and {{(60, 75)}}: {{Q_3 = 40 + ((60 - 35)/(75 - 35)) * 20 = 40 + 12.5 = 52.5}}. Thus {{IQR = 52.5 - 28 = 24.5}}. {{40}} subtracts the vertical CF targets {{60 - 20}} instead of horizontal marks!",
+          "{{Q_1}} sits at {{CF = 80/4 = 20}} between {{(20, 10)}} and {{(40, 35)}}: {{Q_1 = 20 + ((20 - 10)/(35 - 10)) * 20 = 20 + 8 = 28}}. {{Q_3}} sits at {{CF = (3 * 80)/4 = 60}} between {{(40, 35)}} and {{(60, 75)}}: {{Q_3 = 40 + ((60 - 35)/(75 - 35)) * 20 = 40 + 12.5 = 52.5}}. Thus {{IQR = 52.5 - 28 = 24.5}}. {{40}} subtracts the vertical CF targets {{60 - 20}} instead of horizontal marks!",
         difficulty: "challenge",
         guideRef: "cumulative-frequency-quartiles",
         hints: [

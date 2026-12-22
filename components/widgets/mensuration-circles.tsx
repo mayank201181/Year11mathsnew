@@ -72,7 +72,7 @@ function CircleTheoremsLab() {
       title="Interactive Circle Theorems & Secant Power Explorer"
       tryThis={[
         "In **Centre & Cyclic**, slide point C left and right along the major arc — notice {{∠ACB}} never changes!",
-        "Switch to **Alternate Segment** and move C around the circle to verify {{∠ACB = ∠BAT}} everywhere.",
+        "Switch to **Alternate Segment** and slide C along that segment to verify {{∠ACB = ∠BAT}} at every position (on the other arc it would be {{180° - ∠BAT}}).",
         "Switch to **Tangent–Secant** and compare {{PT^2}} against {{PA * PB}} (and the classic trap {{PA * AB}}).",
       ]}
       caption={
@@ -386,7 +386,7 @@ function FrustumSimilaritySlicer() {
             value={cutPct}
             min={20}
             max={80}
-            step={5}
+            step={1}
             onChange={setCutPct}
             format={(v) => `${v}%`}
           />

@@ -137,11 +137,11 @@ export const paper: ExamPaper = {
       topicId: "calculus-kinematics",
       guideRef: "gradients-tangents-normals",
       difficulty: "core",
-      question: "A curve has equation {{y = 2*sqrt(x) + 3}} for {{x > 0}}. Find the equation of the **normal** to the curve at the point {{(4, 7)}}. Give your answer in the form {{y = mx + c}}.",
+      question: "A curve has equation {{y = 9 - 8/x}} for {{x > 0}}. Find the equation of the **normal** to the curve at the point {{(4, 7)}}. Give your answer in the form {{y = mx + c}}.",
       answer: { type: "expression", expr: "-2x + 15", form: "simplified", display: "y = −2x + 15" },
       solution: [
-        "Rewrite {{y = 2x^(1/2) + 3}} and differentiate: {{dy/dx = x^(-1/2) = 1/sqrt(x)}}.",
-        "At {{x = 4}}, tangent gradient {{m_T = 1/sqrt(4) = 1/2}}.",
+        "Rewrite {{y = 9 - 8x^(-1)}} and differentiate: {{dy/dx = 8x^(-2) = 8/x^2}}.",
+        "At {{x = 4}}, tangent gradient {{m_T = 8/4^2 = 1/2}}.",
         "The normal is perpendicular to the tangent, so {{m_N = -1 / m_T = -2}}.",
         "Equation through {{(4, 7)}}: {{y - 7 = -2(x - 4) => y = -2x + 15}}.",
       ],
@@ -149,7 +149,7 @@ export const paper: ExamPaper = {
         { spec: { type: "expression", expr: "0.5x + 5" }, feedback: "y = 0.5x + 5 is the TANGENT — the NORMAL is perpendicular, so flip and negate the gradient to m = −2!" },
       ],
       commonError: "Finding the equation of the tangent (m = 1/2) instead of the perpendicular normal (m = −2).",
-      hints: ["Differentiate {{2x^(1/2) + 3}} to get {{m_T = 1/sqrt(x)}} at {{x = 4}}.", "Use {{m_N = -1 / m_T}} for the normal gradient, then apply {{y - 7 = m_N(x - 4)}}."],
+      hints: ["Differentiate {{9 - 8x^(-1)}} to get {{dy/dx = 8/x^2}}, then substitute {{x = 4}} to find {{m_T}}.", "Use {{m_N = -1 / m_T}} for the normal gradient, then apply {{y - 7 = m_N(x - 4)}}."],
     },
     {
       kind: "mcq",
@@ -250,7 +250,7 @@ export const paper: ExamPaper = {
       modelAnswer:
         "1. On average, staff at Office B have longer daily commute times than staff at Office A because Office B has a higher median (39 minutes > 32 minutes). 2. Commute times at Office A are more consistent (less varied/spread out) than at Office B because Office A has a smaller interquartile range (11 minutes < 18 minutes).",
       markScheme: [
-        { point: "Correctly compares both statistics numerically (median 39 vs 32 and IQR 11 vs 18)", keywords: ["39", "32", "11", "18"] },
+        { point: "Compares both statistics correctly: Office B has the higher median (39 vs 32) and the higher IQR (18 vs 11). Saying which is higher or lower is enough; the figures need not be quoted", keywords: ["39", "32", "11", "18"] },
         { point: "Interprets the median IN CONTEXT (e.g. on average Office B commutes are longer / Office A commutes are shorter)", keywords: ["on average", "longer", "shorter", "quicker"] },
         { point: "Interprets the IQR IN CONTEXT (e.g. Office A commute times are more consistent / less varied / less spread out)", keywords: ["consistent", "varied", "spread", "variation"] },
       ],
@@ -267,18 +267,18 @@ export const paper: ExamPaper = {
       topicId: "trigonometry-3d",
       guideRef: "three-dimensional-trig",
       difficulty: "core",
-      question: "A right triangular prism has a horizontal rectangular base {{ABCD}} with {{AB = 8}} cm and {{BC = 15}} cm. Its vertical end {{ABE}} is a right-angled triangle with {{AE = 6}} cm vertically above {{A}} (and {{DF = 6}} cm vertically above {{D}}). Calculate the size of the angle between the sloping rectangular face {{BCFE}} and the horizontal base {{ABCD}}, in degrees correct to 1 decimal place.",
+      question: "A right triangular prism has a horizontal rectangular base {{ABCD}} with {{AB = 8}} cm and {{BC = 15}} cm. Its vertical end {{ABE}} is a right-angled triangle with {{AE = 6}} cm vertically above {{A}} (and {{DF = 6}} cm vertically above {{D}}). {{BCFE}} is the sloping rectangular face. Calculate the size of the angle between the sloping edge {{EB}} and the horizontal base {{ABCD}}, in degrees correct to 1 decimal place.",
       answer: { type: "number", value: 36.9, tolerance: 0.08, display: "36.9°" },
       solution: [
-        "The two planes {{BCFE}} and {{ABCD}} meet along the line {{BC}}.",
-        "Both {{AB}} (in the base) and {{EB}} (in the sloping face) are perpendicular to the hinge line {{BC}}, so the angle between the planes is angle {{ABE}}.",
+        "{{E}} is vertically above {{A}}, so the projection (shadow) of {{EB}} on the base {{ABCD}} is {{AB}}.",
+        "The angle between a line and a plane is the angle between the line and its projection, so the required angle is angle {{ABE}}.",
         "In right-angled triangle {{ABE}}: {{tan(ABE) = AE / AB = 6 / 8 = 0.75 => angle ABE = arctan(0.75) = 36.87...° = 36.9°}} (1 d.p.).",
       ],
       traps: [
-        { spec: { type: "number", value: 19.4, tolerance: 0.1 }, feedback: "19.4° is the angle of the space diagonal CE — for the angle between TWO PLANES, measure perpendicular to their line of intersection BC!" },
+        { spec: { type: "number", value: 19.4, tolerance: 0.1 }, feedback: "19.4° is the angle the diagonal CE makes with the base — the question asks about the edge EB, whose projection on the base is AB = 8, not AC = 17!" },
       ],
-      commonError: "Using the base diagonal AC = 17 cm instead of taking lines AB and EB perpendicular to the intersection edge BC.",
-      hints: ["To find the angle between two planes, pick two lines perpendicular to their shared edge {{BC}}.", "Look at the vertical end triangle {{ABE}} where {{AB = 8}} cm and {{AE = 6}} cm."],
+      commonError: "Using the base diagonal AC = 17 cm (the projection of CE) instead of AB = 8 cm (the projection of the edge EB).",
+      hints: ["To find the angle between a line and a plane, drop a perpendicular from {{E}} to the base: it lands at {{A}}, so the projection of {{EB}} is {{AB}}.", "Look at the vertical end triangle {{ABE}} where {{AB = 8}} cm and {{AE = 6}} cm."],
     },
     {
       kind: "mcq",
@@ -290,8 +290,8 @@ export const paper: ExamPaper = {
       options: ["{{(2, 16)}}, local minimum", "{{(2, 0)}}, local maximum", "{{(2, 16)}}, local maximum", "{{(4, -16)}}, local minimum"],
       answerIndex: 2,
       explanation:
-        "{{dy/dx = 12 - 3x^2 = 0 => x^2 = 4}}, so {{x = 2}} for {{x > 0}}. At {{x = 2}}, {{y = 12(2) - 8 = 16}}. Since {{d^2y/dx^2 = -6x = -12 < 0}} at {{x = 2}} (gradient goes from {{+}} to {{0}} to {{-}}), {{(2, 16)}} is a local maximum.",
-      hints: ["Solve {{dy/dx = 12 - 3x^2 = 0}} for {{x > 0}}.", "Substitute {{x = 2}} into {{y}} and check the sign of {{d^2y/dx^2 = -6x}}."],
+        "{{dy/dx = 12 - 3x^2 = 0 => x^2 = 4}}, so {{x = 2}} for {{x > 0}}. At {{x = 2}}, {{y = 12(2) - 8 = 16}}. Since {{(d^2y)/(dx^2) = -6x = -12 < 0}} at {{x = 2}} (gradient goes from {{+}} to {{0}} to {{-}}), {{(2, 16)}} is a local maximum.",
+      hints: ["Solve {{dy/dx = 12 - 3x^2 = 0}} for {{x > 0}}.", "Substitute {{x = 2}} into {{y}} and check the sign of {{(d^2y)/(dx^2) = -6x}}."],
     },
     {
       kind: "short",
@@ -356,7 +356,7 @@ export const paper: ExamPaper = {
       topicId: "equations-inequalities",
       guideRef: "quadratic-and-graphical-inequalities",
       difficulty: "challenge",
-      question: "Find the **largest integer** value of {{k}} for which the quadratic equation {{2x^2 - 6x + k = 0}} has **two distinct real roots**.",
+      question: "**Extension (not on the 4MA1 specification).** Find the **largest integer** value of {{k}} for which the quadratic equation {{2x^2 - 6x + k = 0}} has **two distinct real roots**.",
       answer: { type: "number", value: 4 },
       solution: [
         "Two distinct real roots requires discriminant {{b^2 - 4ac > 0}} (strictly positive).",
@@ -427,8 +427,8 @@ export const paper: ExamPaper = {
       answer: { type: "fraction", n: 13, d: 35, simplest: true },
       solution: [
         "Notice Bag B increases from {{6}} counters to {{7}} counters after the transfer!",
-        "Case 1 (Red transferred): {{P(R_A then R_B) = (3/5) * (3/7) = 9/35}}.",
-        "Case 2 (White transferred): {{P(W_A then R_B) = (2/5) * (2/7) = 4/35}}.",
+        "Case 1 (Red transferred): P(red from A, then red from B) {{= (3/5) * (3/7) = 9/35}}.",
+        "Case 2 (White transferred): P(white from A, then red from B) {{= (2/5) * (2/7) = 4/35}}.",
         "Add mutually exclusive branches: {{9/35 + 4/35 = 13/35}}.",
       ],
       traps: [
@@ -438,7 +438,7 @@ export const paper: ExamPaper = {
       hints: [
         "Draw a two-stage tree diagram: transfer Red ({{3/5}}) or transfer White ({{2/5}}).",
         "Update BOTH the red count and the total count ({{7}}) inside Bag B on each branch!",
-        "Sum {{P(R_A and R_B) + P(W_A and R_B)}}.",
+        "Add P(red from A, then red from B) and P(white from A, then red from B).",
       ],
     },
     {
@@ -448,20 +448,20 @@ export const paper: ExamPaper = {
       guideRef: "stationary-points-optimisation",
       difficulty: "challenge",
       marks: 4,
-      question: "A curve {{C}} has equation {{y = x^3 - 9x^2 + 24x - 10}}. Find the coordinates of both stationary points on {{C}}, and determine with clear calculus justification which stationary point is a local maximum and which is a local minimum.",
+      question: "A curve {{C}} has equation {{y = x^3 - 9x^2 + 24x - 10}}. Find the coordinates of both stationary points on {{C}}, and determine, giving a reason, which stationary point is a local maximum and which is a local minimum.",
       modelAnswer:
         "Differentiate: dy/dx = 3x² − 18x + 24. At stationary points dy/dx = 0: 3(x² − 6x + 8) = 3(x − 2)(x − 4) = 0, giving x = 2 and x = 4. Substituting into y gives y(2) = 8 − 36 + 48 − 10 = 10 and y(4) = 64 − 144 + 96 − 10 = 6, so the stationary points are (2, 10) and (4, 6). Using the second derivative d²y/dx² = 6x − 18: at x = 2, d²y/dx² = −6 < 0 so (2, 10) is a local maximum; at x = 4, d²y/dx² = +6 > 0 so (4, 6) is a local minimum.",
       markScheme: [
         { point: "Differentiates accurately to get dy/dx = 3x² − 18x + 24", keywords: ["3x^2 - 18x + 24", "3x² − 18x + 24", "3x² - 18x + 24"] },
         { point: "Sets dy/dx = 0 and solves to find x = 2 and x = 4", keywords: ["= 0", "x = 2", "x = 4"] },
         { point: "Finds both full coordinates (2, 10) and (4, 6)", keywords: ["(2, 10)", "(4, 6)"] },
-        { point: "Justifies nature via d²y/dx² = 6x − 18 (or gradient sign test) showing (2, 10) maximum and (4, 6) minimum", keywords: ["6x - 18", "6x − 18", "< 0", "> 0", "sign", "maximum", "minimum"] },
+        { point: "Justifies nature with any valid reason — d²y/dx² = 6x − 18, a gradient sign test, or the shape of a positive cubic (maximum first, then minimum) — showing (2, 10) maximum and (4, 6) minimum", keywords: ["6x - 18", "6x − 18", "< 0", "> 0", "sign", "maximum", "minimum"] },
       ],
-      commonError: "Asserting '(2, 10) is max because 10 > 6' without showing a second-derivative or gradient-sign test (loses justification mark!).",
+      commonError: "Asserting '(2, 10) is max because 10 > 6' without a valid reason: a second-derivative test, a gradient-sign test or the shape of a positive cubic (loses the justification mark!).",
       hints: [
         "Differentiate to find {{dy/dx}} and solve {{dy/dx = 0}}.",
         "Substitute both {{x}}-values into {{y = x^3 - 9x^2 + 24x - 10}} to get full coordinates.",
-        "Evaluate {{d^2y/dx^2 = 6x - 18}} at both {{x}}-values (negative = max, positive = min).",
+        "Evaluate {{(d^2y)/(dx^2) = 6x - 18}} at both {{x}}-values (negative = max, positive = min).",
       ],
     },
   ],

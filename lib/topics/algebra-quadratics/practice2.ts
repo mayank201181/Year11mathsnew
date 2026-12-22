@@ -44,15 +44,15 @@ export const morePapers: Paper[] = [
           "Expanding each part inside brackets gives {{(9x^2 + 24x + 16) - (x^2 - 4x + 4) - (8x^2 + 24x)}}. Distributing the minus signs produces {{9x^2 + 24x + 16 - x^2 + 4x - 4 - 8x^2 - 24x}}, where the {{x^2}} terms cancel and the remaining terms simplify to {{4x + 12}}. Factorising gives {{4(x + 3)}}; since {{x + 3}} is an integer, four times it is always divisible by four.",
         markScheme: [
           {
-            point: "M1: Expands (3x + 4)² accurately as 9x² + 24x + 16",
+            point: "M1: Expands (3x + 4)² accurately as 9x² + 24x + 16 (or writes (3x + 4)² − (x − 2)² as (2x + 6)(4x + 2) by the difference of two squares)",
             keywords: ["9x^2 + 24x + 16", "9x^2+24x+16"],
           },
           {
-            point: "M1: Expands (x − 2)² = x² − 4x + 4 and 8(x² + 3x) = 8x² + 24x",
+            point: "M1: Expands (x − 2)² = x² − 4x + 4 and 8(x² + 3x) = 8x² + 24x (or (2x + 6)(4x + 2) = 8x² + 28x + 12 and 8(x² + 3x) = 8x² + 24x)",
             keywords: ["x^2 - 4x + 4", "x^2-4x+4", "8x^2 + 24x"],
           },
           {
-            point: "A1: Distributes minus signs accurately (−x² + 4x − 4 − 8x² − 24x) to reach 4x + 12",
+            point: "A1: Subtracts accurately with every sign shown, e.g. − x² + 4x − 4 − 8x² − 24x (or 8x² + 28x + 12 − 8x² − 24x), to reach 4x + 12",
             keywords: ["- x^2 + 4x - 4", "-x^2 + 4x - 4", "9x^2 + 24x + 16 - x^2 + 4x - 4"],
           },
           {
@@ -112,7 +112,7 @@ export const morePapers: Paper[] = [
             keywords: ["3(4(x + 2)^2 - 9(x - 1)^2)", "-15x^2 + 102x + 21", "common factor 3"],
           },
           {
-            point: "M1: Rewrites as compound difference of two squares with (2x + 4)² − (3x − 3)²",
+            point: "M1: Rewrites as compound difference of two squares with (2x + 4)² − (3x − 3)² (or, after expanding, splits the middle term of −5x² + 34x + 7, e.g. 35x − x)",
             keywords: ["(2x + 4)^2 - (3x - 3)^2", "2x + 4", "-5x^2 + 34x + 7"],
           },
           {
@@ -154,7 +154,7 @@ export const morePapers: Paper[] = [
             keywords: ["(3, 5)", "(3,5)"],
           },
           {
-            point: "R1: Explains 2(x − 3)² ≥ 0 so minimum y is 5 > 0, hence y is never zero",
+            point: "R1: Explains 2(x − 3)² ≥ 0 so minimum y is 5 > 0, hence y is never zero (or: the lowest point (3, 5) is above the x-axis and the curve opens upwards)",
             keywords: [">= 0", "≥ 0", ">= 5", "≥ 5", "never equal zero", "strictly above"],
           },
         ],
@@ -317,7 +317,7 @@ export const morePapers: Paper[] = [
             keywords: ["2n + 2", "2n+2", "2n - 2", "2n-2"],
           },
           {
-            point: "M1: Expands (2n + 2)² accurately as 4n² + 8n + 4 (or (2n − 2)² as 4n² − 8n + 4)",
+            point: "M1: Expands (2n + 2)² accurately as 4n² + 8n + 4 (or (2n − 2)² as 4n² − 8n + 4), or uses the difference of two squares, e.g. 2(4n + 2)",
             keywords: ["4n^2 + 8n + 4", "4n^2+8n+4", "4n^2 - 8n + 4"],
           },
           {
@@ -527,11 +527,11 @@ export const morePapers: Paper[] = [
           "With leading coefficient {{2}} and vertex {{(-3, -7)}}, write the curve directly in completed-square form: {{y = 2(x + 3)^2 - 7}}. Expand the square first: {{y = 2(x^2 + 6x + 9) - 7 = 2x^2 + 12x + 18 - 7 = 2x^2 + 12x + 11}}. Comparing coefficients gives {{b = 12}} and {{c = 11}}. Setting {{x = 0}} shows the {{y}}-intercept is {{(0, 11)}}.",
         markScheme: [
           {
-            point: "M1: Writes vertex form with a = 2 and flipped inner sign: y = 2(x + 3)² − 7",
+            point: "M1: Writes vertex form with a = 2 and flipped inner sign: y = 2(x + 3)² − 7 (or solves 4x + b = 0 at x = −3, by differentiating or from x = −b/(2a))",
             keywords: ["2(x + 3)^2 - 7", "2(x+3)^2-7"],
           },
           {
-            point: "M1: Expands 2(x² + 6x + 9) − 7 accurately to 2x² + 12x + 11",
+            point: "M1: Expands 2(x² + 6x + 9) − 7 accurately to 2x² + 12x + 11 (or substitutes x = −3, y = −7 and b = 12 to find c)",
             keywords: ["2(x^2 + 6x + 9) - 7", "2x^2 + 12x + 18 - 7", "2x^2 + 12x + 11"],
           },
           {
@@ -582,7 +582,7 @@ export const morePapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "algebraic-fractions",
         hints: [
-          "Rewrite {{-2}} as {{-2(x - 2)(x + 3)/((x - 2)(x + 3))}} so all three parts share the LCD.",
+          "Rewrite {{-2}} as {{(-2(x - 2)(x + 3))/((x - 2)(x + 3))}} so all three parts share the LCD.",
           "Expand {{(x - 2)(x + 3) = x^2 + x - 6}} inside brackets before multiplying by {{-2}}.",
           "Watch {{-2 * (-6) = +12}} when collecting the constant terms.",
         ],

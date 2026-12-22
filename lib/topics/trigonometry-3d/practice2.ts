@@ -15,11 +15,11 @@ export const morePapers: Paper[] = [
           "Substitute exact values {{sin 45° = sqrt(2)/2}}, {{cos 45° = sqrt(2)/2}}, {{tan 30° = sqrt(3)/3}} and {{sin 60° = sqrt(3)/2}}. The bracket simplifies to {{(sqrt(2)/2 + sqrt(2)/2)^2 = (sqrt(2))^2 = 2}}. The product term evaluates to {{4 * (sqrt(3)/3) * (sqrt(3)/2) = 4 * (3/6) = 2}}. Adding both parts gives {{2 + 2 = 4}} as required.",
         markScheme: [
           {
-            point: "B1: Substitutes all four exact surd values accurately (√2/2, √2/2, √3/3 and √3/2)",
+            point: "B1: Substitutes all four exact surd values accurately (√2/2 or 1/√2 twice, √3/3 or 1/√3, and √3/2)",
             keywords: ["sqrt(2)/2", "√2/2", "sqrt(3)/3", "√3/3"],
           },
           {
-            point: "M1: Simplifies (√2/2 + √2/2)² = (√2)² = 2",
+            point: "M1: Simplifies (√2/2 + √2/2)² = (√2)² = 2, or expands to ½ + 1 + ½ = 2",
             keywords: ["(sqrt(2))^2 = 2", "(√2)² = 2", "(sqrt(2))^2", "= 2."],
           },
           {
@@ -47,7 +47,7 @@ export const morePapers: Paper[] = [
           "Because the horizontal eyeline is parallel to the sea, alternate angles give angles of elevation {{37°}} at {{P}} and {{19°}} at {{Q}}. Horizontal distance to {{P}} is {{d_P = 48 / (tan 37°) = 63.698...}} m. Horizontal distance to {{Q}} is {{d_Q = 48 / (tan 19°) = 139.402...}} m. Subtracting gives separation {{PQ = 139.402 - 63.698 = 75.704... = 75.7}} m (1 d.p.).",
         markScheme: [
           {
-            point: "B1: Transfers angles of depression via alternate angles to angles of elevation 37° and 19° at sea level",
+            point: "B1: Places both angles correctly: 37° at P and 19° at Q (alternate angles), or 53° and 71° between the tower and each line of sight",
             keywords: ["alternate", "elevation", "eyeline"],
           },
           {
@@ -327,7 +327,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Forgetting to multiply speeds by {{2}} hours, or adding {{32.2°}} onto {{222°}} (giving {{254°}}) instead of checking the sketch to see {{B}} lies South-South-West of {{A}} ({{222° - 32.2° = 190°}}).",
+          "Forgetting to multiply speeds by {{2}} hours, or adding {{32.2°}} onto {{222°}} (giving {{254°}}) instead of checking the sketch to see {{B}} lies just west of due South from {{A}} ({{222° - 32.2° = 189.8°}}, so {{190°}}).",
         difficulty: "core",
         guideRef: "bearings-and-trig-graphs",
         hints: [
@@ -397,7 +397,7 @@ export const morePapers: Paper[] = [
             keywords: ["sqrt(6)/3", "√6/3", "sqrt(3)/3", "√3/3"],
           },
           {
-            point: "A1: Verifies (√6/3)² + (√3/3)² = 6/9 + 3/9 = 1 explicitly",
+            point: "A1: Verifies (√6/3)² + (√3/3)² = 6/9 + 3/9 = 1 explicitly (or 2/3 + 1/3 = 1 from √2/√3 and 1/√3)",
             keywords: ["6/9 + 3/9", "9/9"],
           },
           {
@@ -538,7 +538,7 @@ export const morePapers: Paper[] = [
           "(a) By the Sine Rule, {{sin(angle GKH) / 15 = (sin 37°) / 10 => sin(angle GKH) = (15 sin 37°)/10 = 0.90272... < 1}}. Because {{sin(180° - theta) = sin theta}} and {{HK = 10 < GH = 15}}, both acute {{angle GKH = 64.52° = 64.5°}} and obtuse {{angle GKH = 180° - 64.52° = 115.48° = 115.5°}} give valid triangles (since {{37° + 115.5° = 152.5° < 180°}}). (b) With obtuse {{angle GKH = 115.48°}}, {{angle GHK = 180° - 37° - 115.48° = 27.52°}}. By the Sine Rule, {{GK = (10 sin 27.52°)/(sin 37°) = 7.677...}} cm, so perimeter {{= 15 + 10 + 7.677 = 32.677... = 32.7}} cm (1 d.p.).",
         markScheme: [
           {
-            point: "M1: Applies Sine Rule sin(∠GKH) = (15 sin 37°)/10 ≈ 0.9027 < 1 and notes sin(180° − θ) = sin θ gives two valid angles",
+            point: "M1: Applies Sine Rule sin(∠GKH) = (15 sin 37°)/10 ≈ 0.9027 < 1 and notes sin(180° − θ) = sin θ gives two valid angles (or shows 15 sin 37° ≈ 9.03 < 10 < 15)",
             keywords: ["0.902", "0.903", "180° - theta", "152.5"],
           },
           {
@@ -746,7 +746,7 @@ export const morePapers: Paper[] = [
             keywords: ["0.5", "1/2", "4 sin(2x) = 2"],
           },
           {
-            point: "M1: Doubles the search interval to 0° ≤ 2x ≤ 720° and finds first-cycle roots 30° and 150°",
+            point: "M1: Finds the first-cycle roots 2x = 30° and 150° (searching 0° ≤ 2x ≤ 720°, or adding the 180° period afterwards)",
             keywords: ["720", "150"],
           },
           {

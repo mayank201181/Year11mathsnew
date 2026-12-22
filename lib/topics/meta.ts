@@ -46,7 +46,7 @@ export const TOPIC_META: TopicMeta[] = [
     icon: "🔢",
     courseYear: 10,
     courseOrder: 2,
-    curriculum: "Edexcel 4MA1 Higher 1.4, 1.8, 1.9, 1.11; Tanglin Higher Units 2–4",
+    curriculum: "Edexcel 4MA1 Higher 1.3, 1.4, 1.8, 1.9; Tanglin Higher Units 2–4",
     sections: [
       {
         id: "upper-lower-bounds",

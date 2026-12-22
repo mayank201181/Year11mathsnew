@@ -218,7 +218,7 @@ export const drills: Drill[] = [
           solution: [
             `Total counters = {{${r} + ${b} = ${N}}}.`,
             `1st pick ${colours[0]} = {{${r}/${N}}}; 2nd pick ${colours[0]} (without replacement) = {{${r - 1}/${N - 1}}}.`,
-            `Multiply: {{(${r}/${N}) * (${r - 1}/${N - 1}) = ${numAns}/${denAns} = ${frac(numAns, denAns)}}}.`,
+            `Multiply: {{(${r}/${N}) * (${r - 1}/${N - 1}) = ${numAns}/${denAns}}} = ${frac(numAns, denAns)}.`,
           ],
           hint: `First draw is ${r}/${N}; without replacement, both numerator and denominator drop by 1 on the second draw!`,
           traps: [
@@ -281,7 +281,7 @@ export const drills: Drill[] = [
         solution: [
           `{{P("both ${cols[0]}") = ${rr}/${N * (N - 1)}}} and {{P("both ${cols[1]}") = ${bb}/${N * (N - 1)}}}.`,
           `{{P("same colour") = (${rr} + ${bb})/${N * (N - 1)} = ${same}/${N * (N - 1)}}}.`,
-          `{{P("both ${cols[0]}" | "same colour") = ${rr}/${same} = ${frac(rr, same)}}}.`,
+          `{{P("both ${cols[0]}" | "same colour") = ${rr}/${same}}} = ${frac(rr, same)}.`,
         ],
         hint: "Divide P(both first colour) by P(both first colour) + P(both second colour) — the N(N − 1) denominators cancel cleanly!",
         traps: [
@@ -364,7 +364,7 @@ export const drills: Drill[] = [
           hint: `Subtract ${cfAtK} from ${N} first, then convert that fraction of ${N} into a percentage.`,
           traps:
             trapPct !== pct
-              ? [{ spec: { type: "number", value: trapPct }, feedback: `CF = ${cfAtK} counts scores <= ${k}; subtract from ${N} first for scores > ${k}!` }]
+              ? [{ spec: { type: "number", value: trapPct }, feedback: `CF = ${cfAtK} counts scores ≤ ${k}; subtract from ${N} first for scores > ${k}!` }]
               : [],
         };
       }
@@ -378,7 +378,7 @@ export const drills: Drill[] = [
         hint: `Cumulative frequency counts 'up to ${k}'; subtract ${cfAtK} from total N = ${N}.`,
         traps:
           cfAtK !== above
-            ? [{ spec: { type: "number", value: cfAtK }, feedback: `${cfAtK} is the number with mass <= ${k} g; subtract from ${N} to get mass > ${k} g!` }]
+            ? [{ spec: { type: "number", value: cfAtK }, feedback: `${cfAtK} is the number with mass ≤ ${k} g; subtract from ${N} to get mass > ${k} g!` }]
             : [],
       };
     },

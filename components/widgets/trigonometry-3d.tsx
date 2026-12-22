@@ -21,7 +21,7 @@ function AmbiguousAndCosineLab() {
     const h = sidePQ * Math.sin(angleP * DEG);
     const px = 38;
     const py = 178;
-    const scale = 12;
+    const scale = 11;
     const qx = px + sidePQ * Math.cos(angleP * DEG) * scale;
     const qy = py - sidePQ * Math.sin(angleP * DEG) * scale;
     const rArc = sideQR * scale;
@@ -140,7 +140,7 @@ function AmbiguousAndCosineLab() {
 
           <circle cx={px} cy={py} r={4} className="fill-ink" />
           <circle cx={qx} cy={qy} r={4} className="fill-ink" />
-          <text x={px - 10} y={py + 15} fontSize={12} fontWeight={800} className="fill-ink">
+          <text x={px - 10} y={py + 28} fontSize={12} fontWeight={800} className="fill-ink">
             P ({angleP}°)
           </text>
           <text x={qx} y={qy - 8} fontSize={12} fontWeight={800} textAnchor="middle" className="fill-ink">
@@ -163,7 +163,7 @@ function AmbiguousAndCosineLab() {
 
   // SAS Cosine Rule & Area mode
   const cosA = Math.cos(angleA * DEG);
-  const correction = -2 * sideB * sideC * cosA;
+  const correction = angleA === 90 ? 0 : -2 * sideB * sideC * cosA;
   const aSq = sideB * sideB + sideC * sideC + correction;
   const sideA = Math.sqrt(aSq);
   const area = 0.5 * sideB * sideC * Math.sin(angleA * DEG);
@@ -213,7 +213,7 @@ function AmbiguousAndCosineLab() {
       <svg viewBox="0 0 460 205" className="mt-4 w-full rounded-xl border border-line bg-surface" role="img" aria-label="Interactive SAS Cosine Rule and triangle area explorer">
         <polygon points={`${ax},${ay} ${bx},${by} ${cx},${cy}`} fill={angleA > 90 ? "#fee2e2" : "#ede9fe"} fillOpacity={0.65} stroke="#6d28d9" strokeWidth={2.5} />
         <line x1={cx} y1={cy} x2={bx} y2={by} stroke="#dc2626" strokeWidth={2.8} />
-        <text x={ax - 4} y={ay + 18} fontSize={12} fontWeight={800} className="fill-ink">
+        <text x={ax + 6} y={ay + 18} fontSize={12} fontWeight={800} textAnchor="end" className="fill-ink">
           A ({angleA}°)
         </text>
         <text x={bx + 8} y={by + 4} fontSize={12} fontWeight={800} className="fill-ink">
@@ -225,7 +225,7 @@ function AmbiguousAndCosineLab() {
         <text x={(ax + bx) / 2} y={ay + 18} fontSize={11} fontWeight={700} textAnchor="middle" className="fill-ink-2">
           c = {sideC} cm
         </text>
-        <text x={(ax + cx) / 2 - 18} y={(ay + cy) / 2} fontSize={11} fontWeight={700} className="fill-ink-2">
+        <text x={(ax + cx) / 2 - 8} y={(ay + cy) / 2 + 6} fontSize={11} fontWeight={700} textAnchor="end" className="fill-ink-2">
           b = {sideB} cm
         </text>
         <text x={(bx + cx) / 2 + 12} y={(by + cy) / 2 - 6} fontSize={12} fontWeight={800} fill="#dc2626">
@@ -306,7 +306,7 @@ function ThreeDShadowExplorer() {
           <polygon points="325,162 432,162 432,62" fill="#fef3c7" stroke="#b45309" strokeWidth={2.2} />
           <rect x={420} y={150} width={12} height={12} fill="none" stroke="#b45309" strokeWidth={1.5} />
           <text x={378} y={36} fontSize={11} fontWeight={800} textAnchor="middle" className="fill-ink">
-            Extracted 2D △ACG
+            2D △ACG (not to scale)
           </text>
           <text x={315} y={166} fontSize={11} fontWeight={800} className="fill-ink">A</text>
           <text x={437} y={166} fontSize={11} fontWeight={800} className="fill-ink">C</text>
@@ -401,7 +401,7 @@ function ThreeDShadowExplorer() {
         <polygon points="325,162 432,162 325,58" fill={isFace ? "#dcfce7" : "#fee2e2"} stroke={isFace ? "#16a34a" : "#dc2626"} strokeWidth={2.2} />
         <rect x={325} y={150} width={12} height={12} fill="none" stroke="#334155" strokeWidth={1.5} />
         <text x={378} y={36} fontSize={11} fontWeight={800} textAnchor="middle" className="fill-ink">
-          Extracted 2D {isFace ? "△VOM (Face)" : "△VOC (Edge)"}
+          2D {isFace ? "△VOM" : "△VOC"} (not to scale)
         </text>
         <text x={315} y={58} fontSize={11} fontWeight={800} className="fill-ink">V</text>
         <text x={315} y={166} fontSize={11} fontWeight={800} className="fill-ink">O</text>

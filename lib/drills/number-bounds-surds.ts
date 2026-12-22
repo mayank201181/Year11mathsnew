@@ -229,7 +229,7 @@ export const drills: Drill[] = [
         a = rng.int(1, 8);
         const b = rng.int(0, 9);
         const c = rng.int(1, 9);
-        if (b !== c || b !== a) {
+        if (b !== c && c !== a) {
           bc = 10 * b + c;
           if (bc !== 99) break;
         }

@@ -207,7 +207,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "vectors-sets-stats-p1-q01",
           question:
-            "Given column vectors {{a = (6, -5)}} and {{b = (-2, 3)}}, calculate the magnitude of {{a + 3b}}. Give your answer as an exact integer or simplified decimal if exact.",
+            "Given column vectors {{a = (6, -5)}} and {{b = (-2, 3)}}, calculate the exact magnitude of {{a + 3b}}.",
           answer: { type: "number", value: 4 },
           traps: [
             { spec: { type: "number", value: 16 }, feedback: "Remember to take the square root at the end: √(0² + 4²) = 4!" },
@@ -226,7 +226,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "vectors-sets-stats-p1-q02",
           question:
-            "In triangle {{OPQ}}, {{OP = 3a}} and {{OQ = 6b}}. Point {{M}} lies on {{PQ}} such that {{PM : MQ = 1 : 2}}. Express {{OM}} in terms of {{a}} and {{b}} in its simplest form.",
+            "In triangle {{OPQ}}, {{OP = 3a}} and {{OQ = 6b}}. Point {{M}} lies on {{PQ}} such that {{PM : MQ = 1 : 2}}. Express {{OM}} in terms of {{a}} and {{b}} in its simplest form, without brackets.",
           answer: { type: "expression", expr: "2*a + 2*b", form: "simplified", display: "{{2a + 2b}}" },
           traps: [
             { spec: { type: "expression", expr: "a + 4*b" }, feedback: "PM : MQ = 1 : 2 means M is 1/3 of the way from P to Q, not 2/3!" },
@@ -252,10 +252,10 @@ export const practice: TopicPractice = {
           modelAnswer:
             "First, {{AB = OB - OA = 3b - 2a}}. Since {{P}} splits {{AB}} in {{2 : 3}}, {{AP = (2/5)(3b - 2a)}}. Routing gives {{OP = 2a + (6/5)b - (4/5)a = (6/5)(a + b)}}. Factorising {{OK}} gives {{6(a + b) = 5 * OP}}. Because {{OK}} is a scalar multiple of {{OP}}, the two vectors are parallel, and since they share the common vertex {{O}}, the three points lie on a single straight line.",
           markScheme: [
-            { point: "Finds AB = 3b − 2a (or −2a + 3b)", keywords: ["3b - 2a", "-2a + 3b"] },
-            { point: "Uses 2/5 of AB to obtain (6/5)(a + b)", keywords: ["2/5", "(6/5)(a + b)", "6/5b - 4/5a"] },
-            { point: "Shows OK = 5 OP (scalar multiple / parallel)", keywords: ["5 * op", "5op", "scalar multiple", "parallel"] },
-            { point: "States shared / common vertex O to complete proof", keywords: ["common", "share", "shared"] },
+            { point: "Finds AB = 3b − 2a (or BA = 2a − 3b)", keywords: ["3b - 2a", "-2a + 3b"] },
+            { point: "Uses 2/5 of AB (or 3/5 of BA) to obtain OP = (6/5)a + (6/5)b", keywords: ["2/5", "(6/5)(a + b)", "6/5b - 4/5a"] },
+            { point: "Shows one vector is a multiple of another, e.g. OK = 5 OP or PK = 4 OP, so they are parallel", keywords: ["5 * op", "5op", "scalar multiple", "parallel"] },
+            { point: "States that these vectors share a common point (O or P), so the three points are collinear", keywords: ["common", "share", "shared"] },
           ],
           commonError: "Showing OK = 5 OP and claiming collinearity without stating both vectors are parallel and share the common point O.",
           difficulty: "core",
@@ -491,7 +491,7 @@ export const practice: TopicPractice = {
             "A bag contains {{4}} red balls and {{6}} blue balls. When a red ball is drawn on the 1st pick, it is **not** replaced; when a blue ball is drawn on the 1st pick, it **is** put back into the bag together with {{1}} extra blue ball before the 2nd pick! Find the probability that the 2nd ball drawn is red, as a fraction in simplest form.",
           answer: { type: "fraction", n: 58, d: 165, simplest: true },
           traps: [
-            { spec: { type: "fraction", n: 19, d: 50 }, feedback: "After picking Blue, returning it PLUS 1 extra blue ball makes 11 balls total (4/11), not 10!" },
+            { spec: { type: "fraction", n: 28, d: 75 }, feedback: "After picking Blue, returning it PLUS 1 extra blue ball makes 11 balls total (4/11), not 10!" },
           ],
           solution: [
             "Case 1 (1st Red): {{P(R_1) = 4/10}}; not replaced leaves {{3}} red out of {{9}}, so {{P(R_1 ∩ R_2) = (4/10)*(3/9) = 12/90 = 2/15}}.",
@@ -674,7 +674,7 @@ export const practice: TopicPractice = {
             "The table shows daily screen times {{s}} (hours) for 50 teenagers: {{0 < s <= 1}} ({{f = 4}}), {{1 < s <= 3}} ({{f = 16}}), {{3 < s <= 5}} ({{f = 20}}), {{5 < s <= 9}} ({{f = 10}}). Calculate an estimate for the mean daily screen time.",
           answer: { type: "number", value: 3.68, display: "3.68 hours" },
           traps: [
-            { spec: { type: "number", value: 4.8 }, feedback: "Use midpoints (0.5, 2, 4, 7), not upper boundaries (1, 3, 5, 9)!" },
+            { spec: { type: "number", value: 4.84 }, feedback: "Use midpoints (0.5, 2, 4, 7), not upper boundaries (1, 3, 5, 9)!" },
           ],
           solution: [
             "Midpoints are {{0.5, 2, 4, 7}}.",
@@ -691,7 +691,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "vectors-sets-stats-p2-q09",
           question:
-            "A cumulative frequency table for 80 seedlings connects {{(10, 12)}}, {{(20, 32)}}, {{(30, 62)}}, and {{(50, 80)}} with straight line segments (linear interpolation). Estimate the **median** height in cm, giving your answer to 1 decimal place.",
+            "A cumulative frequency graph of the heights, in cm, of 80 seedlings connects {{(10, 12)}}, {{(20, 32)}}, {{(30, 62)}}, and {{(50, 80)}} with straight line segments (linear interpolation). Estimate the **median** height in cm, giving your answer to 1 decimal place.",
           answer: { type: "number", value: 22.7, tolerance: 0.1, display: "22.7 cm" },
           traps: [
             { spec: { type: "number", value: 25 }, feedback: "CF rises from 32 to 62 across 20 to 30; CF = 40 is 8/30 of the way across, not halfway!" },
@@ -767,7 +767,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Because the class widths (`5, 10, 20`) are unequal, plotting raw counts distorts visual area; in a genuine histogram, bar area must represent frequency, so the vertical scale must show frequency density (`count ÷ width`). Dividing by widths `5, 10, 20` gives the correct heights `3, 2, 1.5`.",
           markScheme: [
-            { point: "Explains that unequal widths distort bar areas / area must represent count", keywords: ["area", "frequency density", "count ÷ width", "divide by width"] },
+            { point: "Explains that the class widths are unequal, so bar area (not height) must represent frequency; accept 'he should plot frequency density, not frequency'", keywords: ["area", "frequency density", "count ÷ width", "divide by width"] },
             { point: "Finds widths 5, 10 and 20 (or uses FD formula)", keywords: ["5, 10, 20", "5, 10 and 20", "widths 5"] },
             { point: "States correct frequency densities 3, 2 and 1.5", keywords: ["3, 2, 1.5", "3, 2 and 1.5"] },
           ],
@@ -814,10 +814,10 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Since {{OABC}} is a parallelogram, {{OB = 4a + 4c}}, so {{ON = (2/3)(4a + 4c) = (8/3)a + (8/3)c}}. Routing {{CN = ON - OC = (8/3)a - (4/3)c = (4/3)(2a - c)}}. Also {{OM = 4a + 2c}}, giving {{CM = OM - OC = 4a - 2c = 2(2a - c)}}. Thus {{CM = (3/2)CN}}, proving {{CM}} and {{CN}} are parallel; because they share the common vertex {{C}}, all three points are collinear.",
           markScheme: [
-            { point: "Finds ON = (8/3)a + (8/3)c using OB = 4a + 4c", keywords: ["(8/3)a + (8/3)c", "8/3a + 8/3c", "(2/3)(4a + 4c)"] },
-            { point: "Finds CN = (8/3)a − (4/3)c (or (4/3)(2a − c))", keywords: ["(8/3)a - (4/3)c", "(4/3)(2a - c)", "8/3a - 4/3c"] },
-            { point: "Finds CM = 4a − 2c = 2(2a − c) and shows scalar multiple / parallel", keywords: ["4a - 2c", "2(2a - c)", "parallel"] },
-            { point: "States shared / common vertex C", keywords: ["common", "share", "shared"] },
+            { point: "Uses OB = 4a + 4c to find ON = (8/3)a + (8/3)c (or NB = (4/3)a + (4/3)c)", keywords: ["(8/3)a + (8/3)c", "8/3a + 8/3c", "(2/3)(4a + 4c)"] },
+            { point: "Finds one vector along the line: CN = (4/3)(2a − c), or CM = 2(2a − c), or NM = (2/3)(2a − c)", keywords: ["(8/3)a - (4/3)c", "(4/3)(2a - c)", "8/3a - 4/3c"] },
+            { point: "Finds a second of these vectors and shows one is a multiple of the other, e.g. CM = (3/2)CN, so they are parallel", keywords: ["4a - 2c", "2(2a - c)", "parallel"] },
+            { point: "States that the two vectors share a common point (C, N or M), so the three points are collinear", keywords: ["common", "share", "shared"] },
           ],
           commonError: "Writing OB = 4c − 4a instead of diagonal OB = OA + OC = 4a + 4c.",
           difficulty: "challenge",

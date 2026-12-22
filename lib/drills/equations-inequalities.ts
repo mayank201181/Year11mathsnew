@@ -86,7 +86,7 @@ export const drills: Drill[] = [
           `Identify {{a = ${a}}}, {{b = ${b}}}, {{c = ${c}}}.`,
           `Wrap negative {{b}} in brackets: {{(${b})^2 - 4(${a})(${c}) = ${b * b} - (${4 * a * c}) = ${disc}}}.`,
         ],
-        hint: "Always bracket negative b as (−b)² so b² is positive, and watch the sign of −4ac!",
+        hint: "Always put a negative b in brackets before squaring, e.g. (−7)² = 49, and watch the sign of −4ac!",
         traps: [
           {
             spec: { type: "number", value: negSquareTrap },
@@ -216,7 +216,9 @@ export const drills: Drill[] = [
         prompt: `Solve simultaneously {{${eq1} = ${c1}}} and {{${eq2} = ${c2}}}. Give your answer as {{(x, y)}}.`,
         answer: { type: "list", values: [x, y], ordered: true, display: `(${num(x)}, ${num(y)})` },
         solution: [
-          `Scale the equations to match coefficients of {{y}} (or {{x}}): multiply the first by {{${Math.abs(b2)}}} and the second by {{${Math.abs(b1)}}}.`,
+          Math.abs(b1) === Math.abs(b2)
+            ? "The {{y}}-coefficients already match in size, so there is no need to scale either equation."
+            : `Scale the equations to match coefficients of {{y}} (or {{x}}): multiply the first by {{${Math.abs(b2) / gcd(b1, b2)}}} and the second by {{${Math.abs(b1) / gcd(b1, b2)}}}.`,
           `Eliminate {{y}} to obtain {{x = ${num(x)}}}, then substitute back to get {{y = ${num(y)}}}.`,
           `Check in the second equation: {{${a2} * ${br(x)} + ${br(b2)} * ${br(y)} = ${c2}}} ✔.`,
         ],

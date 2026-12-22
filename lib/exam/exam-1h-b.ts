@@ -33,7 +33,7 @@ export const paper: ExamPaper = {
       guideRef: "factorising-quadratics",
       difficulty: "warmup",
       question: "Factorise completely {{18x^2 - 50y^2}}.",
-      answer: { type: "expression", expr: "2*(3x - 5y)*(3x + 5y)", form: "factorised" },
+      answer: { type: "expression", expr: "2(3x - 5y)(3x + 5y)", form: "factorised" },
       solution: [
         "Take out the highest common factor {{2}} first: {{2(9x^2 - 25y^2)}}.",
         "Recognise the difference of two squares {{(3x)^2 - (5y)^2}}:",
@@ -82,11 +82,11 @@ export const paper: ExamPaper = {
       topicId: "vectors-sets-stats",
       guideRef: "sets-venn-diagrams",
       difficulty: "core",
-      question: "{{E = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}}}, {{A = {2, 3, 5, 7}}} and {{B = {1, 3, 5, 7, 9}}}. Find {{n(A' ∩ B)}}.",
+      question: "{{ξ = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}}}, {{A = {2, 3, 5, 7}}} and {{B = {1, 3, 5, 7, 9}}}. Find {{n(A' ∩ B)}}.",
       options: ["{{3}}", "{{2}}", "{{5}}", "{{6}}"],
       answerIndex: 1,
       explanation:
-        "{{A'}} is the set of elements in {{E}} that are NOT in {{A}}: {{{1, 4, 6, 8, 9, 10}}}. Intersecting with {{B = {1, 3, 5, 7, 9}}} gives {{A' ∩ B = {1, 9}}}, which contains {{2}} elements (not the elements themselves!). {{3}} is {{n(A ∩ B)}}.",
+        "{{A'}} is the set of elements in {{ξ}} that are NOT in {{A}}: {{{1, 4, 6, 8, 9, 10}}}. Intersecting with {{B = {1, 3, 5, 7, 9}}} gives {{A' ∩ B = {1, 9}}}, which contains {{2}} elements (not the elements themselves!). {{3}} is {{n(A ∩ B)}}.",
       hints: ["List the elements of {{A'}} first (everything in {{1..10}} not in {{A}}).", "{{n(...)}} asks how MANY elements are in {{A' ∩ B}}."],
     },
     {
@@ -242,7 +242,7 @@ export const paper: ExamPaper = {
       topicId: "algebra-quadratics",
       guideRef: "algebraic-fractions",
       difficulty: "core",
-      question: "Simplify fully {{((2x^2 - 5x - 12) / (x^2 - 16)) / ((2x + 3) / (x + 2))}}.",
+      question: "Simplify fully {{((2x^2 - 5x - 12) / (x^2 - 16)) ÷ ((2x + 3) / (x + 2))}}.",
       answer: { type: "expression", expr: "(x + 2)/(x + 4)", form: "simplified" },
       solution: [
         "Factorise quadratic expressions first: {{2x^2 - 5x - 12 = (2x + 3)(x - 4)}} and {{x^2 - 16 = (x - 4)(x + 4)}}.",
@@ -301,11 +301,11 @@ export const paper: ExamPaper = {
       guideRef: "tangents-alternate-chords",
       difficulty: "core",
       marks: 3,
-      question: "{{A}}, {{B}} and {{C}} are points on a circle. {{PAQ}} is the tangent to the circle at {{A}}, with {{B}} on the {{P}}-side of chord {{AB}} and {{C}} on the {{Q}}-side. Given that {{AB = AC}} and acute angle {{PAB = 64°}}, find the size of angle {{BAC}}. Give clear geometric reasons for each stage of your working.",
+      question: "{{A}}, {{B}} and {{C}} are points on a circle. {{PAQ}} is the tangent to the circle at {{A}}, with {{B}} on the same side of chord {{AC}} as {{P}}, and {{C}} on the same side of chord {{AB}} as {{Q}}. Given that {{AB = AC}} and acute angle {{PAB = 64°}}, find the size of angle {{BAC}}. Give clear geometric reasons for each stage of your working.",
       modelAnswer:
         "Angle ACB = 64° by the alternate segment theorem (angle between tangent PA and chord AB equals angle in the alternate segment). Since AB = AC, triangle ABC is isosceles, so base angles are equal: angle ABC = angle ACB = 64°. Angles in triangle ABC sum to 180°, so angle BAC = 180° − 64° − 64° = 52°.",
       markScheme: [
-        { point: "Applies the alternate segment theorem to state angle ACB = 64°", keywords: ["alternate segment", "acb = 64"] },
+        { point: "States angle ACB = 64° with a valid reason: the alternate segment theorem (or tangent perpendicular to radius, then angle at the centre = 2 × angle at the circumference)", keywords: ["alternate segment", "acb = 64"] },
         { point: "Uses base angles of isosceles triangle ABC (or QAC = 64°) to obtain second 64° angle", keywords: ["isosceles", "abc = 64", "qac = 64", "base angles"] },
         { point: "Uses angles in a triangle = 180° (or straight line PAQ = 180°) to find angle BAC = 52°", keywords: ["52", "180"] },
       ],
@@ -322,8 +322,8 @@ export const paper: ExamPaper = {
       topicId: "sequences-functions-graphs",
       guideRef: "arithmetic-sequences-series",
       difficulty: "core",
-      question: "Find an expression in terms of {{n}} for the {{n}}th term of the quadratic sequence {{5, 12, 23, 38, 57, ...}}.",
-      answer: { type: "expression", expr: "2n^2 + n + 2", form: "expanded" },
+      question: "**Extension (not on the 4MA1 specification).** Find an expression in terms of {{n}} for the {{n}}th term of the quadratic sequence {{5, 12, 23, 38, 57, ...}}.",
+      answer: { type: "expression", expr: "2n^2 + n + 2", form: "any" },
       solution: [
         "First differences: {{+7, +11, +15, +19}}. Second differences: {{+4, +4, +4}}.",
         "Since second difference {{2a = 4}}, {{a = 2}}, giving leading term {{2n^2}} ({{2, 8, 18, 32, 50}}).",
@@ -342,7 +342,7 @@ export const paper: ExamPaper = {
       topicId: "number-bounds-surds",
       guideRef: "upper-lower-bounds",
       difficulty: "core",
-      question: "A positive number {{x}} is **truncated** (chopped off, not rounded) to 1 decimal place. The result is {{7.4}}. Which inequality shows the error interval for {{x}}?",
+      question: "**Extension (not on the 4MA1 specification).** A positive number {{x}} is **truncated** (chopped off, not rounded) to 1 decimal place. The result is {{7.4}}. Which inequality shows the error interval for {{x}}?",
       options: ["{{7.35 <= x < 7.45}}", "{{7.4 <= x <= 7.5}}", "{{7.4 <= x < 7.5}}", "{{7.35 <= x <= 7.45}}"],
       answerIndex: 2,
       explanation:
@@ -355,7 +355,7 @@ export const paper: ExamPaper = {
       topicId: "equations-inequalities",
       guideRef: "linear-quadratic-simultaneous",
       difficulty: "core",
-      question: "The straight line {{y = kx - 4}} is a **tangent** to the parabola {{y = x^2 + 2x + 5}}, where {{k > 2}}. Find the value of {{k}}.",
+      question: "**Extension (not on the 4MA1 specification).** The straight line {{y = kx - 4}} is a **tangent** to the parabola {{y = x^2 + 2x + 5}}, where {{k > 2}}. Find the value of {{k}}.",
       answer: { type: "number", value: 8 },
       solution: [
         "Equate {{y}}: {{x^2 + 2x + 5 = kx - 4 => x^2 + (2 - k)x + 9 = 0}}.",
@@ -375,7 +375,7 @@ export const paper: ExamPaper = {
       question: "In triangle {{ABC}}, angle {{BAC = 45°}}, angle {{ABC = 60°}} and {{BC = 12}} cm. Find the **exact** length of {{AC}} in simplified surd form.",
       answer: { type: "expression", expr: "6*sqrt(6)", form: "simplified", display: "6√6" },
       solution: [
-        "Apply the Sine Rule: {{AC / sin(60°) = 12 / sin(45°)}}.",
+        "Apply the Sine Rule: {{AC / (sin(60°)) = 12 / (sin(45°))}}.",
         "Substitute exact values {{sin(60°) = sqrt(3)/2}} and {{sin(45°) = sqrt(2)/2}}:",
         "{{AC = 12 * (sqrt(3)/2) / (sqrt(2)/2) = 12*sqrt(3) / sqrt(2)}}.",
         "Rationalise by multiplying top and bottom by {{sqrt(2)}}: {{12*sqrt(6) / 2 = 6*sqrt(6)}} cm.",
@@ -443,10 +443,10 @@ export const paper: ExamPaper = {
       modelAnswer:
         "Factor 3 out of the first two terms and complete the square: 3x² − 12x + 17 = 3(x² − 4x) + 17 = 3[(x − 2)² − 4] + 17 = 3(x − 2)² − 12 + 17 = 3(x − 2)² + 5. Since any real square satisfies (x − 2)² ≥ 0 for all real x, multiplying by 3 gives 3(x − 2)² ≥ 0, and therefore 3(x − 2)² + 5 ≥ 5 for all real values of x.",
       markScheme: [
-        { point: "Factors out 3 from 3x² − 12x to start completing the square: 3(x − 2)² ...", keywords: ["3(x - 2)", "3(x − 2)", "3(x^2 - 4x)", "3(x² − 4x)"] },
-        { point: "Completes the square accurately to obtain 3(x − 2)² + 5", keywords: ["+ 5", "+5"] },
-        { point: "States that a squared real expression is never negative: (x − 2)² ≥ 0", keywords: [">= 0", "≥ 0", "non-negative", "never negative", "at least 0"] },
-        { point: "Concludes that 3(x − 2)² + 5 ≥ 5 for all real x", keywords: [">= 5", "≥ 5", "at least 5"] },
+        { point: "Starts a valid method: factors out 3 to complete the square, 3(x − 2)² ..., or differentiates to 6x − 12 and solves 6x − 12 = 0 to get x = 2", keywords: ["3(x - 2)", "3(x − 2)", "3(x^2 - 4x)", "3(x² − 4x)"] },
+        { point: "Completes the square accurately to obtain 3(x − 2)² + 5 (or shows 3x² − 12x + 17 − 5 = 3(x − 2)², or finds the turning-point value 5 at x = 2)", keywords: ["+ 5", "+5"] },
+        { point: "States that a squared real expression is never negative: (x − 2)² ≥ 0 (or that the turning point is a minimum because the coefficient of x² is positive)", keywords: [">= 0", "≥ 0", "non-negative", "never negative", "at least 0"] },
+        { point: "Concludes that the expression, 3x² − 12x + 17 = 3(x − 2)² + 5, is ≥ 5 for all real x", keywords: [">= 5", "≥ 5", "at least 5"] },
       ],
       commonError: "Testing a table of x-values instead of completing the square and invoking (x − 2)² ≥ 0.",
       hints: [

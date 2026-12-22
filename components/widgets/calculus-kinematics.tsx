@@ -112,7 +112,7 @@ function CubicTangentExplorer() {
           {mN !== null ? (
             <>
               {" "}
-              Perpendicular normal gradient is <M>{`m_N = ${mN.toFixed(2)}`}</M>.
+              Perpendicular normal gradient is <M>{`m_N = ${mN.toFixed(2)}`}</M>. (The two axes use different scales, so the 90° angle looks squashed on this graph.)
             </>
           ) : (
             <> Because the tangent is horizontal, the normal is the vertical line x = {xClamped.toFixed(1)}!</>
@@ -336,7 +336,7 @@ function KinematicsTrackExplorer() {
             return (
               <g key={tp}>
                 <line x1={sx} y1={98} x2={sx} y2={112} stroke="#f59e0b" strokeWidth={2.5} />
-                <text x={sx} y={144} fontSize={10} textAnchor="middle" fill="#d97706">
+                <text x={sx} y={tp === cfg.turns[1] ? 90 : 144} fontSize={10} textAnchor="middle" fill="#d97706">
                   Turn (t={tp}s, s={cfg.s(tp)}m)
                 </text>
               </g>

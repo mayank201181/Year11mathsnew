@@ -174,7 +174,7 @@ export const practice: TopicPractice = {
   papers: [
     {
       id: "sequences-functions-graphs-p1",
-      title: "Practice Paper 1 — Edexcel 4MA1 Higher Non-Calculator Style",
+      title: "Practice Paper 1 — Edexcel 4MA1 Higher Core Skills",
       questions: [
         {
           kind: "short",
@@ -397,7 +397,7 @@ export const practice: TopicPractice = {
               keywords: ["(x - 3)^2 + 4", "(x-3)^2+4", "(x - 3)² + 4"],
             },
             {
-              point: "Argues that (x − 3)² ≥ 0 for all real x, hence y ≥ 4 > 0 (so y ≠ 0)",
+              point: "Argues that (x − 3)² ≥ 0 for all real x, hence y ≥ 4 > 0 (so y ≠ 0); or that y = 0 would need (x − 3)² = −4, which is impossible; or that the curve is U-shaped with its lowest point (3, 4) above the x-axis",
               keywords: [">= 0", "y >= 4", "at least 4", "always positive", "strictly positive"],
             },
             {
@@ -416,7 +416,7 @@ export const practice: TopicPractice = {
           question: "How many terms of the arithmetic series {{9 + 13 + 17 + 21 + ...}} must be added to give a sum of {{555}}?",
           answer: { type: "number", value: 15 },
           traps: [
-            { spec: { type: "number", value: 30 }, feedback: "Did you forget to divide n by 2 in S_n = (n/2)(2a + (n − 1)d)?" },
+            { spec: { type: "number", value: 30 }, feedback: "30 is 2n, not n, so halve it. Check: S₁₅ = (15/2)(18 + 56) = 555." },
           ],
           solution: [
             "Substitute {{a = 9}}, {{d = 4}} and {{S_n = 555}}: {{(n/2)(18 + 4(n - 1)) = 555}}.",
@@ -442,11 +442,11 @@ export const practice: TopicPractice = {
             "Swapping {{x}} and {{y}} gives {{x = (4y + 1)/(y - 2)}}, so {{xy - 2x = 4y + 1}}. Collecting {{y}}-terms yields {{xy - 4y = 2x + 1}}, so {{y(x - 4) = 2x + 1}} and {{f^(-1)(x) = (2x + 1)/(x - 4)}}. In {{fg(x) = f(2x + 5)}}, the denominator becomes {{(2x + 5) - 2 = 2x + 3}}, and setting {{2x + 3 = 0}} causes division by zero at {{x = -1.5}}.",
           markScheme: [
             {
-              point: "Swaps x and y and multiplies up to clear denominator: xy − 2x = 4y + 1",
+              point: "Swaps x and y and multiplies up to clear denominator: xy − 2x = 4y + 1 (or, if swapping at the end, xy − 2y = 4x + 1)",
               keywords: ["xy - 2x", "xy-2x", "x(y - 2)"],
             },
             {
-              point: "Collects y-terms on one side and factorises: y(x − 4) = 2x + 1",
+              point: "Collects the terms in the new subject on one side and factorises: y(x − 4) = 2x + 1 (or x(y − 4) = 2y + 1 if swapping at the end)",
               keywords: ["y(x - 4)", "xy - 4y", "x - 4"],
             },
             {
@@ -471,7 +471,7 @@ export const practice: TopicPractice = {
     },
     {
       id: "sequences-functions-graphs-p2",
-      title: "Practice Paper 2 — Edexcel 4MA1 Higher Calculator & Multi-Step Style",
+      title: "Practice Paper 2 — Edexcel 4MA1 Higher Multi-Step Style",
       questions: [
         {
           kind: "short",
@@ -479,7 +479,7 @@ export const practice: TopicPractice = {
           question: "An arithmetic sequence has {{6}}th term {{37}} and {{14}}th term {{85}}. Find the sum of the first {{25}} terms.",
           answer: { type: "number", value: 1975 },
           traps: [
-            { spec: { type: "number", value: 1800 }, feedback: "Check the first term a: from u₆ = 37 with d = 6, a = 37 − 5(6) = 7." },
+            { spec: { type: "number", value: 1825 }, feedback: "Check the first term a: from u₆ = 37 with d = 6, a = 37 − 5(6) = 7." },
           ],
           solution: [
             "{{u_{14} - u_6 = 8d = 85 - 37 = 48 => d = 6}}.",
@@ -555,7 +555,7 @@ export const practice: TopicPractice = {
           question: "For {{x != -4}}, {{h(x) = (2x - 9)/(x + 4)}}. Find the exact value of {{h^(-1)(5)}} as an improper fraction.",
           answer: { type: "fraction", n: -29, d: 3, simplest: true, form: "improper" },
           traps: [
-            { spec: { type: "fraction", n: 9, d: 1 }, feedback: "Don't plug x = 5 into h(x)! h⁻¹(5) asks for the x that gives h(x) = 5." },
+            { spec: { type: "fraction", n: 1, d: 9 }, feedback: "Don't plug x = 5 into h(x)! h⁻¹(5) asks for the x that gives h(x) = 5." },
             { spec: { type: "fraction", n: 29, d: 3 }, feedback: "Check your signs: 2x − 9 = 5x + 20 gives −3x = 29, so x = −29/3." },
           ],
           solution: [
@@ -743,7 +743,7 @@ export const practice: TopicPractice = {
             "This is an arithmetic series with {{a = 14}} and {{d = 3}}. Using {{S_{18} = (18/2)(2(14) + 17(3)) = 9 * (28 + 51) = 9 * 79 = 711}} seats. For {{14}} rows, {{S_{14} = (14/2)(2(14) + 13(3)) = 7 * (28 + 39) = 7 * 67 = 469}} seats. Since {{469 < 500}}, they cannot all fit in the first {{14}} rows ({{31}} short).",
           markScheme: [
             {
-              point: "Identifies d = 3 and substitutes into S_18 = 9 × (28 + 51)",
+              point: "Identifies d = 3 and substitutes into S_18 = 9 × (28 + 51), or finds the last row u_18 = 65 and uses 9 × (14 + 65)",
               keywords: ["d = 3", "28 + 51", "17(3)"],
             },
             {
@@ -751,7 +751,7 @@ export const practice: TopicPractice = {
               keywords: ["79"],
             },
             {
-              point: "Evaluates S_14 = 7 × (28 + 39) = 469",
+              point: "Evaluates S_14 = 469, from 7 × (28 + 39) or 7 × (14 + 53)",
               keywords: ["469", "28 + 39", "7 * 67"],
             },
             {
@@ -824,7 +824,7 @@ export const practice: TopicPractice = {
         "Functions {{f}} and {{g}} are defined for all real {{x}} by {{f(x) = 4x - 5}} and {{g(x) = (x + 6)/5}}. Solve the equation {{(fg)^(-1)(x) = 9}}.",
       answer: { type: "number", value: 7 },
       traps: [
-        { spec: { type: "number", value: 8.4 }, feedback: "8.4 is gf(9) — remember (fg)⁻¹(x) = 9 means x = fg(9), applying g FIRST!" },
+        { spec: { type: "number", value: 7.4 }, feedback: "7.4 is gf(9) — remember (fg)⁻¹(x) = 9 means x = fg(9), applying g FIRST!" },
       ],
       solution: [
         "Apply {{fg}} to both sides of {{(fg)^(-1)(x) = 9}}: {{x = fg(9)}}.",

@@ -110,7 +110,7 @@ export const mcqPapers: Paper[] = [
         options: ["$2.25", "$3.00", "$4.00", "$3.50"],
         answerIndex: 3,
         explanation:
-          "Let coffee {{= c}} and muffin {{= m}}: {{3c + 2m = 15}} and {{2c + 4m = 16}}. Double the first equation to match {{4m}}: {{6c + 4m = 30}}, then subtract {{2c + 4m = 16}} to get {{4c = 14 => c = \\$3.50}}. $2.25 is the cost of 1 muffin rather than 1 coffee.",
+          "Let coffee {{= c}} and muffin {{= m}}: {{3c + 2m = 15}} and {{2c + 4m = 16}}. Double the first equation to match {{4m}}: {{6c + 4m = 30}}, then subtract {{2c + 4m = 16}} to get {{4c = 14 => c = $3.50}}. $2.25 is the cost of 1 muffin rather than 1 coffee.",
         difficulty: "core",
         guideRef: "linear-simultaneous",
         hints: ["Write {{3c + 2m = 15}} and {{2c + 4m = 16}}.", "Double the first equation to match {{4m}} and subtract."],
@@ -195,7 +195,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = 3.5}} only", "{{x = -12.25}} or {{x = 12.25}}", "{{x = -7}} or {{x = 7}}", "{{x = -3.5}} or {{x = 3.5}}"],
         answerIndex: 3,
         explanation:
-          "Factorise using the difference of two squares: {{(2x - 7)(2x + 7) = 0}}, giving {{x = 3.5}} or {{x = -3.5}} (equivalently {{x^2 = 49/4 => x = +-7/2}}). {{x = 3.5}} only misses the negative root, while {{x = -7}} or {{x = 7}} forgets to take the square root of {{4}}.",
+          "Factorise using the difference of two squares: {{(2x - 7)(2x + 7) = 0}}, giving {{x = 3.5}} or {{x = -3.5}} (equivalently {{x^2 = 49/4 => x = +-7/2}}). {{x = 3.5}} only misses the negative root, while {{x = -7}} or {{x = 7}} ignores the {{4}} in front of {{x^2}}.",
         difficulty: "core",
         guideRef: "quadratic-equations",
         hints: ["Rearrange to {{4x^2 = 49}} or factorise using the difference of two squares.", "Remember to take both {{+}} and {{-}} square roots of {{49/4}}."],
@@ -203,7 +203,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "equations-inequalities-m1-q17",
-        question: "Which values of {{x}} are **excluded** (cannot be solutions) for the equation {{4/(2x - 5) + 3/(x + 4) = 1}}?",
+        question: "Which values of {{x}} are **excluded** (because they make a denominator zero) for the equation {{4/(2x - 5) + 3/(x + 4) = 1}}?",
         options: ["{{x = -2.5}} and {{x = 4}}", "{{x = 2.5}} and {{x = -4}}", "{{x = 5}} and {{x = -4}}", "{{x = 0}} and {{x = 1}}"],
         answerIndex: 1,
         explanation:
@@ -326,7 +326,7 @@ export const mcqPapers: Paper[] = [
         options: ["2", "0", "1 (the line is a tangent)", "4"],
         answerIndex: 1,
         explanation:
-          "Substitute {{y = 2x + 8}}: {{x^2 + (2x + 8)^2 = 10 => 5x^2 + 32x + 54 = 0}}. The discriminant is {{Delta = 32^2 - 4(5)(54) = 1024 - 1080 = -56 < 0}}, so there are **0** real solutions and the line misses the circle completely.",
+          "Substitute {{y = 2x + 8}}: {{x^2 + (2x + 8)^2 = 10 => 5x^2 + 32x + 54 = 0}}. The discriminant is {{Δ = 32^2 - 4(5)(54) = 1024 - 1080 = -56 < 0}}, so there are **0** real solutions and the line misses the circle completely.",
         difficulty: "core",
         guideRef: "linear-quadratic-simultaneous",
         hints: ["Substitute {{y = 2x + 8}} into {{x^2 + y^2 = 10}}.", "Evaluate the discriminant {{b^2 - 4ac}} of {{5x^2 + 32x + 54 = 0}}."],
@@ -531,7 +531,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = (-3 +- sqrt(15))/2}}", "{{x = (3 +- sqrt(15))/2}}", "{{x = -3 +- sqrt(15)}}", "{{x = (-6 +- sqrt(12))/4}}"],
         answerIndex: 0,
         explanation:
-          "{{x = (-6 +- sqrt(36 - 4(2)(-3)))/(4) = (-6 +- sqrt(60))/4 = (-6 +- 2 sqrt(15))/4 = (-3 +- sqrt(15))/2}}. {{-6 +- sqrt(12)}} comes from {{36 - 24}} instead of {{36 + 24}}, while {{-3 +- sqrt(15)}} cancels the {{2}} in {{-6/4}} wrongly or divides only one term in the numerator.",
+          "{{x = (-6 +- sqrt(36 - 4(2)(-3)))/(4) = (-6 +- sqrt(60))/4 = (-6 +- 2 sqrt(15))/4 = (-3 +- sqrt(15))/2}}. {{-6 +- sqrt(12)}} comes from {{36 - 24}} instead of {{36 + 24}}, while {{-3 +- sqrt(15)}} halves both terms on top but forgets that {{4 / 2 = 2}} is still left underneath.",
         difficulty: "core",
         guideRef: "quadratic-equations",
         hints: ["Substitute {{a = 2, b = 6, c = -3}} into the quadratic formula.", "Simplify {{sqrt(60) = 2 sqrt(15)}} and divide **both** terms on top by {{2}}."],
@@ -644,7 +644,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{-3 < m < 3}}", "{{m < 6}}", "{{m < -6}} or {{m > 6}}", "{{-6 < m < 6}}"],
         answerIndex: 3,
         explanation:
-          "Equate {{y}}: {{x^2 - mx + 9 = 0}}. \"Never intersects\" means **0 real roots**, so {{Delta = b^2 - 4ac < 0 => (-m)^2 - 4(1)(9) < 0 => m^2 - 36 < 0 => (m + 6)(m - 6) < 0}}, giving {{-6 < m < 6}}. {{m < -6}} or {{m > 6}} solves {{Delta > 0}} (2 intersections) instead of {{Delta < 0}}.",
+          "Equate {{y}}: {{x^2 - mx + 9 = 0}}. \"Never intersects\" means **0 real roots**, so {{Δ = b^2 - 4ac < 0 => (-m)^2 - 4(1)(9) < 0 => m^2 - 36 < 0 => (m + 6)(m - 6) < 0}}, giving {{-6 < m < 6}}. {{m < -6}} or {{m > 6}} solves {{Δ > 0}} (2 intersections) instead of {{Δ < 0}}.",
         difficulty: "challenge",
         guideRef: "quadratic-and-graphical-inequalities",
         hints: [
@@ -661,7 +661,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = -2 +- sqrt(5)}}", "{{x = 2 +- sqrt(3)}}", "{{x = -2 +- sqrt(3)}}", "{{x = -4 +- sqrt(3)}}"],
         answerIndex: 2,
         explanation:
-          "{{(x + 2)^2 - 4 + 1 = 0 => (x + 2)^2 = 3 => x + 2 = +-sqrt(3) => x = -2 +- sqrt(3)}}. {{-2 +- sqrt(5)}} adds {{4 + 1}} instead of subtracting {{4}}, while {{2 +- sqrt(3)}} forgets to reverse the sign of {{+2}}.",
+          "{{(x + 2)^2 - 4 + 1 = 0 => (x + 2)^2 = 3 => x + 2 = +-sqrt(3) => x = -2 +- sqrt(3)}}. {{-2 +- sqrt(5)}} works out {{4 + 1}} instead of {{4 - 1}}, while {{2 +- sqrt(3)}} forgets to reverse the sign of {{+2}}.",
         difficulty: "core",
         guideRef: "quadratic-equations",
         hints: ["Write {{x^2 + 4x + 1}} in the form {{(x + 2)^2 - 4 + 1 = 0}}.", "Isolate {{(x + 2)^2 = 3}} and take {{+-sqrt(3)}}."],
@@ -673,7 +673,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{(4, 2)}}", "{{(0, 3)}}", "{{(2, 3)}}", "{{(1, 2)}}"],
         answerIndex: 2,
         explanation:
-          "Test {{(2, 3)}}: {{3 < 3(2) + 2 = 8}} ✔; {{2 + 2(3) = 8 >= 6}} ✔; {{2 < 4}} ✔. By contrast, {{(0, 3)}} fails {{3 < 2}} (strict {{<}}!), {{(4, 2)}} fails {{x < 4}} (strict {{<}}!), and {{(1, 2)}} fails {{1 + 4 = 5 >= 6}}.",
+          "Test {{(2, 3)}}: {{3 < 3(2) + 2 = 8}} ✔; {{2 + 2(3) = 8 >= 6}} ✔; {{2 < 4}} ✔. By contrast, {{(0, 3)}} fails {{y < 3x + 2}} ({{3 < 2}} is false), {{(4, 2)}} fails {{x < 4}} (strict {{<}}!), and {{(1, 2)}} fails {{1 + 4 = 5 >= 6}}.",
         difficulty: "core",
         guideRef: "quadratic-and-graphical-inequalities",
         hints: ["Substitute each candidate {{(x, y)}} into all three inequalities.", "Pay strict attention to {{<}} versus {{<=}} on boundary values!"],
@@ -802,7 +802,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{k < -2}} or {{k > 6}}", "{{-6 < k < 2}}", "{{-2 < k < 6}}", "{{-4 < k < 4}}"],
         answerIndex: 2,
         explanation:
-          "No real roots requires {{b^2 - 4ac < 0 => (k - 2)^2 - 4(1)(4) < 0 => k^2 - 4k + 4 - 16 < 0 => k^2 - 4k - 12 < 0 => (k - 6)(k + 2) < 0}}, giving {{-2 < k < 6}}. {{k < -2}} or {{k > 6}} solves {{Delta > 0}} (two distinct roots) instead of {{Delta < 0}}, while {{-4 < k < 4}} ignores the {{-2}} shift inside {{(k - 2)^2}}.",
+          "No real roots requires {{b^2 - 4ac < 0 => (k - 2)^2 - 4(1)(4) < 0 => k^2 - 4k + 4 - 16 < 0 => k^2 - 4k - 12 < 0 => (k - 6)(k + 2) < 0}}, giving {{-2 < k < 6}}. {{k < -2}} or {{k > 6}} solves {{Δ > 0}} (two distinct roots) instead of {{Δ < 0}}, while {{-4 < k < 4}} ignores the {{-2}} shift inside {{(k - 2)^2}}.",
         difficulty: "challenge",
         guideRef: "quadratic-and-graphical-inequalities",
         hints: [
@@ -908,7 +908,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x^2 - 2x - 24 = 0}}", "{{x^2 + 2x - 24 = 0}}", "{{x^2 + 2x + 24 = 0}}", "{{x^2 + 2x - 12 = 0}}"],
         answerIndex: 1,
         explanation:
-          "At {{x}} dollars each the club buys {{120/x}} bottles, and at {{(x + 2)}} dollars each it buys {{120/(x + 2)}} bottles, so {{120/x - 120/(x + 2) = 10}}. Dividing by {{10}} gives {{12/x - 12/(x + 2) = 1}}, and multiplying by {{x(x + 2)}} yields {{12(x + 2) - 12x = x^2 + 2x => x^2 + 2x - 24 = 0}}. {{x^2 - 2x - 24 = 0}} subtracts the fractions in the wrong order, while {{x^2 + 2x - 12 = 0}} forgets to multiply {{12}} by {{2}}.",
+          "At {{x}} dollars each the club buys {{120/x}} bottles, and at {{(x + 2)}} dollars each it buys {{120/(x + 2)}} bottles, so {{120/x - 120/(x + 2) = 10}}. Dividing by {{10}} gives {{12/x - 12/(x + 2) = 1}}, and multiplying by {{x(x + 2)}} yields {{12(x + 2) - 12x = x^2 + 2x => x^2 + 2x - 24 = 0}}. {{x^2 + 2x + 24 = 0}} subtracts the fractions in the wrong order, {{x^2 - 2x - 24 = 0}} treats the dearer price as {{x}}, and {{x^2 + 2x - 12 = 0}} forgets to multiply {{12}} by {{2}}.",
         difficulty: "challenge",
         guideRef: "algebraic-fraction-equations",
         hints: [
@@ -1118,7 +1118,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = (6 +- sqrt(60))/3}}", "{{x = (-6 +- sqrt(15))/3}}", "{{x = (6 +- sqrt(15))/3}}", "{{x = 2 +- sqrt(15)}}"],
         answerIndex: 2,
         explanation:
-          "Using the quadratic formula with {{a = 3, b = -12, c = 7}}: {{x = (12 +- sqrt((-12)^2 - 4(3)(7)))/6 = (12 +- sqrt(60))/6 = (12 +- 2 sqrt(15))/6 = (6 +- sqrt(15))/3}}. {{x = 2 +- sqrt(15)}} cancels {{12/6}} without dividing {{2 sqrt(15)}} by {{6}}, while {{x = (-6 +- sqrt(15))/3}} misses that {{-b = -(-12) = +12}}.",
+          "Using the quadratic formula with {{a = 3, b = -12, c = 7}}: {{x = (12 +- sqrt((-12)^2 - 4(3)(7)))/6 = (12 +- sqrt(60))/6 = (12 +- 2 sqrt(15))/6 = (6 +- sqrt(15))/3}}. {{x = 2 +- sqrt(15)}} divides the {{6}} by {{3}} but not the {{sqrt(15)}}, while {{x = (-6 +- sqrt(15))/3}} misses that {{-b = -(-12) = +12}}.",
         difficulty: "challenge",
         guideRef: "quadratic-equations",
         hints: [
@@ -1551,7 +1551,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{-4 < k < 4}}", "{{k > 4}} only", "{{k <= -4}} or {{k >= 4}}", "{{k < -4}} or {{k > 4}}"],
         answerIndex: 3,
         explanation:
-          "Equate {{y}}: {{x^2 + 3 = kx - 1 => x^2 - kx + 4 = 0}}. Two distinct intersections require {{b^2 - 4ac > 0 => (-k)^2 - 16 > 0 => k^2 - 16 > 0 => (k + 4)(k - 4) > 0}}, giving {{k < -4}} or {{k > 4}}. {{k > 4}} only misses the negative tail, while {{-4 < k < 4}} solves {{Delta < 0}} (0 intersections).",
+          "Equate {{y}}: {{x^2 + 3 = kx - 1 => x^2 - kx + 4 = 0}}. Two distinct intersections require {{b^2 - 4ac > 0 => (-k)^2 - 16 > 0 => k^2 - 16 > 0 => (k + 4)(k - 4) > 0}}, giving {{k < -4}} or {{k > 4}}. {{k > 4}} only misses the negative tail, while {{-4 < k < 4}} solves {{Δ < 0}} (0 intersections).",
         difficulty: "challenge",
         guideRef: "linear-quadratic-simultaneous",
         hints: [

@@ -288,7 +288,7 @@ export const drills: Drill[] = [
       const k = rng.pick([2, 3] as const);
       const q = rng.nonZero(-6, 6);
       const r = rng.nonZero(-7, 7);
-      const q2 = rng.nonZero(-5, 5);
+      const q2 = rng.pick([-5, -4, -3, -2, -1, 1, 2, 3, 4, 5].filter((v) => k * v !== q));
       const r2 = rng.nonZero(-6, 6);
       const m = q - k * q2;
       const c = r - k * r2;

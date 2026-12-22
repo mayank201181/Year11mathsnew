@@ -13,7 +13,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Identify {{ac = 3 * (-5) = -15}} and split the middle term using {{-15}} and {{+1}}: {{3x^2 - 15x + x - 5 = 0}}. Factorising by grouping gives {{3x(x - 5) + 1(x - 5) = (3x + 1)(x - 5) = 0}}. Setting each bracket equal to zero yields {{x = -1/3}} or {{x = 5}}.",
         markScheme: [
-          { point: "Splits the middle term or identifies factor pair −15 and +1", keywords: ["-15", "3x^2 - 15x"] },
+          { point: "Shows a correct factorising step: splits −14x using −15 and +1, or writes brackets that multiply to give 3x² and −5", keywords: ["-15", "3x^2 - 15x"] },
           { point: "Factorises correctly into (3x + 1)(x − 5) = 0", keywords: ["(3x + 1)(x - 5)", "(x - 5)(3x + 1)"] },
           { point: "States both roots x = −1/3 and x = 5", keywords: ["x = -1/3", "-1/3", "x = 5"] },
         ],
@@ -33,8 +33,8 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Use the quadratic formula with {{a = 4}}, {{b = -7}}, and {{c = -3}}: {{x = (7 +- sqrt((-7)^2 - 4(4)(-3)))/(2 * 4)}}. Evaluating inside the square root gives {{49 + 48 = 97}}, so {{x = (7 +- sqrt(97))/8}}. Computing both branches gives {{(7 + 9.8489)/8 = 2.11}} and {{(7 - 9.8489)/8 = -0.356}} (to 3 s.f.).",
         markScheme: [
-          { point: "Shows explicit substitution into the quadratic formula with (−7)² and 2 × 4", keywords: ["(-7)^2", "4(4)(-3)", "quadratic formula"] },
-          { point: "Evaluates the discriminant accurately as 97 (49 + 48)", keywords: ["97", "49 + 48"] },
+          { point: "Shows the substitution into the quadratic formula with (−7)² and 2 × 4 (or completes the square correctly)", keywords: ["(-7)^2", "4(4)(-3)", "quadratic formula"] },
+          { point: "Evaluates the discriminant accurately as 97 (49 + 48), or reaches (x − 7/8)² = 97/64", keywords: ["97", "49 + 48"] },
           { point: "Finds positive root x = 2.11 (3 s.f.)", keywords: ["2.11"] },
           { point: "Finds negative root x = −0.356 (3 s.f.)", keywords: ["-0.356"] },
         ],
@@ -57,7 +57,7 @@ export const morePapers: Paper[] = [
           { point: "Multiplies every term on both sides by (x − 1)(x + 2)", keywords: ["8(x + 2)", "3(x - 1)"] },
           { point: "Expands both sides accurately, including −3(−1) = +3", keywords: ["5x + 19", "x^2 + x - 2"] },
           { point: "Rearranges to x² − 4x − 21 = 0", keywords: ["x^2 - 4x - 21"] },
-          { point: "Factorises into (x − 7)(x + 3) = 0", keywords: ["(x - 7)(x + 3)", "(x + 3)(x - 7)"] },
+          { point: "Solves the quadratic by a correct shown method, e.g. (x − 7)(x + 3) = 0 or the quadratic formula", keywords: ["(x - 7)(x + 3)", "(x + 3)(x - 7)"] },
           { point: "States both valid solutions x = 7 and x = −3", keywords: ["x = 7", "x = -3"] },
         ],
         commonError: "Expanding −3(x − 1) as −3x − 3 instead of −3x + 3, or leaving the RHS as 1 without multiplying by (x − 1)(x + 2).",
@@ -80,7 +80,7 @@ export const morePapers: Paper[] = [
           { point: "Factorises x² − x − 6 into (x + 2)(x − 3)", keywords: ["(x + 2)(x - 3)", "(x - 3)(x + 2)"] },
           { point: "Clears denominators to obtain x(x − 3) − 10 = 3(x + 2)", keywords: ["x(x - 3)", "3(x + 2)"] },
           { point: "Rearranges to x² − 6x − 16 = 0", keywords: ["x^2 - 6x - 16"] },
-          { point: "Factorises into (x − 8)(x + 2) = 0 giving x = 8 and x = −2", keywords: ["(x - 8)(x + 2)", "(x + 2)(x - 8)"] },
+          { point: "Solves it to get x = 8 and x = −2, e.g. from (x − 8)(x + 2) = 0 or the quadratic formula", keywords: ["(x - 8)(x + 2)", "(x + 2)(x - 8)"] },
           { point: "Rejects x = −2 for causing division by zero and concludes x = 8 only", keywords: ["x = 8", "zero", "extraneous"] },
         ],
         commonError: "Multiplying by (x + 2)(x − 3)(x² − x − 6) instead of factorising the LCM first, or keeping the extraneous root x = −2.",
@@ -101,7 +101,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Match the {{y}}-coefficients at {{10}}: multiply the first equation by {{2}} to get {{8x - 10y = 58}}, and multiply the second equation by {{5}} to get {{15x + 10y = 80}}. Because {{-10y}} and {{+10y}} have opposite signs, add the equations: {{23x = 138}}, giving {{x = 6}}. Substitute {{x = 6}} into the second equation: {{18 + 2y = 16 => 2y = -2 => y = -1}}. Check in the first equation: {{4(6) - 5(-1) = 24 + 5 = 29}}, confirming {{(6, -1)}}.",
         markScheme: [
-          { point: "Scales both equations to match x- or y-coefficients (e.g. 8x − 10y = 58 and 15x + 10y = 80)", keywords: ["8x - 10y = 58", "15x + 10y = 80", "12x - 15y = 87"] },
+          { point: "Scales the equations to match x- or y-coefficients (e.g. 8x − 10y = 58 and 15x + 10y = 80), or rearranges one equation ready to substitute", keywords: ["8x - 10y = 58", "15x + 10y = 80", "12x - 15y = 87"] },
           { point: "Eliminates one variable correctly to find x = 6 (or y = −1)", keywords: ["23x = 138", "x = 6"] },
           { point: "Substitutes back to find y = −1 (or x = 6)", keywords: ["y = -1", "(6, -1)"] },
           { point: "Verifies (6, −1) explicitly in the unused original equation", keywords: ["24 + 5 = 29", "confirming", "18 - 2 = 16"] },
@@ -146,7 +146,7 @@ export const morePapers: Paper[] = [
           { point: "Substitutes y = 2x + 3 to form x² + (2x + 3)² = 26", keywords: ["(2x + 3)^2"] },
           { point: "Expands (2x + 3)² accurately as 4x² + 12x + 9", keywords: ["4x^2 + 12x + 9", "12x"] },
           { point: "Simplifies to 5x² + 12x − 17 = 0", keywords: ["5x^2 + 12x - 17"] },
-          { point: "Factorises (5x + 17)(x − 1) = 0 to find x = 1 and x = −3.4", keywords: ["(5x + 17)(x - 1)", "-3.4"] },
+          { point: "Solves it to find x = 1 and x = −3.4, e.g. from (5x + 17)(x − 1) = 0 or the quadratic formula", keywords: ["(5x + 17)(x - 1)", "-3.4"] },
           { point: "Pairs both coordinates correctly using the linear equation: (1, 5) and (−3.4, −3.8)", keywords: ["(1, 5)", "(-3.4, -3.8)"] },
         ],
         commonError: "Expanding (2x + 3)² as 4x² + 9 (dropping the 12x middle term), or substituting x into x² + y² = 26 and choosing the wrong sign for y.",
@@ -166,10 +166,10 @@ export const morePapers: Paper[] = [
           "Make {{x}} the subject of the linear equation to avoid fractions: {{x = 10 - 3y}}. Substitute into the circle: {{(10 - 3y)^2 + y^2 = 10}}. Expanding {{(10 - 3y)^2}} gives {{100 - 60y + 9y^2}}, so {{10y^2 - 60y + 90 = 0}}, which divides by {{10}} to give {{y^2 - 6y + 9 = 0}}. Factorising gives {{(y - 3)^2 = 0}} (and discriminant {{(-6)^2 - 4(1)(9) = 0}}), showing exactly one repeated root {{y = 3}}, which proves the line is a tangent. Substituting {{y = 3}} into {{x = 10 - 3y}} gives {{x = 1}}, so the point of contact is {{(1, 3)}}.",
         markScheme: [
           { point: "Rearranges linear equation to x = 10 − 3y (or y = (10 − x)/3)", keywords: ["10 - 3y", "(10 - x)/3"] },
-          { point: "Substitutes and expands (10 − 3y)² accurately as 100 − 60y + 9y²", keywords: ["100 - 60y + 9y^2", "100 - 60y", "(10 - 3y)^2"] },
-          { point: "Simplifies to 10y² − 60y + 90 = 0 or y² − 6y + 9 = 0", keywords: ["y^2 - 6y + 9", "10y^2 - 60y + 90"] },
-          { point: "Shows (y − 3)² = 0 or zero discriminant and states one repeated root proves tangency", keywords: ["(y - 3)^2", "repeated", "discriminant"] },
-          { point: "Finds x = 1 and writes coordinates in order (1, 3)", keywords: ["(1, 3)", "x = 1"] },
+          { point: "Substitutes and expands the squared bracket accurately, e.g. (10 − 3y)² = 100 − 60y + 9y² (or (10 − x)² = 100 − 20x + x²)", keywords: ["100 - 60y + 9y^2", "100 - 60y", "(10 - 3y)^2"] },
+          { point: "Simplifies to a correct quadratic, e.g. 10y² − 60y + 90 = 0 or y² − 6y + 9 = 0 (in x: x² − 2x + 1 = 0)", keywords: ["y^2 - 6y + 9", "10y^2 - 60y + 90"] },
+          { point: "Shows (y − 3)² = 0, (x − 1)² = 0 or a zero discriminant, and states that one repeated root proves tangency", keywords: ["(y - 3)^2", "repeated", "discriminant"] },
+          { point: "Finds both coordinates and writes them in order: (1, 3)", keywords: ["(1, 3)", "x = 1"] },
         ],
         commonError: "Writing the coordinates backwards as (3, 1) because y = 3 was found before x = 1, or omitting the explicit conclusion that a single repeated root proves tangency.",
         difficulty: "challenge",
@@ -177,7 +177,7 @@ export const morePapers: Paper[] = [
         hints: [
           "Make {{x}} the subject of {{x + 3y = 10}} to avoid fractions: {{x = 10 - 3y}}.",
           "Substitute into {{x^2 + y^2 = 10}} and simplify to {{y^2 - 6y + 9 = 0}}.",
-          "Show {{(y - 3)^2 = 0}} (or {{Delta = 0}}) to prove tangency, then write {{(x, y)}} with {{x}} first!",
+          "Show {{(y - 3)^2 = 0}} (or {{Δ = 0}}) to prove tangency, then write {{(x, y)}} with {{x}} first!",
         ],
         strategy: "Make linear subject first",
       },
@@ -189,10 +189,10 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "First solve {{3x^2 - 10x - 8 = 0}} to find the critical values. Factorising gives {{(3x + 2)(x - 4) = 0}}, so the critical values are {{x = -2/3}} and {{x = 4}}. Since the coefficient of {{x^2}} is positive, the U-shaped parabola lies on or above the {{x}}-axis on the two outer tails: {{x <= -2/3}} or {{x >= 4}}.",
         markScheme: [
-          { point: "Factorises 3x² − 10x − 8 into (3x + 2)(x − 4)", keywords: ["(3x + 2)(x - 4)", "(x - 4)(3x + 2)"] },
+          { point: "Factorises 3x² − 10x − 8 into (3x + 2)(x − 4), or uses the quadratic formula", keywords: ["(3x + 2)(x - 4)", "(x - 4)(3x + 2)"] },
           { point: "Identifies both critical values −2/3 and 4", keywords: ["-2/3", "critical"] },
           { point: "Uses parabola shape (a > 0, above axis) to justify two outer tails", keywords: ["outer", "above", "u-shaped"] },
-          { point: "Writes the complete disjoint solution using 'or': x ≤ −2/3 or x ≥ 4", keywords: ["x <= -2/3", "x >= 4"] },
+          { point: "Writes the complete solution as two separate inequalities: x ≤ −2/3 or x ≥ 4 (a comma instead of 'or' is fine; one chain or 'and' is not)", keywords: ["x <= -2/3", "x >= 4"] },
         ],
         commonError: "Combining two separate tails into one impossible chain (−2/3 ≥ x ≥ 4) or writing 'and' instead of 'or'.",
         difficulty: "core",
@@ -212,7 +212,7 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Sets up discriminant inequality k² − 4(2)(k + 6) < 0", keywords: ["k^2 - 8(k + 6)", "b^2 - 4ac < 0", "4(2)(k + 6)"] },
           { point: "Expands accurately to k² − 8k − 48 < 0", keywords: ["k^2 - 8k - 48"] },
-          { point: "Factorises into (k − 12)(k + 4) < 0 with critical values −4 and 12", keywords: ["(k - 12)(k + 4)", "(k + 4)(k - 12)"] },
+          { point: "Finds the critical values −4 and 12, e.g. from (k − 12)(k + 4) < 0 or the quadratic formula", keywords: ["(k - 12)(k + 4)", "(k + 4)(k - 12)"] },
           { point: "States the strict interval −4 < k < 12", keywords: ["-4 < k < 12"] },
           { point: "Lists only the negative integers −3, −2, −1 (excluding −4 and 0)", keywords: ["-3, -2, -1"] },
         ],
@@ -239,7 +239,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Substitute {{u = x^2}} to rewrite the quartic as {{u^2 - 29u + 100 = 0}}. Factorising gives {{(u - 4)(u - 25) = 0}}, so {{u = 4}} or {{u = 25}}. Undoing the substitution yields {{x^2 = 4}} or {{x^2 = 25}}. Taking both positive and negative square roots gives all four real solutions: {{x = -5, -2, 2, 5}}.",
         markScheme: [
-          { point: "Uses substitution u = x² to form u² − 29u + 100 = 0", keywords: ["u = x^2", "u^2 - 29u + 100"] },
+          { point: "Treats it as a quadratic in x²: u = x² gives u² − 29u + 100 = 0 (or factorises straight into brackets in x²)", keywords: ["u = x^2", "u^2 - 29u + 100"] },
           { point: "Factorises into (u − 4)(u − 25) = 0 (or (x² − 4)(x² − 25) = 0)", keywords: ["(u - 4)(u - 25)", "(x^2 - 4)(x^2 - 25)"] },
           { point: "Undoes substitution to obtain x² = 4 and x² = 25", keywords: ["x^2 = 4", "x^2 = 25"] },
           { point: "Takes both ± roots to list all four real solutions −5, −2, 2, 5", keywords: ["-5, -2, 2, 5", "+-2", "+-5"] },
@@ -264,7 +264,7 @@ export const morePapers: Paper[] = [
           { point: "Applies Pythagoras' theorem: (x + 2)² + (2x + 3)² = (2x + 5)²", keywords: ["(x + 2)^2", "(2x + 3)^2", "(2x + 5)^2"] },
           { point: "Expands all three brackets accurately (including middle terms 4x, 12x, 20x)", keywords: ["4x^2 + 12x + 9", "4x^2 + 20x + 25", "5x^2 + 16x + 13"] },
           { point: "Simplifies to x² − 4x − 12 = 0", keywords: ["x^2 - 4x - 12"] },
-          { point: "Factorises (x − 6)(x + 2) = 0 and selects x = 6 (rejecting x = −2)", keywords: ["(x - 6)(x + 2)", "x = 6"] },
+          { point: "Solves it, e.g. (x − 6)(x + 2) = 0 or the quadratic formula, and selects x = 6 (rejecting x = −2)", keywords: ["(x - 6)(x + 2)", "x = 6"] },
           { point: "Calculates perpendicular sides 8 cm and 15 cm and finds area = 60 cm²", keywords: ["60", "15"] },
         ],
         commonError: "Dropping middle terms when squaring brackets (e.g. writing (2x + 5)² = 4x² + 25), or using the hypotenuse 17 cm in the area calculation.",
@@ -287,7 +287,7 @@ export const morePapers: Paper[] = [
           { point: "Cross-multiplies to form (4x + 9)(x − 1) = (2x + 1)(x + 3)", keywords: ["(4x + 9)(x - 1)", "(2x + 1)(x + 3)"] },
           { point: "Expands both sides accurately: 4x² + 5x − 9 and 2x² + 7x + 3", keywords: ["4x^2 + 5x - 9", "2x^2 + 7x + 3"] },
           { point: "Simplifies to 2x² − 2x − 12 = 0 or x² − x − 6 = 0", keywords: ["2x^2 - 2x - 12", "x^2 - x - 6"] },
-          { point: "Factorises (x − 3)(x + 2) = 0 and states x = 3 and x = −2", keywords: ["(x - 3)(x + 2)", "x = 3", "x = -2"] },
+          { point: "Solves it, e.g. (x − 3)(x + 2) = 0 or the quadratic formula, and states x = 3 and x = −2", keywords: ["(x - 3)(x + 2)", "x = 3", "x = -2"] },
         ],
         commonError: "Making sign errors when expanding (4x + 9)(x − 1), or forgetting to reverse signs when solving (x − 3)(x + 2) = 0.",
         difficulty: "core",
@@ -331,8 +331,8 @@ export const morePapers: Paper[] = [
         markScheme: [
           { point: "Multiplies every term of the first equation by 6: 2(x + 2) − 3(y − 1) = 12", keywords: ["2(x + 2)", "3(y - 1)", "= 12"] },
           { point: "Expands and simplifies accurately to 2x − 3y = 5", keywords: ["2x - 3y = 5", "-3y + 3"] },
-          { point: "Adds equations to eliminate y and finds x = 7", keywords: ["4x = 28", "x = 7"] },
-          { point: "Substitutes back to find y = 3 and states (7, 3)", keywords: ["y = 3", "(7, 3)"] },
+          { point: "Eliminates one letter correctly: 4x = 28 so x = 7 (or 6y = 18 so y = 3)", keywords: ["4x = 28", "x = 7"] },
+          { point: "Substitutes back to find the other value and states (7, 3)", keywords: ["y = 3", "(7, 3)"] },
         ],
         commonError: "Writing −3(y − 1) as −3y − 3 instead of −3y + 3, or forgetting to multiply the 2 on the RHS by 6.",
         difficulty: "core",
@@ -371,9 +371,9 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Rearrange the linear equation to {{y = x + 3}} and substitute into the curve: {{2x^2 + (x + 3)^2 = 33}}. Expanding gives {{2x^2 + x^2 + 6x + 9 = 33}}, which simplifies to {{3x^2 + 6x - 24 = 0}}, or {{x^2 + 2x - 8 = 0}}. Factorising gives {{(x + 4)(x - 2) = 0}}, so {{x = -4}} or {{x = 2}}. Using {{y = x + 3}}: when {{x = 2}}, {{y = 5}}; when {{x = -4}}, {{y = -1}}. Thus the intersection points are {{(2, 5)}} and {{(-4, -1)}}. By Pythagoras, {{AB = sqrt((2 - (-4))^2 + (5 - (-1))^2) = sqrt(36 + 36) = sqrt(72) = 6 sqrt(2)}}.",
         markScheme: [
-          { point: "Rearranges linear equation to y = x + 3 and substitutes into curve", keywords: ["y = x + 3", "(x + 3)^2"] },
-          { point: "Expands and simplifies to 3x² + 6x − 24 = 0 or x² + 2x − 8 = 0", keywords: ["3x^2 + 6x - 24", "x^2 + 2x - 8"] },
-          { point: "Factorises (x + 4)(x − 2) = 0 to obtain x = 2 and x = −4", keywords: ["(x + 4)(x - 2)", "(x - 2)(x + 4)"] },
+          { point: "Rearranges the linear equation and substitutes into the curve, e.g. y = x + 3 (or x = y − 3)", keywords: ["y = x + 3", "(x + 3)^2"] },
+          { point: "Expands and simplifies to a correct quadratic, e.g. 3x² + 6x − 24 = 0 or x² + 2x − 8 = 0 (in y: y² − 4y − 5 = 0)", keywords: ["3x^2 + 6x - 24", "x^2 + 2x - 8"] },
+          { point: "Solves it to obtain x = 2 and x = −4 (or y = 5 and y = −1)", keywords: ["(x + 4)(x - 2)", "(x - 2)(x + 4)"] },
           { point: "Pairs both coordinates accurately: (2, 5) and (−4, −1)", keywords: ["(2, 5)", "(-4, -1)"] },
           { point: "Applies distance formula to obtain √(36 + 36) = √72", keywords: ["sqrt(72)", "36 + 36"] },
           { point: "Simplifies exact surd length to 6√2", keywords: ["6 sqrt(2)"] },
@@ -398,7 +398,7 @@ export const morePapers: Paper[] = [
           { point: "Substitutes y = 3x + c to form 10x² + 6cx + (c² − 10) = 0", keywords: ["10x^2 + 6cx", "c^2 - 10"] },
           { point: "Applies zero discriminant (6c)² − 4(10)(c² − 10) = 0", keywords: ["36c^2", "4(10)(c^2 - 10)"] },
           { point: "Solves 4c² = 400 to find both values c = 10 and c = −10", keywords: ["c = 10", "c = -10"] },
-          { point: "Substitutes c = 10 to solve (x + 3)² = 0 giving x = −3", keywords: ["(x + 3)^2", "x = -3"] },
+          { point: "Uses c = 10 to find x = −3, e.g. from (x + 3)² = 0", keywords: ["(x + 3)^2", "x = -3"] },
           { point: "Finds y = 1 and states point of contact (−3, 1)", keywords: ["(-3, 1)", "y = 1"] },
         ],
         commonError: "Writing (6c)² as 6c² instead of 36c², or giving only c = +10 when both values of c were asked for.",
@@ -420,8 +420,8 @@ export const morePapers: Paper[] = [
           "Solve the linear inequality: {{5x > 10 => x > 2}}. For the quadratic inequality, multiply by {{-1}} and flip {{>=}} to {{<=}}: {{x^2 - 2x - 24 <= 0}}. Factorising gives {{(x - 6)(x + 4) <= 0}}, so the quadratic interval is {{-4 <= x <= 6}}. Overlapping {{x > 2}} and {{-4 <= x <= 6}} on a number line gives the combined set {{2 < x <= 6}}.",
         markScheme: [
           { point: "Solves linear inequality to obtain x > 2", keywords: ["x > 2"] },
-          { point: "Multiplies by −1 and reverses ≥ to ≤ to obtain x² − 2x − 24 ≤ 0", keywords: ["x^2 - 2x - 24 <= 0", "flip"] },
-          { point: "Factorises (x − 6)(x + 4) ≤ 0 and finds −4 ≤ x ≤ 6", keywords: ["(x - 6)(x + 4)", "-4 <= x <= 6"] },
+          { point: "Rearranges to x² − 2x − 24 ≤ 0, reversing ≥ to ≤ (or keeps 24 + 2x − x² ≥ 0 and uses an n-shaped parabola)", keywords: ["x^2 - 2x - 24 <= 0", "flip"] },
+          { point: "Finds the critical values −4 and 6 (by factorising or the formula) and the interval −4 ≤ x ≤ 6", keywords: ["(x - 6)(x + 4)", "-4 <= x <= 6"] },
           { point: "Intersects both intervals accurately with strict < and inclusive ≤: 2 < x ≤ 6", keywords: ["2 < x <= 6"] },
         ],
         commonError: "Forgetting to flip ≥ to ≤ when multiplying by −1, or writing 2 ≤ x ≤ 6 despite the strict > in 5x + 4 > 14.",

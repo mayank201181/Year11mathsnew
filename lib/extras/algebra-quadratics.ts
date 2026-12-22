@@ -1,11 +1,11 @@
 import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
-  hook: "In 9th-century Baghdad, mathematicians solved quadratics by literally gluing paper rectangles onto a square until a missing corner appeared — the exact move you still call 'completing the square' twelve centuries later.",
+  hook: "In 9th-century Baghdad, mathematicians solved quadratics by drawing rectangles onto the sides of a square until only a corner was missing — the exact move you still call 'completing the square' twelve centuries later.",
   didYouKnow: [
-    "Euler's famous quadratic {{n^2 + n + 41}} produces **40 consecutive prime numbers** for {{n = 0, 1, 2, ..., 39}}, fooling anyone who guesses from examples — before failing spectacularly at {{n = 40}} ({{40^2 + 40 + 41 = 41^2}})!",
-    "The word **algebra** comes from *al-jabr* ('restoring / balancing broken parts') in Muhammad ibn Musa al-Khwarizmi's c. 820 CE treatise — the very step you use when collecting {{x}}-terms on one side to change the subject.",
-    "Every satellite dish, car headlight reflector and suspension bridge cable under uniform horizontal load traces a **parabola** {{y = a(x + p)^2 + q}}, whose focal receiver sits directly on the axis of symmetry {{x = -p}}.",
+    "Euler's famous quadratic {{n^2 + n + 41}} gives a **prime number 40 times in a row**, for {{n = 0, 1, 2, ..., 39}}, fooling anyone who guesses from examples — before failing spectacularly at {{n = 40}} ({{40^2 + 40 + 41 = 41^2}})!",
+    "The word **algebra** comes from *al-jabr* ('restoring', or 'reunion of broken parts') in Muhammad ibn Musa al-Khwarizmi's c. 820 CE treatise — the very step you use when collecting {{x}}-terms on one side to change the subject.",
+    "Many satellite dishes and car headlight reflectors have a **parabola** {{y = a(x + p)^2 + q}} as their cross-section, with the focus (where a dish collects its signal) on the axis of symmetry {{x = -p}}. A suspension bridge cable under uniform horizontal load is a parabola too.",
     "Mental-maths champions compute products like {{97 * 103}} instantly by rewriting them as Difference of Two Squares: {{(100 - 3)(100 + 3) = 100^2 - 3^2 = 9991}}.",
     "The Quadratic Formula {{x = (-b +- sqrt(b^2 - 4ac))/(2a)}} is not a separate rule at all — it is simply what happens when you complete the square on {{ax^2 + bx + c = 0}} once and for all using letters!",
   ],
@@ -25,7 +25,7 @@ export const extras: TopicExtras = {
     {
       title: "Fold-a-Box Cubic Volume Optimiser",
       emoji: "📦",
-      materials: ["A sheet of A4 or 20 cm × 30 cm card", "Ruler and scissors"],
+      materials: ["A 20 cm × 30 cm sheet of card (A4 is 21 cm × 29.7 cm, so it only roughly fits these formulas)", "Ruler and scissors"],
       steps: [
         "Draw a square of side x cm in each of the four corners of a 20 cm × 30 cm rectangle.",
         "Write the length (30 − 2x), width (20 − 2x) and height x of the open tray formed when the flaps fold up, and expand V(x) = x(20 − 2x)(30 − 2x) into a cubic polynomial.",

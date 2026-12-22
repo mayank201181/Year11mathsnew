@@ -319,7 +319,8 @@ function AlgebraicFractionCanceller() {
         ) : (
           <span>
             <strong>Trap alert!</strong> {cur.illegalDesc} gives <strong>{cur.illegalResult}</strong>, which evaluates to{" "}
-            <strong>{fmtVal(testVal)}</strong> at <M>{`x = ${x}`}</M> instead of the true value{" "}
+            <strong>{fmtVal(testVal)}</strong> at <M>{`x = ${x}`}</M>{" "}
+            {testVal !== null && testVal === origVal ? "— equal by luck here, but wrong at every other x — against the true value" : "instead of the true value"}{" "}
             <strong>{fmtVal(origVal)}</strong>. Never cancel across <M>{"+"}</M> or <M>{"-"}</M>!
           </span>
         )
@@ -462,7 +463,7 @@ function AlgebraicFractionCanceller() {
               origZero
                 ? `x = ${x < 0 ? `−${Math.abs(x)}` : x} excluded`
                 : origVal !== null && testVal !== null && Math.abs(origVal - testVal) < 1e-9
-                  ? "Exact match ✓"
+                  ? mode === "legal" ? "Exact match ✓" : "Equal by luck: try another x"
                   : "Mismatch ✗"
             }
             tone={origZero ? "ink" : mode === "legal" ? "good" : "bad"}

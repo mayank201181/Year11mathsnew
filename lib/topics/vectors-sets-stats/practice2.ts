@@ -23,7 +23,7 @@ export const morePapers: Paper[] = [
             keywords: ["(7, 7)", "7, 7"],
           },
           {
-            point: "A1: Applies Pythagoras to obtain sqrt(98) and simplifies to 7√2",
+            point: "A1: Applies Pythagoras to obtain √98 and simplifies to 7√2",
             keywords: ["sqrt(98)", "7*sqrt(2)", "7√2"],
           },
         ],
@@ -47,19 +47,19 @@ export const morePapers: Paper[] = [
           "First, {{OM = 3a}} and {{AB = OB - OA = 6b - 6a}}. Since {{AN : NB = 1 : 2}}, {{AN = (1/3)(6b - 6a) = 2b - 2a}}, giving {{ON = OA + AN = 6a + 2b - 2a = 4a + 2b}}. Therefore {{MN = ON - OM = (4a + 2b) - 3a = a + 2b}}. Next, {{MT = OT - OM = (7a + 8b) - 3a = 4a + 8b = 4(a + 2b) = 4 * MN}}. Because {{MT}} is a scalar multiple of {{MN}}, the vectors are parallel, and since they share the common vertex {{M}}, the three points are collinear.",
         markScheme: [
           {
-            point: "M1: Finds AB = 6b − 6a and uses 1/3 of AB to obtain ON = 4a + 2b",
+            point: "M1: Finds AB = 6b − 6a and uses AN = (1/3)AB = 2b − 2a (for example to get ON = 4a + 2b)",
             keywords: ["4a + 2b", "6b - 6a"],
           },
           {
-            point: "A1: Simplifies displacement vector MN = a + 2b",
+            point: "A1: Finds one vector along the line, e.g. MN = a + 2b (or NT = 3a + 6b)",
             keywords: ["a + 2b"],
           },
           {
-            point: "M1: Simplifies MT = 4(a + 2b) (or NT = 3(a + 2b)) and concludes vectors are parallel",
+            point: "M1: Finds a second vector along the line, e.g. MT = 4(a + 2b) or NT = 3(a + 2b), and shows it is a multiple of the first, so they are parallel",
             keywords: ["4(a + 2b)", "3(a + 2b)", "parallel", "scalar multiple"],
           },
           {
-            point: "R1: Explicitly states shared / common point M (or N) to complete collinearity proof",
+            point: "R1: States that the two vectors share a common point (M, N or T) to complete the collinearity proof",
             keywords: ["common", "share", "shared"],
           },
         ],
@@ -183,7 +183,7 @@ export const morePapers: Paper[] = [
           "The probability of arriving on time on any morning is {{1 - 0.25 = 0.75}}. Over four independent mornings, {{P(\"on time all 4 days\") = 0.75^4 = 81/256 = 0.31640625}}. Subtracting from {{1}} yields {{P(\"at least one delay\") = 1 - 0.31640625 = 0.68359375}}, which rounds to {{0.6836}} (4 d.p.). Simply computing {{4 * 0.25 = 1}} is invalid because delays on different mornings are not mutually exclusive — the train can be delayed on more than one day, so adding probabilities double-counts overlapping outcomes.",
         markScheme: [
           {
-            point: "M1: Uses complement on time (0.75) to compute P(zero delays) = 0.75^4 = 0.3164... (or 81/256)",
+            point: "M1: Uses complement on time (0.75) to compute P(zero delays) = 0.75⁴ = 0.3164... (or 81/256)",
             keywords: ["0.75^4", "0.3164", "81/256"],
           },
           {
@@ -191,12 +191,12 @@ export const morePapers: Paper[] = [
             keywords: ["0.6836", "0.68359", "175/256"],
           },
           {
-            point: "R1: Explains the daily delay events are not mutually exclusive / adding double-counts multi-delay overlaps",
+            point: "R1: Explains the daily delay events are not mutually exclusive / adding double-counts multi-delay overlaps; accept 'a probability of 1 would make a delay certain, but the train could be on time all 4 days'",
             keywords: ["mutually exclusive", "double-count", "overlap", "more than one"],
           },
         ],
         commonError:
-          "Computing 1 − 0.25^4 = 0.9961 (subtracting 'all 4 delayed' instead of 'zero delayed').",
+          "Computing 1 − 0.25⁴ = 0.9961 (subtracting 'all 4 delayed' instead of 'zero delayed').",
         difficulty: "core",
         guideRef: "conditional-probability-trees",
         hints: [
@@ -244,7 +244,7 @@ export const morePapers: Paper[] = [
           "Two factories each tested {{160}} lightbulbs for lifespan (in hours). Factory A had {{Q_1 = 920}}, median {{1040}}, {{Q_3 = 1130}}, and cumulative frequency {{124}} at {{1150}} hours. Factory B had {{Q_1 = 860}}, median {{985}}, {{Q_3 = 1140}}, and cumulative frequency {{136}} at {{1150}} hours. (a) Calculate the IQR of each factory and compare their bulb lifespans in context. (b) Find how many more bulbs from Factory A than Factory B lasted longer than {{1150}} hours.",
         marks: 4,
         modelAnswer:
-          "(a) Factory A has {{IQR = 1130 - 920 = 210}} hours and Factory B has {{IQR = 1140 - 860 = 280}} hours. On average, Factory A's bulbs lasted longer on average because its median ({{1040}} hours) exceeds Factory B's ({{985}} hours). Factory A's lifespans were also more consistent since its interquartile range ({{210}} hours) is smaller than Factory B's ({{280}} hours). (b) Above {{1150}} hours: Factory A had {{160 - 124 = 36}} bulbs and Factory B had {{160 - 136 = 24}} bulbs, so Factory A had {{36 - 24 = 12}} more bulbs.",
+          "(a) Factory A has {{IQR = 1130 - 920 = 210}} hours and Factory B has {{IQR = 1140 - 860 = 280}} hours. Factory A's bulbs lasted longer on average because its median ({{1040}} hours) exceeds Factory B's ({{985}} hours). Factory A's lifespans were also more consistent since its interquartile range ({{210}} hours) is smaller than Factory B's ({{280}} hours). (b) Above {{1150}} hours: Factory A had {{160 - 124 = 36}} bulbs and Factory B had {{160 - 136 = 24}} bulbs, so Factory A had {{36 - 24 = 12}} more bulbs.",
         markScheme: [
           {
             point: "M1: Calculates both IQRs accurately: 210 hours (Factory A) and 280 hours (Factory B)",
@@ -283,7 +283,7 @@ export const morePapers: Paper[] = [
           "(a) For {{10 <= a < 20}}, width is {{10}}, so {{FD = 35 / 10 = 3.5}}. Since {{7}} cm represents {{FD = 3.5}}, the vertical scale is {{2}} cm per {{1}} unit of Frequency Density ({{1}} cm = {{0.5}} FD). (b) Bar {{20 <= a < 35}} (width {{15}}) has {{FD = 4.8 / 2 = 2.4}}, giving frequency {{15 * 2.4 = 36}}; bar {{35 <= a < 55}} (width {{20}}) has {{FD = 2.2 / 2 = 1.1}}, giving frequency {{20 * 1.1 = 22}}. Total runners = {{35 + 36 + 22 = 93}} runners. (c) Ages {{30}} to {{35}} (width {{5}}) give {{5 * 2.4 = 12}}, and ages {{35}} to {{45}} (width {{10}}) give {{10 * 1.1 = 11}}, totalling {{12 + 11 = 23}} runners.",
         markScheme: [
           {
-            point: "M1: Finds FD = 3.5 for 10 <= a < 20 and deduces scale 2 cm = 1 FD (or 1 cm = 0.5 FD)",
+            point: "M1: Finds FD = 3.5 for 10 ≤ a < 20 and deduces scale 2 cm = 1 FD (or 1 cm = 0.5 FD)",
             keywords: ["3.5", "2 cm", "0.5"],
           },
           {
@@ -356,7 +356,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "vectors-sets-stats-p4-q01",
         question:
-          "In triangle {{OAB}}, {{OA = a}} and {{OB = b}}. Point {{C}} lies on {{OA}} such that {{OC : CA = 1 : 2}}, and point {{D}} lies on {{OB}} such that {{OD : DB = 3 : 1}}. The lines {{AD}} and {{BC}} intersect at point {{X}}. By expressing {{OX}} in two different ways using scalars {{k}} and {{m}}, find the exact ratio {{AX : XD}} and express {{OX}} in terms of {{a}} and {{b}}.",
+          "In triangle {{OAB}}, {{OA = a}} and {{OB = b}}. Point {{C}} lies on {{OA}} such that {{OC : CA = 1 : 2}}, and point {{D}} lies on {{OB}} such that {{OD : DB = 3 : 1}}. The lines {{AD}} and {{BC}} intersect at point {{X}}. By writing {{AX = k * AD}} and {{BX = m * BC}} and expressing {{OX}} in two different ways, find the exact ratio {{AX : XD}} and express {{OX}} in terms of {{a}} and {{b}}.",
         marks: 5,
         modelAnswer:
           "From the ratios, {{OC = (1/3)a}} and {{OD = (3/4)b}}. Route 1 along {{AD}} with {{AX = k * AD}}: {{AD = (3/4)b - a}}, so {{OX = a + k((3/4)b - a) = (1 - k)a + (3k/4)b}}. Route 2 along {{BC}} with {{BX = m * BC}}: {{BC = (1/3)a - b}}, so {{OX = b + m((1/3)a - b) = (m/3)a + (1 - m)b}}. Since {{a}} and {{b}} are non-parallel, equate coefficients: {{1 - k = m/3}} (so {{m = 3 - 3k}}) and {{3k/4 = 1 - m}}. Substituting gives {{3k/4 = 1 - (3 - 3k) = 3k - 2 => 3k = 12k - 8 => 9k = 8 => k = 8/9}} (and {{m = 1/3}}). Therefore {{AX : XD = 8 : 1}}, and {{OX = (1/9)a + (2/3)b}}.",
@@ -403,11 +403,11 @@ export const morePapers: Paper[] = [
           "First route {{OB = OA + AB = 4a + 10c}}, so {{CB = OB - OC = (4a + 10c) - 6c = 4a + 4c}}. From the `1 : 3` ratios, {{OP = (1/4)(4a) = a}} and {{CQ = (1/4)(4a + 4c) = a + c}}, giving {{OQ = OC + CQ = 6c + (a + c) = a + 7c}}. Therefore {{PQ = OQ - OP = (a + 7c) - a = 7c}}. Because {{OC = 6c}}, we have {{PQ = (7/6) * OC}}, a non-zero scalar multiple, proving {{PQ}} is parallel to {{OC}} with exact length ratio {{|PQ| : |OC| = 7 : 6}}.",
         markScheme: [
           {
-            point: "M1: Routes OB = 4a + 10c and finds CB = 4a + 4c",
+            point: "M1: Finds CB = 4a + 4c (for example from OB = 4a + 10c)",
             keywords: ["4a + 4c", "4a + 10c"],
           },
           {
-            point: "M1: Uses 1/4 of OA and CB to obtain OP = a and OQ = a + 7c",
+            point: "M1: Uses 1/4 of OA and 1/4 of CB to obtain OP = a and CQ = a + c (or OQ = a + 7c)",
             keywords: ["a + 7c", "a + c"],
           },
           {
@@ -509,7 +509,7 @@ export const morePapers: Paper[] = [
           "(a) There are {{6}} chocolate and {{n - 6}} plain biscuits. Picking different types has TWO orders (`CP` or `PC`): {{P(\"different\") = (6/n) * ((n - 6)/(n - 1)) + ((n - 6)/n) * (6/(n - 1)) = 12(n - 6) / (n(n - 1))}}. Equating to {{8/15}} and dividing both numerators by {{4}} gives {{3(n - 6) / (n(n - 1)) = 2/15}}. Cross-multiplying yields {{45(n - 6) = 2n(n - 1) => 45n - 270 = 2n^2 - 2n}}, which rearranges to {{2n^2 - 47n + 270 = 0}}. (b) Factorising gives {{(2n - 27)(n - 10) = 0}}, so {{n = 13.5}} or {{n = 10}}. Because the total number of biscuits must be a positive integer, reject {{13.5}} and conclude {{n = 10}}.",
         markScheme: [
           {
-            point: "M1: Writes both dependent orders CP + PC = 12(n − 6) / (n(n − 1)) using n − 6 and n − 1",
+            point: "M1: Writes both dependent orders CP + PC = 12(n − 6) / (n(n − 1)) using n − 6 and n − 1 (or 1 − P(same type), which simplifies to the same)",
             keywords: ["12(n - 6)", "n - 6"],
           },
           {
@@ -621,7 +621,7 @@ export const morePapers: Paper[] = [
           "A cumulative frequency polygon for the finishing times {{t}} (minutes) of {{120}} runners joins {{(20, 0)}}, {{(30, 18)}}, {{(40, 48)}}, {{(50, 96)}}, and {{(60, 120)}} with straight segments. Using linear interpolation, calculate estimates for: (a) the lower quartile {{Q_1}}, (b) the upper quartile {{Q_3}}, and (c) the interquartile range {{IQR}}.",
         marks: 4,
         modelAnswer:
-          "(a) For {{N = 120}}, {{Q_1}} sits at {{CF = 120 / 4 = 30}} (between {{(30, 18)}} and {{(40, 48)}}), and {{Q_3}} sits at {{CF = 3(120) / 4 = 90}} (between {{(40, 48)}} and {{(50, 96)}}). Interpolating {{Q_1}}: {{30 + ((30 - 18) / (48 - 18)) * 10 = 30 + (12/30) * 10 = 30 + 4 = 34}} minutes. (b) Interpolating {{Q_3}}: {{40 + ((90 - 48) / (96 - 48)) * 10 = 40 + (42/48) * 10 = 40 + 8.75 = 48.75}} minutes. (c) {{IQR = 48.75 - 34 = 14.75}} minutes.",
+          "(a) For {{N = 120}}, {{Q_1}} sits at {{CF = 120 / 4 = 30}} (between {{(30, 18)}} and {{(40, 48)}}), and {{Q_3}} sits at {{CF = (3 * 120) / 4 = 90}} (between {{(40, 48)}} and {{(50, 96)}}). Interpolating {{Q_1}}: {{30 + ((30 - 18) / (48 - 18)) * 10 = 30 + (12/30) * 10 = 30 + 4 = 34}} minutes. (b) Interpolating {{Q_3}}: {{40 + ((90 - 48) / (96 - 48)) * 10 = 40 + (42/48) * 10 = 40 + 8.75 = 48.75}} minutes. (c) {{IQR = 48.75 - 34 = 14.75}} minutes.",
         markScheme: [
           {
             point: "M1: Identifies vertical quartile targets CF = 30 (N/4) and CF = 90 (3N/4)",
@@ -658,7 +658,7 @@ export const morePapers: Paper[] = [
           "Discrete integer reaction scores {{s}} are recorded as: `1–10` (`FD = 1.4`), `11–20` (`FD = 2.4`), `21–35` (`FD = 1.6`), and `36–55` (`FD = 0.9`). Using continuous class boundaries (`0.5, 10.5, 20.5, 35.5, 55.5`), show full working to: (a) find the total number of participants, and (b) estimate the **interquartile range (IQR)** of {{s}}.",
         marks: 4,
         modelAnswer:
-          "(a) Continuous widths are {{10}}, {{10}}, {{15}}, and {{20}}. Multiplying by Frequency Density gives frequencies {{10(1.4) = 14}}, {{10(2.4) = 24}}, {{15(1.6) = 24}}, and {{20(0.9) = 18}}, totalling {{N = 14 + 24 + 24 + 18 = 80}} participants. (b) {{Q_1}} sits at area {{80 / 4 = 20}}: after the first bar (`14`), we need {{20 - 14 = 6}} inside `10.5 to 20.5` (`FD = 2.4`), taking width {{6 / 2.4 = 2.5}}, so {{Q_1 = 10.5 + 2.5 = 13}}. {{Q_3}} sits at area {{3(80) / 4 = 60}}: the first two bars total {{14 + 24 = 38}}, leaving {{60 - 38 = 22}} inside `20.5 to 35.5` (`FD = 1.6`), taking width {{22 / 1.6 = 13.75}}, so {{Q_3 = 20.5 + 13.75 = 34.25}}. Hence {{IQR = 34.25 - 13 = 21.25}}.",
+          "(a) Continuous widths are {{10}}, {{10}}, {{15}}, and {{20}}. Multiplying by Frequency Density gives frequencies {{10(1.4) = 14}}, {{10(2.4) = 24}}, {{15(1.6) = 24}}, and {{20(0.9) = 18}}, totalling {{N = 14 + 24 + 24 + 18 = 80}} participants. (b) {{Q_1}} sits at area {{80 / 4 = 20}}: after the first bar (`14`), we need {{20 - 14 = 6}} inside `10.5 to 20.5` (`FD = 2.4`), taking width {{6 / 2.4 = 2.5}}, so {{Q_1 = 10.5 + 2.5 = 13}}. {{Q_3}} sits at area {{(3 * 80) / 4 = 60}}: the first two bars total {{14 + 24 = 38}}, leaving {{60 - 38 = 22}} inside `20.5 to 35.5` (`FD = 1.6`), taking width {{22 / 1.6 = 13.75}}, so {{Q_3 = 20.5 + 13.75 = 34.25}}. Hence {{IQR = 34.25 - 13 = 21.25}}.",
         markScheme: [
           {
             point: "M1: Computes continuous bar frequencies 14, 24, 24, 18 and total N = 80",

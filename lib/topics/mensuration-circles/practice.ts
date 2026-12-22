@@ -77,19 +77,19 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "mensuration-circles-quiz-q06",
       question:
-        "Two similar cones have curved surface areas {{18 cm^2}} and {{50 cm^2}}. The smaller cone has volume {{54 cm^3}}. Find the volume of the larger cone in {{cm^3}}.",
+        "Two similar cones have curved surface areas {{72 cm^2}} and {{200 cm^2}}. The smaller cone has volume {{54 cm^3}}. Find the volume of the larger cone in {{cm^3}}.",
       answer: { type: "number", value: 250 },
       traps: [
-        { spec: { type: "number", value: 150 }, feedback: "You multiplied by the area ratio {{50/18}} — step via {{k = sqrt(25/9) = 5/3}} and cube it!" },
+        { spec: { type: "number", value: 150 }, feedback: "You multiplied by the area ratio {{200/72}} — step via {{k = sqrt(25/9) = 5/3}} and cube it!" },
       ],
       solution: [
-        "{{k^2 = 50 / 18 = 25 / 9}}, so {{k = sqrt(25/9) = 5 / 3}}.",
+        "{{k^2 = 200 / 72 = 25 / 9}}, so {{k = sqrt(25/9) = 5 / 3}}.",
         "{{k^3 = (5/3)^3 = 125 / 27}}.",
         "Larger volume {{= 54 * (125 / 27) = 2 * 125 = 250 cm^3}}.",
       ],
       difficulty: "core",
       guideRef: "area-volume-similarity",
-      hints: ["Simplify {{50 / 18 = 25 / 9}} and take its square root to find {{k}}.", "Multiply {{54}} by {{k^3}}."],
+      hints: ["Simplify {{200 / 72 = 25 / 9}} and take its square root to find {{k}}.", "Multiply {{54}} by {{k^3}}."],
     },
     {
       kind: "short",
@@ -128,7 +128,7 @@ export const practice: TopicPractice = {
       answer: { type: "number", value: 72 },
       traps: [
         { spec: { type: "number", value: 63 }, feedback: "{{63°}} is {{∠ACB}} by the alternate segment theorem — now find {{∠BAC}} in {{△ABC}}!" },
-        { spec: { type: "number", value: 27 }, feedback: "Chord {{AB}} is not a radius, so {{∠BAT + ∠BAC}} is not {{90°}}." },
+        { spec: { type: "number", value: 27 }, feedback: "{{∠BAT + ∠BAC = ∠CAT}}, which is {{90°}} only if {{AC}} is a diameter. Use the alternate segment theorem to get {{∠ACB}} instead." },
       ],
       solution: [
         "By the alternate segment theorem, {{∠ACB = ∠BAT = 63°}}.",
@@ -472,19 +472,19 @@ export const practice: TopicPractice = {
             "Let {{∠PAB = x}} (with {{P}} on the {{B}} side of {{A}}). Because {{BC}} is parallel to {{PAQ}}, {{∠ABC = x}} since alternate angles are equal. By the alternate segment theorem, {{∠ACB = ∠PAB = x}}. Hence {{∠ABC = ∠ACB}}, so triangle {{ABC}} has two equal base angles ({{AB = AC}}) and is therefore isosceles.",
           markScheme: [
             {
-              point: "Uses parallel lines to deduce ∠ABC = ∠PAB (alternate angles are equal)",
+              point: "Uses parallel lines to deduce ∠ABC = ∠PAB, or ∠ACB = ∠QAC (alternate angles are equal); or shows radius OA ⊥ PAQ, so OA ⊥ BC",
               keywords: ["alternate angles", "∠pab", "angle pab"],
             },
             {
-              point: "Uses the alternate segment theorem to deduce ∠ACB = ∠PAB",
+              point: "Uses the alternate segment theorem to deduce ∠ACB = ∠PAB, or ∠ABC = ∠QAC; or states that the perpendicular from the centre bisects the chord BC",
               keywords: ["alternate segment"],
             },
             {
-              point: "Concludes ∠ABC = ∠ACB (two equal base angles / AB = AC)",
+              point: "Concludes ∠ABC = ∠ACB or AB = AC, so triangle ABC is isosceles",
               keywords: ["ab = ac", "base angles", "∠abc = ∠acb", "equal angles"],
             },
           ],
-          commonError: "Assuming {{OA}} bisects {{BC}} without first proving the angles at {{B}} and {{C}} are equal.",
+          commonError: "Saying {{OA}} bisects {{BC}} without the reasons: {{OA}} is perpendicular to the tangent, so it is perpendicular to the parallel chord {{BC}}, and *the perpendicular from the centre to a chord bisects the chord*.",
           difficulty: "challenge",
           guideRef: "tangents-alternate-chords",
           hints: [
@@ -682,7 +682,7 @@ export const practice: TopicPractice = {
           question:
             "From an external point {{P}}, secant {{PAB}} ({{A}} between {{P}} and {{B}}) and secant {{PCD}} ({{C}} between {{P}} and {{D}}) cut a circle. Given {{PA = 6 cm}}, {{AB = 9 cm}} and {{PC = 5 cm}}, find the chord length {{CD}} in {{cm}}.",
           diagram:
-            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 155" role="img" aria-label="External point P with two secants PAB and PCD cutting a circle, PA equals 6, AB equals 9, PC equals 5"><circle cx="165" cy="78" r="54" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/><line x1="22" y1="88" x2="212" y2="51" stroke="#1d4ed8" stroke-width="2"/><line x1="22" y1="88" x2="208" y2="111" stroke="#dc2626" stroke-width="2"/><circle cx="113" cy="70" r="2.8" fill="#1d4ed8"/><circle cx="212" cy="51" r="2.8" fill="#1d4ed8"/><circle cx="115" cy="99" r="2.8" fill="#dc2626"/><circle cx="208" cy="111" r="2.8" fill="#dc2626"/><text x="10" y="93" font-size="12" font-weight="bold" fill="#0f172a">P</text><text x="108" y="61" font-size="11" font-weight="bold" fill="#1d4ed8">A</text><text x="217" y="52" font-size="11" font-weight="bold" fill="#1d4ed8">B</text><text x="110" y="116" font-size="11" font-weight="bold" fill="#dc2626">C</text><text x="213" y="116" font-size="11" font-weight="bold" fill="#dc2626">D</text><text x="66" y="72" font-size="10" fill="#1e3a8a" font-weight="bold">6</text><text x="162" y="55" font-size="10" fill="#1e3a8a" font-weight="bold">9</text><text x="68" y="108" font-size="10" fill="#991b1b" font-weight="bold">5</text></svg>',
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 155" role="img" aria-label="External point P with two secants PAB and PCD cutting a circle, PA equals 6, AB equals 9, PC equals 5"><circle cx="145.7" cy="80" r="63.9" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/><line x1="36" y1="80" x2="162.8" y2="18.4" stroke="#1d4ed8" stroke-width="2"/><line x1="36" y1="80" x2="202.7" y2="109" stroke="#dc2626" stroke-width="2"/><circle cx="86.7" cy="55.4" r="2.8" fill="#1d4ed8"/><circle cx="162.8" cy="18.4" r="2.8" fill="#1d4ed8"/><circle cx="82.3" cy="88" r="2.8" fill="#dc2626"/><circle cx="202.7" cy="109" r="2.8" fill="#dc2626"/><text x="23" y="84" font-size="12" font-weight="bold" fill="#0f172a">P</text><text x="77" y="47" font-size="11" font-weight="bold" fill="#1d4ed8">A</text><text x="168" y="16" font-size="11" font-weight="bold" fill="#1d4ed8">B</text><text x="72" y="103" font-size="11" font-weight="bold" fill="#dc2626">C</text><text x="208" y="114" font-size="11" font-weight="bold" fill="#dc2626">D</text><text x="54" y="62" font-size="10" fill="#1e3a8a" font-weight="bold">6</text><text x="117" y="34" font-size="10" fill="#1e3a8a" font-weight="bold">9</text><text x="55" y="97" font-size="10" fill="#991b1b" font-weight="bold">5</text></svg>',
           answer: { type: "number", value: 13 },
           traps: [
             { spec: { type: "number", value: 18 }, feedback: "{{18 cm}} is the full secant {{PD}} — subtract {{PC = 5 cm}} to get {{CD}}!" },
@@ -742,7 +742,7 @@ export const practice: TopicPractice = {
               keywords: ["864"],
             },
             {
-              point: "Evaluates small cone volume = 32π and subtracts 864π − 32π = 832π",
+              point: "Evaluates small cone volume = 32π and subtracts 864π − 32π = 832π (or takes 26/27 of 864π, since the volume ratio is 1 : 27)",
               keywords: ["32"],
             },
           ],
@@ -764,7 +764,7 @@ export const practice: TopicPractice = {
             "Dividing by {{3}}, the area ratio is {{k^2 = 192 / 75 = 64 / 25}}, so the linear scale factor is {{k = sqrt(64/25) = 8/5 = 1.6}}. Cubing gives the volume scale factor {{k^3 = (8/5)^3 = 4.096}}. Since filling time is proportional to volume, tank {{B}} takes {{125 * (512 / 125) = 512 minutes}}.",
           markScheme: [
             {
-              point: "Simplifies 192/75 = 64/25 and takes square root to find k = 8/5 (or 1.6)",
+              point: "Takes the square root of the area ratio 192/75 (= 64/25) to find k = 8/5 (or 1.6)",
               keywords: ["8/5", "1.6", "64/25"],
             },
             {

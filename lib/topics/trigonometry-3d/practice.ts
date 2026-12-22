@@ -75,7 +75,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-quiz-q05",
       question: "The bearing of {{B}} from {{A}} is {{235°}}. Write down the three-figure bearing of {{A}} from {{B}}.",
-      answer: { type: "text", accept: ["055", "055°", "055 degrees"], display: "055°" },
+      answer: { type: "text", accept: ["055","055°","055 degrees","055 deg","055º","055˚","= 055","= 055°","bearing 055","bearing 055°","bearing of 055","bearing of 055°","a bearing of 055","a bearing of 055°"], display: "055°" },
       traps: [
         { spec: { type: "text", accept: ["55", "55°"] }, feedback: "Right angle, but three-figure bearings under {{100°}} MUST start with a leading zero: {{055°}}!" },
       ],
@@ -121,7 +121,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-quiz-q08",
       question: "In triangle {{ABC}}, {{angle A = 47°}}, {{angle B = 71°}} and {{BC = 9.5}} cm. Calculate {{AC}} in cm, correct to 1 decimal place.",
-      answer: { type: "number", value: 12.3, tolerance: 0.1, display: "12.3 cm" },
+      answer: { type: "number", value: 12.3, tolerance: 0.05, display: "12.3 cm" },
       traps: [
         { spec: { type: "number", value: 7.4, tolerance: 0.1 }, feedback: "You swapped the opposite pairs — {{9.5}} cm is opposite {{47°}}, and {{AC}} is opposite {{71°}}." },
       ],
@@ -138,7 +138,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-quiz-q09",
       question: "Cuboid {{ABCDEFGH}} has horizontal base {{ABCD}} with {{AB = 12}} cm, {{BC = 5}} cm and vertical height {{CG = 8.4}} cm. Find the angle between space diagonal {{AG}} and the base {{ABCD}}, in degrees correct to 1 decimal place.",
-      answer: { type: "number", value: 32.9, tolerance: 0.1, display: "32.9°" },
+      answer: { type: "number", value: 32.9, tolerance: 0.05, display: "32.9°" },
       traps: [
         { spec: { type: "number", value: 35.0, tolerance: 0.1 }, feedback: "You used {{AB = 12}} instead of the base diagonal {{AC = sqrt(12^2 + 5^2) = 13}} cm." },
       ],
@@ -155,7 +155,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-quiz-q10",
       question: "From a point {{24}} m horizontally from the base of a vertical tree, the angle of elevation to the top of the tree is {{38°}}. Find the height of the tree in metres, correct to 1 decimal place.",
-      answer: { type: "number", value: 18.8, tolerance: 0.1, display: "18.8 m" },
+      answer: { type: "number", value: 18.8, tolerance: 0.05, display: "18.8 m" },
       traps: [
         { spec: { type: "number", value: 30.7, tolerance: 0.1 }, feedback: "You divided by {{tan 38°}} instead of multiplying: {{tan 38° = h / 24}}." },
       ],
@@ -197,7 +197,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q02",
           question: "From the top of a vertical {{35}} m cliff, the angle of depression to a kayak on the sea is {{22°}}. Calculate the horizontal distance from the foot of the cliff to the kayak, in metres correct to 1 decimal place.",
-          answer: { type: "number", value: 86.6, tolerance: 0.1, display: "86.6 m" },
+          answer: { type: "number", value: 86.6, tolerance: 0.05, display: "86.6 m" },
           traps: [
             { spec: { type: "number", value: 14.1, tolerance: 0.1 }, feedback: "Angle of depression is measured from the horizontal, NOT from the vertical cliff wall!" },
           ],
@@ -214,7 +214,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q03",
           question: "Cuboid {{ABCDEFGH}} has horizontal rectangular base {{ABCD}} with {{AB = 15}} cm, {{BC = 8}} cm and vertical height {{CG = 9}} cm. Calculate the angle between space diagonal {{AG}} and the plane {{ABCD}}, in degrees correct to 1 decimal place.",
-          answer: { type: "number", value: 27.9, tolerance: 0.1, display: "27.9°" },
+          answer: { type: "number", value: 27.9, tolerance: 0.05, display: "27.9°" },
           traps: [
             { spec: { type: "number", value: 31.0, tolerance: 0.1 }, feedback: "You used {{AB = 15}} instead of the floor shadow diagonal {{AC = 17}} cm." },
           ],
@@ -231,7 +231,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q04",
           question: "A right square-based pyramid {{VABCD}} has horizontal base side {{16}} cm and vertical height {{VO = 15}} cm above centre {{O}}. Calculate the angle between sloping face {{VBC}} and the base {{ABCD}}, in degrees correct to 1 decimal place.",
-          answer: { type: "number", value: 61.9, tolerance: 0.1, display: "61.9°" },
+          answer: { type: "number", value: 61.9, tolerance: 0.05, display: "61.9°" },
           traps: [
             { spec: { type: "number", value: 53.0, tolerance: 0.15 }, feedback: "{{53.0°}} is the angle of sloping EDGE {{VC}} (using {{OC = 8 sqrt(2)}}); for sloping FACE {{VBC}} use midpoint {{OM = 8}} cm!" },
           ],
@@ -248,7 +248,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q05",
           question: "In triangle {{ABC}}, {{AC = 13}} cm, {{BC = 9}} cm and {{angle ABC = 64°}}. Given that angle {{BAC}} is acute, calculate {{angle BAC}} in degrees correct to 1 decimal place.",
-          answer: { type: "number", value: 38.5, tolerance: 0.1, display: "38.5°" },
+          answer: { type: "number", value: 38.5, tolerance: 0.05, display: "38.5°" },
           traps: [
             { spec: { type: "number", value: 141.5, tolerance: 0.1 }, feedback: "Here {{BC = 9 < AC = 13}} and the question states angle {{BAC}} is acute!" },
           ],
@@ -265,7 +265,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q06",
           question: "In triangle {{PQR}}, {{PQ = 15}} cm, {{QR = 10}} cm and {{angle QPR = 34°}}. Given that **angle {{PRQ}} is obtuse**, calculate {{angle PRQ}} in degrees correct to 1 decimal place.",
-          answer: { type: "number", value: 123.0, tolerance: 0.1, display: "123.0°" },
+          answer: { type: "number", value: 123.0, tolerance: 0.05, display: "123.0°" },
           traps: [
             { spec: { type: "number", value: 57.0, tolerance: 0.15 }, feedback: "{{57.0°}} is the acute calculator output — subtract from {{180°}} because {{angle PRQ}} is obtuse!" },
           ],
@@ -283,7 +283,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q07",
           question: "In triangle {{ABC}}, {{AB = 11}} cm, {{AC = 8}} cm and {{angle BAC = 112°}}. Calculate the length of {{BC}} in cm, correct to 1 decimal place.",
-          answer: { type: "number", value: 15.8, tolerance: 0.1, display: "15.8 cm" },
+          answer: { type: "number", value: 15.8, tolerance: 0.05, display: "15.8 cm" },
           traps: [
             { spec: { type: "number", value: 10.9, tolerance: 0.15 }, feedback: "Watch the sign! Since {{cos 112° < 0}}, {{-2(8)(11) cos 112°}} is POSITIVE, so add {{65.93}} to {{185}}." },
           ],
@@ -301,7 +301,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q08",
           question: "A triangular field has side lengths {{7}} m, {{10}} m and {{14}} m. Calculate the size of its **largest** angle in degrees, correct to 1 decimal place.",
-          answer: { type: "number", value: 109.6, tolerance: 0.1, display: "109.6°" },
+          answer: { type: "number", value: 109.6, tolerance: 0.05, display: "109.6°" },
           traps: [
             { spec: { type: "number", value: 70.4, tolerance: 0.15 }, feedback: "Don't drop the negative sign in {{cos C = -47/140}} — the largest angle here is obtuse!" },
           ],
@@ -318,7 +318,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q09",
           question: "In triangle {{PQR}}, {{PQ = 11}} cm, {{PR = 14}} cm and {{angle QPR = 62°}}. Calculate the area of triangle {{PQR}} in cm², correct to 1 decimal place.",
-          answer: { type: "number", value: 68.0, tolerance: 0.1, display: "68.0 cm²" },
+          answer: { type: "number", value: 68.0, tolerance: 0.05, display: "68.0 cm²" },
           traps: [
             { spec: { type: "number", value: 136.0, tolerance: 0.2 }, feedback: "You forgot the factor of {{1/2}} in {{(1/2)ab sin C}}!" },
           ],
@@ -335,7 +335,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p1-q10",
           question: "A patrol boat sails {{11}} km from {{A}} to {{B}} on a bearing of {{055°}}, then sails {{14}} km from {{B}} to {{C}} on a bearing of {{165°}}. Calculate the direct distance {{AC}} in km, correct to 1 decimal place.",
-          answer: { type: "number", value: 14.5, tolerance: 0.1, display: "14.5 km" },
+          answer: { type: "number", value: 14.5, tolerance: 0.05, display: "14.5 km" },
           traps: [
             { spec: { type: "number", value: 20.6, tolerance: 0.15 }, feedback: "Check interior {{angle ABC}}: back-bearing of {{A}} from {{B}} is {{235°}}, so {{235° - 165° = 70°}} (not {{110°}})." },
           ],
@@ -391,8 +391,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Base diagonal AC = sqrt(14^2 + 14^2) = sqrt(392) = 14 sqrt(2) cm, so half-diagonal OC = 7 sqrt(2) cm (with OC^2 = 98). In right triangle VOC, vertical height VO = sqrt(13^2 - 98) = sqrt(71) cm. Let M be the midpoint of BC so OM = 7 cm; in right triangle VOM, tan(angle VMO) = sqrt(71) / 7, giving angle VMO = 50.3° (1 d.p.).",
           markScheme: [
-            { point: "Finds base diagonal sqrt(392) or half-diagonal OC = 7√2 cm (OC² = 98)", keywords: ["392", "7 sqrt(2)", "7√2", "98"] },
-            { point: "Applies Pythagoras VO = √(169 − 98) = √71 cm (≈ 8.43 cm)", keywords: ["sqrt(71)", "√71", "8.43", "8.426"] },
+            { point: "Finds base diagonal √392 or half-diagonal OC = 7√2 cm (OC² = 98), or slant height VM = √(13² − 7²) = √120 cm", keywords: ["392", "7 sqrt(2)", "7√2", "98"] },
+            { point: "Applies Pythagoras VO = √(169 − 98), or √(120 − 49), = √71 cm (≈ 8.43 cm)", keywords: ["sqrt(71)", "√71", "8.43", "8.426"] },
             { point: "Uses midpoint distance OM = 7 cm in right triangle VOM", keywords: ["om = 7", "midpoint", "/ 7", "÷ 7"] },
             { point: "Evaluates face-to-base angle 50.3° to 1 d.p.", keywords: ["50.3"] },
           ],
@@ -457,7 +457,7 @@ export const practice: TopicPractice = {
           question: "Two vertical poles of heights {{11}} m and {{20}} m stand {{12}} m apart on flat horizontal ground. Find the exact straight-line distance in metres between their tops.",
           answer: { type: "number", value: 15 },
           traps: [
-            { spec: { type: "number", value: 22.6, tolerance: 0.2 }, feedback: "Use the DIFFERENCE in heights ({{20 - 11 = 9}} m), not {{20}} m!" },
+            { spec: { type: "number", value: 23.3, tolerance: 0.2 }, feedback: "Use the DIFFERENCE in heights ({{20 - 11 = 9}} m), not {{20}} m!" },
           ],
           solution: [
             "Horizontal separation {{= 12}} m; vertical height difference {{= 20 - 11 = 9}} m.",
@@ -488,7 +488,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p2-q04",
           question: "A right-angled triangular prism (wedge) has a horizontal rectangular base {{ABCD}} with {{AB = 10}} cm and {{BC = 7}} cm, and vertical rectangle {{BCFE}} of height {{6}} cm along {{BC}} ({{7}} cm), with {{F}} directly above {{C}}. Calculate the angle between space diagonal {{AF}} and the horizontal base {{ABCD}}, in degrees correct to 1 decimal place.",
-          answer: { type: "number", value: 26.2, tolerance: 0.1, display: "26.2°" },
+          answer: { type: "number", value: 26.2, tolerance: 0.05, display: "26.2°" },
           traps: [
             { spec: { type: "number", value: 31.0, tolerance: 0.15 }, feedback: "Drop from {{F}} vertically to {{C}} on the base: the horizontal shadow is diagonal {{AC = sqrt(149)}} cm, not {{10}} cm!" },
           ],
@@ -505,7 +505,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p2-q05",
           question: "In triangle {{ABC}}, {{angle A = 44°}}, {{angle B = 66°}} and side {{AB = 15}} cm. Calculate the area of triangle {{ABC}} in cm², correct to 1 decimal place.",
-          answer: { type: "number", value: 76.0, tolerance: 0.15, display: "76.0 cm²" },
+          answer: { type: "number", value: 76.0, tolerance: 0.05, display: "76.0 cm²" },
           traps: [
             { spec: { type: "number", value: 78.1, tolerance: 0.2 }, feedback: "{{AB = 15}} cm lies between {{44°}} and {{66°}}, so it is opposite {{angle C = 70°}} — divide by {{sin 70°}} in the Sine Rule!" },
           ],
@@ -523,7 +523,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p2-q06",
           question: "In triangle {{XYZ}}, {{XY = 11}} cm, {{YZ = 17}} cm, {{angle YZX = 31°}} and **angle {{YXZ}} is obtuse**. Calculate {{angle YXZ}} in degrees correct to 1 decimal place.",
-          answer: { type: "number", value: 127.3, tolerance: 0.1, display: "127.3°" },
+          answer: { type: "number", value: 127.3, tolerance: 0.05, display: "127.3°" },
           traps: [
             { spec: { type: "number", value: 52.7, tolerance: 0.15 }, feedback: "Don't stop at the acute angle {{52.7°}} — subtract from {{180°}} for obtuse {{angle YXZ}}!" },
           ],
@@ -540,7 +540,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "trigonometry-3d-p2-q07",
           question: "A triangle has sides of lengths {{6}} cm, {{9}} cm and {{13}} cm. Calculate the area of this triangle in cm², correct to 1 decimal place.",
-          answer: { type: "number", value: 23.7, tolerance: 0.1, display: "23.7 cm²" },
+          answer: { type: "number", value: 23.7, tolerance: 0.05, display: "23.7 cm²" },
           traps: [
             { spec: { type: "number", value: 27.0, tolerance: 0.1 }, feedback: "This is NOT a right-angled triangle ({{6^2 + 9^2 = 117 != 169}}) — find an angle via the Cosine Rule first!" },
           ],
@@ -648,9 +648,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "By the Sine Rule, sin B / 11 = sin 35° / 8 so sin B = 0.7887 < 1; since sin(180° - θ) = sin θ and 8 < 11, angle B can be either acute or obtuse. Acute B₁ = 52.1° and obtuse B₂ = 180° - 52.06° = 127.9°. The third angle C is either 92.94° or 17.06°. Area difference = 0.5 × 8 × 11 × (sin 92.94° - sin 17.06°) = 43.94 - 12.91 = 31.0 cm² (1 d.p.).",
           markScheme: [
-            { point: "Uses Sine Rule sin B = (11 sin 35°)/8 ≈ 0.7887 and notes sin(180° − θ) = sin θ gives acute & obtuse cases", keywords: ["0.788", "0.789", "180", "obtuse"] },
+            { point: "Uses Sine Rule sin B = (11 sin 35°)/8 ≈ 0.7887 and notes sin(180° − θ) = sin θ gives acute & obtuse cases (or shows 11 sin 35° ≈ 6.3 < 8 < 11, so an 8 cm arc from C cuts AB twice)", keywords: ["0.788", "0.789", "180", "obtuse"] },
             { point: "Finds both values of angle ABC: 52.1° and 127.9°", keywords: ["52.1", "52.06", "127.9"] },
-            { point: "Finds corresponding third angles C₁ ≈ 92.9° and C₂ ≈ 17.1°", keywords: ["92.9", "17.1", "17.06"] },
+            { point: "Finds corresponding third angles C₁ ≈ 92.9° and C₂ ≈ 17.1° (or both lengths AB ≈ 13.9 cm and 4.1 cm)", keywords: ["92.9", "17.1", "17.06"] },
             { point: "Calculates difference in areas = 31.0 cm² (1 d.p.)", keywords: ["31.0", "31.03"] },
           ],
           commonError: "Using {{angle B}} instead of the included {{angle C}} inside {{(1/2)(8)(11) sin C}}.",
@@ -757,9 +757,9 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-ch-q04",
       question: "Maya walks {{30}} m directly towards a vertical clock tower on level ground, and the angle of elevation of its top rises from {{25°}} to {{42°}}. Calculate the height of the clock tower in metres, correct to 1 decimal place.",
-      answer: { type: "number", value: 29.0, tolerance: 0.15, display: "29.0 m" },
+      answer: { type: "number", value: 29.0, tolerance: 0.05, display: "29.0 m" },
       traps: [
-        { spec: { type: "number", value: 16.8, tolerance: 0.2 }, feedback: "{{tan A - tan B != tan(A - B)}} — express both horizontal distances as {{h / tan theta}}!" },
+        { spec: { type: "number", value: 9.2, tolerance: 0.1 }, feedback: "{{tan A - tan B != tan(A - B)}} — express both horizontal distances as {{h / tan theta}}!" },
       ],
       solution: [
         "Let height be {{h}}; initial distance is {{h / tan 25°}} and final distance is {{h / tan 42°}}.",
@@ -779,7 +779,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-ch-q05",
       question: "A reef lighthouse {{L}} lies {{15}} km from ship {{A}} on a bearing of {{075°}}. Ship {{A}} sails in a straight line on a bearing of {{040°}}. Calculate the **shortest** distance between the ship and the lighthouse during its journey, in km correct to 1 decimal place.",
-      answer: { type: "number", value: 8.6, tolerance: 0.1, display: "8.6 km" },
+      answer: { type: "number", value: 8.6, tolerance: 0.05, display: "8.6 km" },
       traps: [
         { spec: { type: "number", value: 12.3, tolerance: 0.15 }, feedback: "{{15 cos 35° = 12.3}} km is how far the ship sails to reach closest approach, whereas the perpendicular distance is {{15 sin 35°}}!" },
       ],
@@ -823,7 +823,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-ch-q07",
       question: "In triangle {{ABC}}, {{BC = 8}} cm, {{AC = 11}} cm and {{angle BAC = 35°}}. Two distinct triangles satisfy these conditions. Calculate the **positive difference** between the two possible lengths of {{AB}}, in cm correct to 1 decimal place.",
-      answer: { type: "number", value: 9.8, tolerance: 0.15, display: "9.8 cm" },
+      answer: { type: "number", value: 9.8, tolerance: 0.05, display: "9.8 cm" },
       traps: [
         { spec: { type: "number", value: 4.9, tolerance: 0.15 }, feedback: "{{8 cos 52.1° = 4.9}} cm is only HALF the base of isosceles triangle {{C B_1 B_2}} — double it to get {{9.8}} cm!" },
       ],
@@ -845,7 +845,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "trigonometry-3d-ch-q08",
       question: "A regular tetrahedron has all six edges of length {{6}} cm. Find the angle between any **sloping edge** and the **equilateral base**, in degrees correct to 1 decimal place.",
-      answer: { type: "number", value: 54.7, tolerance: 0.1, display: "54.7°" },
+      answer: { type: "number", value: 54.7, tolerance: 0.05, display: "54.7°" },
       traps: [
         { spec: { type: "number", value: 70.5, tolerance: 0.15 }, feedback: "{{70.5° = cos^(-1)(1/3)}} is the angle of a **face** to the base; for an **edge**, use vertex-to-centroid distance {{2 sqrt(3)}} cm!" },
       ],

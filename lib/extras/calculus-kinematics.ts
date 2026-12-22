@@ -4,10 +4,10 @@ export const extras: TopicExtras = {
   hook:
     "How can a radar gun clock a Formula 1 car at 312 km/h in a single instant when speed is 'distance divided by time' and zero time has elapsed? Differentiation solves Zeno's 2,400-year-old paradox of motion.",
   didYouKnow: [
-    "Isaac Newton (at home in Woolsthorpe while Cambridge was closed by the 1665 plague) and Gottfried Wilhelm Leibniz (in Germany) invented calculus independently — we still use Leibniz's fraction-like notation dy/dx because it reminds us of rise δy over run δx!",
-    "Honeycomb cells and beverage cans are natural and industrial calculus optimisation problems: minimising surface area for a fixed volume occurs where dA/dr = 0.",
-    "At the exact apex of a basketball's arc, its vertical velocity ds/dt is zero for a single instant, yet gravity still pulls down with acceleration dv/dt = −9.8 m/s² — if acceleration were also zero, the ball would hover in mid-air forever!",
-    "In physics, differentiating acceleration a(t) one more time gives da/dt, officially called **jerk** — rollercoaster engineers cap jerk so riders aren't thrown sideways entering a loop.",
+    "Isaac Newton (at home in Woolsthorpe while Cambridge was closed by the 1665 plague) and Gottfried Wilhelm Leibniz (living in Paris in 1675) invented calculus independently — we still use Leibniz's fraction-like notation dy/dx because it reminds us of rise δy over run δx!",
+    "Honeycomb cells and cylindrical cans are classic calculus optimisation problems: setting the derivative of the surface area equal to 0 finds the shape that uses the least material for a fixed volume.",
+    "At the exact apex of a basketball's arc, its vertical velocity ds/dt is zero for a single instant, yet gravity still pulls down with acceleration dv/dt = −9.8 m/s² — if acceleration were also zero, the ball would never come back down!",
+    "In physics, differentiating acceleration a(t) one more time gives da/dt, officially called **jerk** — rollercoaster engineers cap jerk so riders aren't jolted as they enter a loop.",
   ],
   activities: [
     {
@@ -45,6 +45,6 @@ export const extras: TopicExtras = {
   history: {
     title: "The Great Calculus Priority Feud",
     story:
-      "In the late 1600s, Isaac Newton called derivatives 'fluxions' (writing a dot over x) to derive Kepler's laws of planetary orbits, but kept his notebooks private for decades. When Leibniz published his crisp dy/dx notation in 1684, the Royal Society erupted into mathematics' fiercest priority dispute — today, physics still uses Newton's dots for time derivatives while algebra and IGCSE use Leibniz's dy/dx!",
+      "From the mid-1660s, Isaac Newton worked with rates of change he called 'fluxions' (later writing a dot over x), but kept his notebooks private for decades. Leibniz published his crisp dy/dx notation in 1684. A bitter argument over who was first broke out in 1699, and in 1712–13 a Royal Society committee sided with Newton, who was the Society's president! Today, physics still uses Newton's dots for time derivatives while algebra and IGCSE use Leibniz's dy/dx!",
   },
 };

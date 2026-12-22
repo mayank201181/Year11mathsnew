@@ -24,12 +24,11 @@ function getBounds(val: number, mode: AccMode): { lb: number; ub: number; desc: 
 
 function suitableAccuracy(lb: number, ub: number): string {
   if (!Number.isFinite(lb) || !Number.isFinite(ub) || lb <= 0 || ub <= 0) return "Compare LB & UB digits";
+  const show = (n: number, sf: number) => (n.toPrecision(sf).includes("e") ? String(Number(n.toPrecision(sf))) : n.toPrecision(sf));
   for (let sf = 5; sf >= 1; sf--) {
-    const a = Number(lb.toPrecision(sf));
-    const b = Number(ub.toPrecision(sf));
-    if (a === b) return `${a} (${sf} s.f.)`;
+    if (lb.toPrecision(sf) === ub.toPrecision(sf)) return `${show(lb, sf)} (${sf} s.f.)`;
   }
-  return `Disagree even at 1 s.f. (${lb.toPrecision(1)} vs ${ub.toPrecision(1)})`;
+  return `Disagree even at 1 s.f. (${show(lb, 1)} vs ${show(ub, 1)})`;
 }
 
 function BoundsIntervalExplorer() {
@@ -207,10 +206,10 @@ function BoundsIntervalExplorer() {
           </text>
 
           {/* Pairing wires down to result LB and UB */}
-          <line x1={58} y1={57} x2={xLb} y2={138} stroke="#2563eb" strokeWidth={2} strokeDasharray="4 3" />
-          <line x1={crossPaired ? 402 : 290} y1={57} x2={xLb} y2={138} stroke="#2563eb" strokeWidth={2} strokeDasharray="4 3" />
-          <line x1={170} y1={57} x2={xUb} y2={138} stroke="#16a34a" strokeWidth={2.2} />
-          <line x1={crossPaired ? 290 : 402} y1={57} x2={xUb} y2={138} stroke="#16a34a" strokeWidth={2.2} />
+          <line x1={58} y1={70} x2={xLb} y2={138} stroke="#2563eb" strokeWidth={2} strokeDasharray="4 3" />
+          <line x1={crossPaired ? 402 : 290} y1={70} x2={xLb} y2={138} stroke="#2563eb" strokeWidth={2} strokeDasharray="4 3" />
+          <line x1={170} y1={70} x2={xUb} y2={138} stroke="#16a34a" strokeWidth={2.2} />
+          <line x1={crossPaired ? 290 : 402} y1={70} x2={xUb} y2={138} stroke="#16a34a" strokeWidth={2.2} />
 
           <rect x={182} y={84} width={96} height={24} rx={12} className="fill-surface stroke-line" strokeWidth={1.2} />
           <text x={230} y={100} fontSize={11} fontWeight={800} textAnchor="middle" className="fill-ink">
@@ -287,7 +286,7 @@ function ConjugateSurdVisualiser() {
       title="Conjugate Denominator Difference-of-Squares Lab"
       tryThis={[
         "Keep `a = 3, b = 1, c = 3` and step `p` to `6` or `12` — see when the rationalised denominator `9 − 3 = 6` cancels cleanly!",
-        "Try `a = 3, b = 2, c = 2` so `(3 + 2√2)(3 − 2√2) = 9 − 8 = 1` — the denominator vanishes completely!",
+        "Try `a = 3, b = 2, c = 2` so `(3 + 2√2)(3 − 2√2) = 9 − 8 = 1` — a denominator of 1, so there is no fraction left!",
         "Notice in the 2×2 grid how the two yellow cross-cells **always** have opposite signs and sum to `0`.",
       ]}
       caption={
@@ -362,13 +361,13 @@ function ConjugateSurdVisualiser() {
           <text x={254} y={62} fontSize={13} fontWeight={700} textAnchor="middle" fill="#92400e">
             {conjSign} {a * b}√{cVal}
           </text>
-          <line x1={216} y1={58} x2={292} y2={58} stroke="#dc2626" strokeWidth={2} />
+          <line x1={216} y1={68} x2={292} y2={46} stroke="#dc2626" strokeWidth={2} />
 
           <rect x={78} y={82} width={116} height={52} fill="#fef3c7" stroke="#334155" strokeWidth={1.4} />
           <text x={136} y={112} fontSize={13} fontWeight={700} textAnchor="middle" fill="#92400e">
             {sign} {a * b}√{cVal}
           </text>
-          <line x1={98} y1={108} x2={174} y2={108} stroke="#dc2626" strokeWidth={2} />
+          <line x1={98} y1={118} x2={174} y2={96} stroke="#dc2626" strokeWidth={2} />
 
           <rect x={194} y={82} width={120} height={52} fill="#dcfce7" stroke="#334155" strokeWidth={1.4} />
           <text x={254} y={106} fontSize={12} fontWeight={700} textAnchor="middle" fill="#14532d">

@@ -40,7 +40,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m1-q03",
-        question: "Given that {{y = 10 sqrt(x) - 3x}} for {{x > 0}}, find {{dy/dx}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = 10 sqrt(x) - 3x}} for {{x > 0}}, find {{dy/dx}}.",
         options: ["{{5/x - 3}}", "{{5/sqrt(x) - 3}}", "{{20/sqrt(x) - 3}}", "{{5 sqrt(x) - 3}}"],
         answerIndex: 1,
         explanation:
@@ -181,7 +181,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "calculus-kinematics-m1-q12",
         question:
-          "The curve {{y = 12x - x^3}} has a stationary point at {{(2, 16)}}. What is the value of {{(d^2 y)/(dx^2)}} at {{x = 2}}, and what is the nature of {{(2, 16)}}?",
+          "**Extension (not on the 4MA1 specification).** The curve {{y = 12x - x^3}} has a stationary point at {{(2, 16)}}. What is the value of {{(d^2 y)/(dx^2)}} at {{x = 2}}, and what is the nature of {{(2, 16)}}?",
         options: ["{{(d^2 y)/(dx^2) = -12}}, so it is a local minimum", "{{(d^2 y)/(dx^2) = 0}}, so the test is inconclusive", "{{(d^2 y)/(dx^2) = 12}}, so it is a local minimum", "{{(d^2 y)/(dx^2) = -12}}, so it is a local maximum"],
         answerIndex: 3,
         explanation:
@@ -327,7 +327,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m2-q01",
-        question: "Given that {{y = 4x^(3/2) - 9/x}} for {{x > 0}}, find {{dy/dx}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = 4x^(3/2) - 9/x}} for {{x > 0}}, find {{dy/dx}}.",
         options: ["{{6 sqrt(x) + 9/x^2}}", "{{6x^(5/2) + 9/x^2}}", "{{6 sqrt(x) - 9/x^2}}", "{{6/sqrt(x) + 9/x^2}}"],
         answerIndex: 0,
         explanation:
@@ -342,7 +342,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m2-q02",
-        question: "Find the gradient of the curve {{y = 8/sqrt(x) + x^2}} at the point where {{x = 4}}.",
+        question: "**Extension (not on the 4MA1 specification).** Find the gradient of the curve {{y = 8/sqrt(x) + x^2}} at the point where {{x = 4}}.",
         options: ["{{6}}", "{{20}}", "{{8.5}}", "{{7.5}}"],
         answerIndex: 3,
         explanation:
@@ -440,7 +440,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{36}} m/s", "{{21}} m/s", "{{1}} m/s", "{{18}} m/s"],
         answerIndex: 1,
         explanation:
-          "Velocity is {{v = ds/dt = 18 + 6t - 3t^2}}. Maximum **velocity** occurs when {{dv/dt = a = 0}}: {{6 - 6t = 0 => t = 1}} s (with {{(d^2 v)/(dt^2) = -6 < 0}}). At {{t = 1}}, {{v = 18 + 6 - 3 = 21}} m/s. {{18}} m/s is only the initial velocity {{v(0)}}; setting {{v = 0}} (at {{t = 3}}) finds the time of maximum displacement, not maximum velocity.",
+          "Velocity is {{v = ds/dt = 18 + 6t - 3t^2}}. Maximum **velocity** occurs when {{dv/dt = a = 0}}: {{6 - 6t = 0 => t = 1}} s (with {{(d^2 v)/(dt^2) = -6 < 0}}). At {{t = 1}}, {{v = 18 + 6 - 3 = 21}} m/s. {{18}} m/s is only the initial velocity {{v(0)}}; setting {{v = 0}} (at {{t = 1 + sqrt(7)}}, about {{3.65}} s) finds the time of maximum displacement, not maximum velocity.",
         difficulty: "core",
         guideRef: "kinematics-calculus",
         hints: [
@@ -515,7 +515,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m2-q13",
-        question: "Differentiate {{y = (2x - 1)^2 / sqrt(x)}} with respect to {{x}} ({{x > 0}}).",
+        question: "**Extension (not on the 4MA1 specification).** Differentiate {{y = (2x - 1)^2 / sqrt(x)}} with respect to {{x}} ({{x > 0}}).",
         options: ["{{6x^(1/2) - 2x^(-1/2) + 1/2 x^(-3/2)}}", "{{4(2x - 1) / (1/(2 sqrt(x)))}}", "{{6x^(1/2) - 2x^(-1/2) - 1/2 x^(-3/2)}}", "{{8x^(1/2) - 4x^(-1/2)}}"],
         answerIndex: 2,
         explanation:
@@ -768,7 +768,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m3-q08",
-        question: "Given that {{y = (3x^3 - 2 sqrt(x))/x}} for {{x > 0}}, find {{dy/dx}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = (3x^3 - 2 sqrt(x))/x}} for {{x > 0}}, find {{dy/dx}}.",
         options: ["{{9x^2 - x^(-1/2)}}", "{{6x - x^(-3/2)}}", "{{6x + 2x^(-3/2)}}", "{{6x + x^(-3/2)}}"],
         answerIndex: 3,
         explanation:
@@ -784,7 +784,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "calculus-kinematics-m3-q09",
         question:
-          "Find the equation of the tangent to {{y = x^3 - 6x^2 + 13x - 5}} at the point where {{(d^2 y)/(dx^2) = 0}}.",
+          "**Extension (not on the 4MA1 specification).** Find the equation of the tangent to {{y = x^3 - 6x^2 + 13x - 5}} at the point where {{(d^2 y)/(dx^2) = 0}}.",
         options: ["{{y = -x + 7}}", "{{y = 5}}", "{{y = x - 2}}", "{{y = x + 3}}"],
         answerIndex: 3,
         explanation:
@@ -1023,7 +1023,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m4-q03",
-        question: "Given that {{y = 12/sqrt(x) + 4x}} for {{x > 0}}, find {{dy/dx}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = 12/sqrt(x) + 4x}} for {{x > 0}}, find {{dy/dx}}.",
         options: ["{{6x^(-3/2) + 4}}", "{{-6x^(1/2) + 4}}", "{{-24x^(-3/2) + 4}}", "{{-6x^(-3/2) + 4}}"],
         answerIndex: 3,
         explanation:
@@ -1131,7 +1131,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "calculus-kinematics-m4-q10",
         question:
-          "The curve {{y = x^3 - 12x + 4}} has a stationary point at {{(2, -12)}}. What is the value of {{(d^2 y)/(dx^2)}} at {{x = 2}}, and what is the nature of {{(2, -12)}}?",
+          "**Extension (not on the 4MA1 specification).** The curve {{y = x^3 - 12x + 4}} has a stationary point at {{(2, -12)}}. What is the value of {{(d^2 y)/(dx^2)}} at {{x = 2}}, and what is the nature of {{(2, -12)}}?",
         options: [
           "{{(d^2 y)/(dx^2) = 12}}, so it is a local minimum",
           "{{(d^2 y)/(dx^2) = 12}}, so it is a local maximum",
@@ -1337,7 +1337,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m5-q02",
-        question: "Given that {{y = 6x^2 sqrt(x) - 8/x^2}} for {{x > 0}}, find {{dy/dx}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = 6x^2 sqrt(x) - 8/x^2}} for {{x > 0}}, find {{dy/dx}}.",
         options: ["{{15x^(3/2) - 16/x^3}}", "{{12x^(1/2) + 16/x^3}}", "{{15x^(3/2) + 16/x}}", "{{15x^(3/2) + 16/x^3}}"],
         answerIndex: 3,
         explanation:
@@ -1400,7 +1400,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m5-q06",
-        question: "Find the gradient of the curve {{y = 12 sqrt(x) - 2x^2}} at the point where {{x = 9}}.",
+        question: "**Extension (not on the 4MA1 specification).** Find the gradient of the curve {{y = 12 sqrt(x) - 2x^2}} at the point where {{x = 9}}.",
         options: ["{{-30}}", "{{-34}}", "{{-126}}", "{{38}}"],
         answerIndex: 1,
         explanation:
@@ -1580,7 +1580,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m5-q17",
-        question: "Given that {{y = (x sqrt(x) - 4)^2 / x}} for {{x > 0}}, find the value of {{dy/dx}} when {{x = 4}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = (x sqrt(x) - 4)^2 / x}} for {{x > 0}}, find the value of {{dy/dx}} when {{x = 4}}.",
         options: ["{{5}}", "{{7}}", "{{9}}", "{{4}}"],
         answerIndex: 0,
         explanation:
@@ -1669,7 +1669,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m6-q02",
-        question: "Given that {{y = sqrt(x)(4x - 6/x)}} for {{x > 0}}, find {{dy/dx}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = sqrt(x)(4x - 6/x)}} for {{x > 0}}, find {{dy/dx}}.",
         options: ["{{6x^(1/2) - 3x^(-3/2)}}", "{{6x^(1/2) + 3x^(-3/2)}}", "{{6x^(1/2) + 3x^(1/2)}}", "{{2x^(-1/2) + 3/x^2}}"],
         answerIndex: 1,
         explanation:
@@ -1788,7 +1788,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "calculus-kinematics-m6-q09",
-        question: "Given that {{y = 3/x + 4/x^2 - 1/x^3}} for {{x != 0}}, find the exact value of {{(d^2 y)/(dx^2)}} when {{x = 1}}.",
+        question: "**Extension (not on the 4MA1 specification).** Given that {{y = 3/x + 4/x^2 - 1/x^3}} for {{x != 0}}, find the exact value of {{(d^2 y)/(dx^2)}} when {{x = 1}}.",
         options: ["{{-8}}", "{{18}}", "{{42}}", "{{6}}"],
         answerIndex: 1,
         explanation:
@@ -1916,7 +1916,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "gradients-tangents-normals",
         hints: [
-          "Use {{y(1) = 0}} and {{dy/dx(1) = -2}} to write two simultaneous equations for {{a}} and {{b}}.",
+          "Use {{y = 0}} and {{dy/dx = -2}} at {{x = 1}} to write two simultaneous equations for {{a}} and {{b}}.",
           "Solve to find {{a = -3}} and {{b = 1}}, giving {{dy/dx = 3x^2 - 6x + 1}}.",
           "Substitute {{x = -1}} into {{dy/dx}} carefully watching {{-6(-1) = +6}}.",
         ],
@@ -1975,7 +1975,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "calculus-kinematics-m6-q20",
         question:
-          "The curve {{y = 2x^3 - 9x^2 + 12x + 4}} has a point {{M}} where {{(d^2 y)/(dx^2) = 0}}. Find the gradient of the **normal** to the curve at {{M}}.",
+          "**Extension (not on the 4MA1 specification).** The curve {{y = 2x^3 - 9x^2 + 12x + 4}} has a point {{M}} where {{(d^2 y)/(dx^2) = 0}}. Find the gradient of the **normal** to the curve at {{M}}.",
         options: ["{{-3/2}}", "{{-2/3}}", "{{2/3}}", "{{3/2}}"],
         answerIndex: 2,
         explanation:

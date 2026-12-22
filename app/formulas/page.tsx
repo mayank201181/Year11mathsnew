@@ -10,7 +10,7 @@ export const dynamic = "force-static";
 
 export const metadata: Metadata = {
   title: "IGCSE 4MA1 Formula & Exam Traps Vault",
-  description: "Every Edexcel IGCSE Mathematics Higher (4MA1) formula, memorisation check, and 'Never Write This → Write This Instead' mark-scheme trap in one printable vault.",
+  description: "Key Edexcel IGCSE Mathematics Higher (4MA1) formulas, memorisation check, and 'Never Write This → Write This Instead' mark-scheme trap in one printable vault.",
 };
 
 const STRAND_STYLE: Record<string, { text: string; border: string; dot: string }> = {
@@ -43,7 +43,7 @@ export default function FormulasPage() {
           <div className="text-xs font-black uppercase tracking-wider text-brand">Pearson Edexcel IGCSE Mathematics Higher (4MA1)</div>
           <h1 className="mt-1 text-2xl font-black tracking-tight sm:text-3xl print:text-xl">🎯 Formula &amp; Exam Traps Vault</h1>
           <p className="mt-1 max-w-2xl text-ink-2 print:hidden">
-            Every key 4MA1 Higher formula (highlighting what is printed on the exam sheet vs what you must memorise) alongside <strong>Never Write This ❌ → Write This Instead ✅</strong> mark-savers.
+            Key 4MA1 Higher formulas, showing what is printed on the exam sheet and what you must memorise, alongside <strong>Never Write This ❌ → Write This Instead ✅</strong> mark-savers.
           </p>
           {formulaCount || trapCount ? (
             <p className="mt-1 text-sm font-bold text-ink-2 print:text-xs print:font-normal">

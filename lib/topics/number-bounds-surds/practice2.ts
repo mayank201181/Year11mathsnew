@@ -19,7 +19,7 @@ export const morePapers: Paper[] = [
             keywords: ["4.595", "4.605"],
           },
           {
-            point: "States correct truncation error interval 4.6 <= n < 4.7 and explains truncation deletes digits after tenths",
+            point: "States correct truncation error interval 4.6 <= n < 4.7 and gives a correct reason for the difference, e.g. truncation just deletes later digits, so n can be almost a whole 0.1 above 4.6, while rounding allows only half a unit above",
             keywords: ["4.7", "chop", "delete"],
           },
         ],
@@ -77,11 +77,11 @@ export const morePapers: Paper[] = [
           "Let {{x = 0.346666...}}. Multiply by 100 so the recurring tail starts straight after the decimal point: {{100x = 34.6666...}}, and multiply by 1000: {{1000x = 346.6666...}}. Subtracting gives {{1000x - 100x = 900x = 312}}, so {{x = 312 / 900}}. Dividing numerator and denominator by 12 gives {{x = 26 / 75}}.",
         markScheme: [
           {
-            point: "Forms two aligned powers-of-10 multiples (100x = 34.6666... and 1000x = 346.6666...)",
+            point: "Forms two multiples of x with matching recurring tails, e.g. 100x = 34.6666... and 1000x = 346.6666... (x = 0.34666... with 10x = 3.4666... is equally correct)",
             keywords: ["100x", "1000x", "34.66"],
           },
           {
-            point: "Subtracts to eliminate the infinite recurring tail (900x = 312 or 312/900)",
+            point: "Subtracts to eliminate the infinite recurring tail (900x = 312 or 312/900, or 9x = 3.12)",
             keywords: ["900x", "312"],
           },
           {
@@ -108,7 +108,7 @@ export const morePapers: Paper[] = [
           "(a) Match powers of 10 by rewriting Mars's mass as {{0.642 * 10^(24)}} kg. Subtracting gives {{(5.97 - 0.642) * 10^(24) = 5.328 * 10^(24)}} kg. (b) Divide the masses: {{(5.97 * 10^(24)) / (6.42 * 10^(23)) = (5.97 / 6.42) * 10^1 = 59.7 / 6.42 = 9.29906...}}, which rounds to {{9.30}} times heavier (to 3 s.f.).",
         markScheme: [
           {
-            point: "Rewrites both masses with the same power of 10 (e.g. 0.642 * 10^(24) or 59.7 * 10^(23))",
+            point: "Uses a correct method for the subtraction, e.g. the same power of 10 (0.642 * 10^(24) or 59.7 * 10^(23)), ordinary numbers, or 5.97 * 10^(24) − 6.42 * 10^(23) written out and evaluated on a calculator",
             keywords: ["0.642", "59.7"],
           },
           {
@@ -143,7 +143,7 @@ export const morePapers: Paper[] = [
             keywords: ["1/3", "1 / 3"],
           },
           {
-            point: "Applies Flip -> 4th Root -> Cube to evaluate (81/16)^(-3/4) = (2/3)^3 = 8/27",
+            point: "Evaluates (81/16)^(-3/4) = 8/27 with working shown, e.g. Flip -> 4th Root -> Cube to get (2/3)^3 = 8/27",
             keywords: ["8/27", "8 / 27", "16 / 81", "16/81"],
           },
           {
@@ -174,7 +174,7 @@ export const morePapers: Paper[] = [
             keywords: ["3x + 6", "8x - 4"],
           },
           {
-            point: "Subtracts 1/2 on the right-hand side to obtain 8x − 4.5 (or 8x − 9/2)",
+            point: "Combines the √2 correctly: subtracts 1/2 on the right to get 8x − 4.5 (or 8x − 9/2), or multiplies both sides by √2 to get 3x + 6.5 = 8x − 4",
             keywords: ["4.5", "9/2", "9 / 2"],
           },
           {
@@ -272,15 +272,15 @@ export const morePapers: Paper[] = [
           "Multiply numerator and denominator by the conjugate {{(3 + sqrt(5))}}. The denominator becomes {{3^2 - (sqrt(5))^2 = 9 - 5 = 4}}. The numerator expands to {{(14 - 2*sqrt(5))(3 + sqrt(5)) = 42 + 14*sqrt(5) - 6*sqrt(5) - 2(5) = 32 + 8*sqrt(5)}}. Dividing both terms in the numerator by {{4}} gives {{8 + 2*sqrt(5)}}.",
         markScheme: [
           {
-            point: "Multiplies top and bottom by conjugate (3 + sqrt(5)) and evaluates denominator 9 − 5 = 4",
+            point: "Multiplies top and bottom by conjugate (3 + sqrt(5)) and evaluates denominator 9 − 5 = 4 (or writes 14 − 2√5 = (a + b√5)(3 − √5) and expands)",
             keywords: ["3 + sqrt(5)", "9 - 5", "conjugate"],
           },
           {
-            point: "Expands numerator accurately to 32 + 8*sqrt(5)",
+            point: "Expands numerator accurately to 32 + 8*sqrt(5) (or compares parts to get 3a − 5b = 14 and 3b − a = −2)",
             keywords: ["32 + 8", "42 + 14"],
           },
           {
-            point: "Divides BOTH numerator terms by 4 to obtain 8 + 2*sqrt(5)",
+            point: "Divides BOTH numerator terms by 4 to obtain 8 + 2*sqrt(5) (or solves to get a = 8, b = 2)",
             keywords: ["8 + 2*sqrt(5)", "8 + 2 sqrt(5)", "8 + 2√5"],
           },
         ],
@@ -303,11 +303,11 @@ export const morePapers: Paper[] = [
           "Rationalise the fraction by multiplying top and bottom by the conjugate {{(2*sqrt(3) + 3)}}. The denominator is {{(2*sqrt(3))^2 - 3^2 = 12 - 9 = 3}}. The numerator is {{(3 + sqrt(3))(2*sqrt(3) + 3) = 6*sqrt(3) + 9 + 6 + 3*sqrt(3) = 15 + 9*sqrt(3)}}. Dividing by {{3}} gives {{5 + 3*sqrt(3)}}. Next simplify {{sqrt(27) = sqrt(9 * 3) = 3*sqrt(3)}}. Subtracting gives {{(5 + 3*sqrt(3)) - 3*sqrt(3) = 5}}, so the exact integer value is 5.",
         markScheme: [
           {
-            point: "Multiplies top and bottom by conjugate (2*sqrt(3) + 3) with denominator (2*sqrt(3))^2 − 9 = 12 − 9 = 3",
+            point: "Multiplies top and bottom by conjugate (2*sqrt(3) + 3) with denominator (2*sqrt(3))^2 − 9 = 12 − 9 = 3 (or puts everything over the common denominator 2√3 − 3)",
             keywords: ["2*sqrt(3) + 3", "2 sqrt(3) + 3", "12 - 9"],
           },
           {
-            point: "Expands numerator to 15 + 9*sqrt(3) and simplifies fraction to 5 + 3*sqrt(3)",
+            point: "Expands numerator to 15 + 9*sqrt(3) and simplifies fraction to 5 + 3*sqrt(3) (or reaches (10√3 − 15)/(2√3 − 3))",
             keywords: ["15 + 9", "5 + 3"],
           },
           {
@@ -315,7 +315,7 @@ export const morePapers: Paper[] = [
             keywords: ["3*sqrt(3)", "3 sqrt(3)", "3√3", "9 * 3"],
           },
           {
-            point: "Cancels +3*sqrt(3) − 3*sqrt(3) to conclude the integer value is 5",
+            point: "Cancels +3*sqrt(3) − 3*sqrt(3) (or the common factor 2√3 − 3) to conclude the integer value is 5",
             keywords: ["= 5", "is 5", "value 5", "equals 5"],
           },
         ],
@@ -416,24 +416,24 @@ export const morePapers: Paper[] = [
           "First let {{x = 0.4181818...}}: then {{10x = 4.181818...}} and {{1000x = 418.181818...}}. Subtracting gives {{990x = 414}}, so {{x = 414 / 990}} (which cancels to {{23 / 55}}). Next let {{y = 0.255555...}}: then {{10y = 2.555555...}} and {{100y = 25.555555...}}. Subtracting gives {{90y = 23}}, so {{y = 23 / 90}}. Adding over common denominator 990 gives {{414 / 990 + 253 / 990 = 667 / 990}}.",
         markScheme: [
           {
-            point: "Uses 1000x − 10x = 990x = 414 to prove 0.41818... = 414/990 (or 23/55)",
+            point: "Uses 1000x − 10x = 990x = 414 (or 100x − x = 99x = 41.4) to prove 0.41818... = 414/990 or 23/55 [or adds the decimals first and lets z = 0.6737373...]",
             keywords: ["990x", "414", "23/55", "23 / 55"],
           },
           {
-            point: "Uses 100y − 10y = 90y = 23 to prove 0.2555... = 23/90",
+            point: "Uses 100y − 10y = 90y = 23 (or 10y − y = 9y = 2.3) to prove 0.2555... = 23/90 [or writes 10z = 6.7373... and 1000z = 673.7373...]",
             keywords: ["90y", "23/90", "23 / 90"],
           },
           {
-            point: "Converts both fractions to common denominator 990 (414/990 + 253/990)",
+            point: "Converts both fractions to common denominator 990 (414/990 + 253/990) [or subtracts to get 990z = 667]",
             keywords: ["253"],
           },
           {
-            point: "Adds numerators 414 + 253 cleanly to reach 667/990",
+            point: "Adds numerators 414 + 253 cleanly to reach 667/990 [or concludes z = 667/990]",
             keywords: ["414 + 253", "= 667"],
           },
         ],
         commonError:
-          "Adding the decimals informally (0.67373...) without proving each fraction, or using 99x instead of 990x for 0.4181818...",
+          "Adding the decimals (0.67373...) with no algebra to turn the result into a fraction, or writing 99x = 414 instead of 990x = 414 for 0.4181818...",
         difficulty: "core",
         guideRef: "standard-form-recurring",
         hints: [
@@ -487,11 +487,11 @@ export const morePapers: Paper[] = [
           "Flip the fraction inside the bracket to clear the negative exponent: {{((16y^(12)) / (81x^(-8)))^(3/4)}}. Rewrite {{1 / x^(-8) = x^8}} so the inside becomes {{((16x^8 y^(12)) / 81)^(3/4)}}. Take the 4th root of every factor: {{(2x^2 y^3) / 3}}. Finally cube every factor to obtain {{(8x^6 y^9) / 27}}.",
         markScheme: [
           {
-            point: "Flips fraction for negative index and moves x^(−8) to numerator as x^8",
+            point: "Handles the negative powers correctly: flips the fraction and moves x^(−8) to the numerator as x^8 (or multiplies indices directly: −8 × −3/4 = 6 and 12 × −3/4 = −9)",
             keywords: ["16x^8", "x^8", "16y^(12)"],
           },
           {
-            point: "Applies 4th root (power 1/4) to every factor including coefficients to get (2x^2 y^3) / 3",
+            point: "Applies 4th root (power 1/4) to every factor including coefficients to get (2x^2 y^3) / 3 (or evaluates 81^(−3/4) = 1/27 and 16^(−3/4) = 1/8)",
             keywords: ["2x^2", "y^3", "/ 3"],
           },
           {
@@ -629,19 +629,19 @@ export const morePapers: Paper[] = [
           "Rearrange for {{x}}: {{x = (18 - 2*sqrt(6)) / (4 - sqrt(6))}}. Multiply numerator and denominator by the conjugate {{(4 + sqrt(6))}}. The denominator is {{4^2 - (sqrt(6))^2 = 16 - 6 = 10}}. The numerator expands to {{(18 - 2*sqrt(6))(4 + sqrt(6)) = 72 + 18*sqrt(6) - 8*sqrt(6) - 2(6) = 60 + 10*sqrt(6)}}. Dividing both terms by {{10}} gives {{x = 6 + sqrt(6)}}.",
         markScheme: [
           {
-            point: "Isolates x as a fraction and multiplies numerator and denominator by conjugate (4 + sqrt(6))",
+            point: "Isolates x as a fraction and multiplies numerator and denominator by conjugate (4 + sqrt(6)) (or substitutes x = a + b√6 and expands (4 − √6)(a + b√6))",
             keywords: ["4 + sqrt(6)", "4 + √6", "conjugate"],
           },
           {
-            point: "Evaluates rationalised denominator via difference of two squares: 16 − 6 = 10",
+            point: "Evaluates rationalised denominator via difference of two squares: 16 − 6 = 10 (or compares integer parts: 4a − 6b = 18)",
             keywords: ["16 - 6", "= 10", "/ 10"],
           },
           {
-            point: "Expands numerator accurately to 60 + 10*sqrt(6)",
+            point: "Expands numerator accurately to 60 + 10*sqrt(6) (or compares surd parts: 4b − a = −2)",
             keywords: ["60 + 10", "72 + 18"],
           },
           {
-            point: "Divides both numerator terms by 10 to obtain x = 6 + sqrt(6)",
+            point: "Divides both numerator terms by 10 to obtain x = 6 + sqrt(6) (or solves to get a = 6, b = 1)",
             keywords: ["6 + sqrt(6)", "6 + √6"],
           },
         ],

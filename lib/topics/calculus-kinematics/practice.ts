@@ -41,11 +41,11 @@ export const practice: TopicPractice = {
     {
       kind: "short",
       id: "calculus-kinematics-quiz-q03",
-      question: "Given that {{y = 12/x^3 + 6 sqrt(x)}} for {{x > 0}}, find {{dy/dx}}.",
-      answer: { type: "expression", expr: "-36/x^4 + 3/sqrt(x)", form: "simplified", display: "{{-36/x^4 + 3/sqrt(x)}}" },
+      question: "**Extension (not on the 4MA1 specification).** Given that {{y = 12/x^3 + 6 sqrt(x)}} for {{x > 0}}, find {{dy/dx}}.",
+      answer: { type: "expression", expr: "-36x^(-4) + 3x^(-1/2)", form: "simplified", display: "{{-36/x^4 + 3/sqrt(x)}}" },
       traps: [
-        { spec: { type: "expression", expr: "-36/x^2 + 3/sqrt(x)" }, feedback: "Subtracting 1 from −3 gives −4, not −2!" },
-        { spec: { type: "expression", expr: "36/x^4 + 3/sqrt(x)" }, feedback: "Check the sign when multiplying 12 by −3." },
+        { spec: { type: "expression", expr: "-36x^(-2) + 3x^(-1/2)" }, feedback: "Subtracting 1 from −3 gives −4, not −2!" },
+        { spec: { type: "expression", expr: "36x^(-4) + 3x^(-1/2)" }, feedback: "Check the sign when multiplying 12 by −3." },
       ],
       solution: [
         "Rewrite in index form: {{y = 12x^(-3) + 6x^(1/2)}}.",
@@ -110,7 +110,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "calculus-kinematics-quiz-q07",
       question: "Given that {{y = (2x^3 - 5)/x}} for {{x != 0}}, find {{dy/dx}}.",
-      answer: { type: "expression", expr: "4x + 5/x^2", form: "simplified", display: "{{4x + 5/x^2}}" },
+      answer: { type: "expression", expr: "4x + 5x^(-2)", form: "simplified", display: "{{4x + 5/x^2}}" },
       traps: [
         { spec: { type: "expression", expr: "4x - 5/x^2" }, feedback: "Watch the sign: −5 × (−1) = +5!" },
         { spec: { type: "expression", expr: "6x^2" }, feedback: "Do not differentiate top and bottom separately — split over x first!" },
@@ -200,11 +200,11 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "calculus-kinematics-p1-q02",
-          question: "Given that {{y = 8/x^2 - 12 sqrt(x)}} for {{x > 0}}, find {{dy/dx}}.",
-          answer: { type: "expression", expr: "-16/x^3 - 6/sqrt(x)", form: "simplified", display: "{{-16/x^3 - 6/sqrt(x)}}" },
+          question: "**Extension (not on the 4MA1 specification).** Given that {{y = 8/x^2 - 12 sqrt(x)}} for {{x > 0}}, find {{dy/dx}}.",
+          answer: { type: "expression", expr: "-16x^(-3) - 6x^(-1/2)", form: "simplified", display: "{{-16/x^3 - 6/sqrt(x)}}" },
           traps: [
-            { spec: { type: "expression", expr: "-16/x - 6/sqrt(x)" }, feedback: "−2 − 1 = −3, so the power on x is −3 (i.e. /x³)!" },
-            { spec: { type: "expression", expr: "-16/x^3 - 6*sqrt(x)" }, feedback: "1/2 − 1 = −1/2, so √x becomes 1/√x in the derivative." },
+            { spec: { type: "expression", expr: "-16x^(-1) - 6x^(-1/2)" }, feedback: "−2 − 1 = −3, so the power on x is −3 (i.e. /x³)!" },
+            { spec: { type: "expression", expr: "-16x^(-3) - 6x^(1/2)" }, feedback: "1/2 − 1 = −1/2, so √x becomes 1/√x in the derivative." },
           ],
           solution: [
             "Rewrite in index form: {{y = 8x^(-2) - 12x^(1/2)}}.",
@@ -237,7 +237,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "calculus-kinematics-p1-q04",
           question: "Given that {{y = (4x^4 - 9x^2 + 3)/x^2}} for {{x != 0}}, find {{dy/dx}}.",
-          answer: { type: "expression", expr: "8x - 6/x^3", form: "simplified", display: "{{8x - 6/x^3}}" },
+          answer: { type: "expression", expr: "8x - 6x^(-3)", form: "simplified", display: "{{8x - 6/x^3}}" },
           traps: [
             { spec: { type: "expression", expr: "8x - 9 - 6/x^3" }, feedback: "The middle term −9x²/x² = −9 is a constant, so it differentiates to 0!" },
             { spec: { type: "expression", expr: "8x + 6/x^3" }, feedback: "+3x^(−2) differentiates to −6x^(−3), with a minus sign." },
@@ -330,7 +330,7 @@ export const practice: TopicPractice = {
           kind: "written",
           id: "calculus-kinematics-p1-q09",
           question:
-            "A cubic curve has equation {{y = x^3 - 3x^2 - 9x + 10}}. Find the coordinates of both stationary points on the curve, and use calculus to justify which is a local maximum and which is a local minimum.",
+            "A cubic curve has equation {{y = x^3 - 3x^2 - 9x + 10}}. Find the coordinates of both stationary points on the curve, and justify which is a local maximum and which is a local minimum.",
           marks: 4,
           modelAnswer:
             "Differentiating gives {{dy/dx = 3x^2 - 6x - 9}}. At a turning point {{dy/dx = 0}}, so {{3(x - 3)(x + 1) = 0}}, giving {{x = -1}} and {{x = 3}}. Substituting back into the cubic gives {{(-1, 15)}} and {{(3, -17)}}. Differentiating again gives {{(d^2 y)/(dx^2) = 6x - 6}}: at {{x = -1}}, {{6(-1) - 6 = -12 < 0}} so {{(-1, 15)}} is a peak (max); at {{x = 3}}, {{6(3) - 6 = 12 > 0}} so {{(3, -17)}} is a trough (min).",
@@ -338,9 +338,9 @@ export const practice: TopicPractice = {
             { point: "Differentiates correctly to 3x² − 6x − 9 and equates to 0", keywords: ["3x^2 - 6x - 9", "x^2 - 2x - 3", "(x - 3)(x + 1)"] },
             { point: "Finds stationary point (−1, 15)", keywords: ["(-1, 15)", "-1, 15", "y = 15"] },
             { point: "Finds stationary point (3, −17)", keywords: ["(3, -17)", "3, -17", "y = -17"] },
-            { point: "Justifies nature via d²y/dx² = 6x − 6 (−12 < 0 and 12 > 0) or gradient sign table", keywords: ["6x - 6", "-12 < 0", "12 > 0", "sign table", "+ to -"] },
+            { point: "Justifies the nature of each: d²y/dx² = 6x − 6 (−12 < 0 and 12 > 0), or a gradient sign table, or the shape of a positive cubic (maximum on the left, minimum on the right)", keywords: ["6x - 6","-12 < 0","12 > 0","sign table","+ to -","positive cubic"] },
           ],
-          commonError: "Asserting (−1, 15) is a maximum just because 15 > −17 without a calculus test (d²y/dx² or gradient signs).",
+          commonError: "Asserting (−1, 15) is a maximum just because 15 > −17 without a valid reason (the shape of a positive cubic, gradient signs or d²y/dx²).",
           difficulty: "core",
           guideRef: "stationary-points-optimisation",
           hints: [
@@ -392,7 +392,7 @@ export const practice: TopicPractice = {
           question:
             "A rectangular sheet of card measures {{16}} cm by {{10}} cm. Equal squares of side {{x}} cm are cut from each of the four corners, and the flaps are folded up to form an open-topped tray.\n\n(a) Show clearly that the volume {{V}} cm³ of the tray is given by {{V = 4x^3 - 52x^2 + 160x}}.\n(b) Use differentiation to find the value of {{x}} that maximises {{V}}, and calculate this maximum volume.",
           diagram:
-            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 185" role="img" aria-label="16 cm by 10 cm rectangular sheet with four corner squares of side x cm cut out"><rect x="0" y="0" width="380" height="185" rx="12" fill="#f8fafc"/><rect x="70" y="28" width="240" height="125" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><rect x="70" y="28" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="276" y="28" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="70" y="119" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="276" y="119" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="104" y="62" width="172" height="57" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5 3"/><text x="190" y="18" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">16 cm</text><text x="322" y="95" font-size="12" font-weight="bold" fill="#0f172a">10 cm</text><text x="87" y="49" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">x</text><text x="190" y="94" font-size="11" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Base: (16 − 2x) by (10 − 2x)</text></svg>',
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 185" role="img" aria-label="16 cm by 10 cm rectangular sheet with four corner squares of side x cm cut out"><rect x="0" y="0" width="380" height="185" rx="12" fill="#f8fafc"/><rect x="70" y="28" width="240" height="125" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><rect x="70" y="28" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="276" y="28" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="70" y="119" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="276" y="119" width="34" height="34" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4 3"/><rect x="104" y="62" width="172" height="57" fill="none" stroke="#1d4ed8" stroke-width="1.5" stroke-dasharray="5 3"/><text x="190" y="18" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">16 cm</text><text x="322" y="95" font-size="12" font-weight="bold" fill="#0f172a">10 cm</text><text x="87" y="49" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">x</text><text x="190" y="94" font-size="11" font-weight="bold" fill="#1e3a8a" text-anchor="middle">Base</text></svg>',
           marks: 4,
           modelAnswer:
             "(a) After removing {{x}} cm from both ends, the base has length {{16 - 2x}} cm, width {{10 - 2x}} cm, and height {{x}} cm (requiring {{0 < x < 5}}). Multiplying gives {{V = x(16 - 2x)(10 - 2x) = x(160 - 52x + 4x^2) = 4x^3 - 52x^2 + 160x}}.\n(b) Setting {{dV/dx = 12x^2 - 104x + 160 = 0}} and dividing by {{4}} gives {{3x^2 - 26x + 40 = (3x - 20)(x - 2) = 0}}, so {{x = 2}} or {{x = 20/3}}. Since {{10 - 2x > 0}}, we reject {{20/3}} and take {{x = 2}} cm (where {{(d^2 V)/(dx^2) = 24(2) - 104 = -56 < 0}}). Peak capacity is {{V = 2(12)(6) = 144}} cm³.",
@@ -431,7 +431,7 @@ export const practice: TopicPractice = {
           guideRef: "kinematics-calculus",
           hints: [
             "Solve {{v = 3t^2 - 12t + 9 = 0}} for turning times in {{(0, 4)}}.",
-            "Evaluate {{s(0)}}, {{s(1)}}, {{s(3)}}, and {{s(4)}}, then add {{|delta s|}} on each leg.",
+            "Evaluate {{s(0)}}, {{s(1)}}, {{s(3)}}, and {{s(4)}}, then add {{|δs|}} on each leg.",
           ],
         },
         {
@@ -479,10 +479,10 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "calculus-kinematics-p2-q02",
-          question: "Given that {{y = 4x sqrt(x) - 5/x^3}} for {{x > 0}}, find {{dy/dx}}.",
-          answer: { type: "expression", expr: "6*sqrt(x) + 15/x^4", form: "simplified", display: "{{6 sqrt(x) + 15/x^4}}" },
+          question: "**Extension (not on the 4MA1 specification).** Given that {{y = 4x sqrt(x) - 5/x^3}} for {{x > 0}}, find {{dy/dx}}.",
+          answer: { type: "expression", expr: "6x^(1/2) + 15x^(-4)", form: "simplified", display: "{{6 sqrt(x) + 15/x^4}}" },
           traps: [
-            { spec: { type: "expression", expr: "6*sqrt(x) - 15/x^4" }, feedback: "−5 × (−3) = +15, so the second term is +15/x⁴!" },
+            { spec: { type: "expression", expr: "6x^(1/2) - 15x^(-4)" }, feedback: "−5 × (−3) = +15, so the second term is +15/x⁴!" },
           ],
           solution: [
             "Combine powers first: {{x * sqrt(x) = x^1 * x^(1/2) = x^(3/2)}}, so {{y = 4x^(3/2) - 5x^(-3)}}.",
@@ -593,7 +593,7 @@ export const practice: TopicPractice = {
           question:
             "A farmer uses {{120}} m of fencing to make a rectangular pen of width {{x}} m and total length {{y}} m, divided into two compartments by an internal fence of length {{x}} m parallel to the widths.\n\n(a) Show that the total enclosed area {{A}} m² is given by {{A = 60x - 3/2 x^2}}.\n(b) Find the maximum possible area of the pen and justify why it is a maximum.",
           diagram:
-            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 165" role="img" aria-label="Rectangular pen of length y m and width x m split in two by a middle fence of length x m"><rect x="0" y="0" width="380" height="165" rx="12" fill="#f8fafc"/><rect x="65" y="34" width="250" height="92" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><line x1="190" y1="34" x2="190" y2="126" stroke="#15803d" stroke-width="2.5"/><text x="190" y="23" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">y m</text><text x="48" y="84" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">x m</text><text x="204" y="84" font-size="12" font-weight="bold" fill="#15803d">x m</text><text x="332" y="84" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">x m</text><text x="190" y="148" font-size="11" fill="#334155" text-anchor="middle">Total fencing: 3 sections of x m + 2 sections of y m = 120 m</text></svg>',
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 165" role="img" aria-label="Rectangular pen of length y m and width x m split in two by a middle fence of length x m"><rect x="0" y="0" width="380" height="165" rx="12" fill="#f8fafc"/><rect x="65" y="34" width="250" height="92" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><line x1="190" y1="34" x2="190" y2="126" stroke="#15803d" stroke-width="2.5"/><text x="190" y="23" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">y m</text><text x="48" y="84" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">x m</text><text x="204" y="84" font-size="12" font-weight="bold" fill="#15803d">x m</text><text x="332" y="84" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">x m</text><text x="190" y="148" font-size="11" fill="#334155" text-anchor="middle">Total length of fencing = 120 m</text></svg>',
           marks: 4,
           modelAnswer:
             "(a) Counting all five fence segments gives {{3x + 2y = 120}}, so {{y = 60 - 1.5x}}. Multiplying width by length gives {{A = x y = x(60 - 3/2 x) = 60x - 3/2 x^2}}.\n(b) Differentiating gives {{dA/dx = 60 - 3x = 0 => x = 20}} m. Substituting {{x = 20}} yields {{A = 60(20) - 1.5(400) = 600}} m². Because {{(d^2 A)/(dx^2) = -3 < 0}}, this turning point is a peak (max).",
@@ -601,7 +601,7 @@ export const practice: TopicPractice = {
             { point: "Forms perimeter constraint 3x + 2y = 120 and rearranges for y = 60 − 1.5x", keywords: ["3x + 2y = 120", "2y = 120 - 3x", "60 - 1.5x", "60 - 3/2"] },
             { point: "Differentiates to dA/dx = 60 − 3x and equates to 0", keywords: ["60 - 3x"] },
             { point: "Finds x = 20 and calculates maximum area 600 m²", keywords: ["600"] },
-            { point: "Justifies maximum via d²A/dx² = −3 < 0 (or gradient sign change + → 0 → −)", keywords: ["-3 < 0", "= -3", "+ to -", "negative second derivative"] },
+            { point: "Justifies the maximum: d²A/dx² = −3 < 0, or dA/dx changes from + to −, or A is a quadratic with a negative x² term (∩-shaped graph)", keywords: ["-3 < 0","= -3","+ to -","negative second derivative","negative quadratic","negative x^2 term","∩"] },
           ],
           commonError: "Writing 2x + 2y = 120 and forgetting the third fence of length x m down the middle.",
           difficulty: "core",
@@ -886,7 +886,7 @@ export const practice: TopicPractice = {
       kind: "written",
       id: "calculus-kinematics-ch-q07",
       question:
-        "A wire of total length {{56}} cm is cut into two pieces. One piece is bent to make a rectangle of width {{x}} cm and length {{5x}} cm; the other piece is bent to make a square of side {{y}} cm.\n\n(a) Show that the combined enclosed area {{A}} cm² of the two shapes is {{A = 14x^2 - 84x + 196}}.\n(b) Find the minimum combined area {{A}} and prove using calculus that it is a minimum.",
+        "A wire of total length {{56}} cm is cut into two pieces. One piece is bent to make a rectangle of width {{x}} cm and length {{5x}} cm; the other piece is bent to make a square of side {{y}} cm.\n\n(a) Show that the combined enclosed area {{A}} cm² of the two shapes is {{A = 14x^2 - 84x + 196}}.\n(b) Use calculus to find the minimum combined area {{A}}, and explain why it is a minimum.",
       marks: 4,
       modelAnswer:
         "(a) Perimeter of the {{x}} by {{5x}} rectangle is {{12x}} cm and perimeter of the square is {{4y}} cm, so {{12x + 4y = 56}}, giving {{y = 14 - 3x}}. Combined area is {{A = 5x^2 + y^2 = 5x^2 + (14 - 3x)^2 = 5x^2 + 196 - 84x + 9x^2 = 14x^2 - 84x + 196}}.\n(b) Setting {{dA/dx = 28x - 84 = 0}} gives {{x = 3}} cm. Substituting {{x = 3}} gives {{A = 14(9) - 84(3) + 196 = 70}} cm². Differentiating again gives {{(d^2 A)/(dx^2) = 28 > 0}}, which is positive so {{70}} cm² is a trough (min).",
@@ -894,7 +894,7 @@ export const practice: TopicPractice = {
         { point: "Forms wire-length equation 12x + 4y = 56 and isolates y = 14 − 3x", keywords: ["12x + 4y = 56", "14 - 3x"] },
         { point: "Differentiates A to get dA/dx = 28x − 84 = 0", keywords: ["28x - 84"] },
         { point: "Finds x = 3 and evaluates minimum combined area A = 70 cm²", keywords: ["= 70", "70 cm"] },
-        { point: "Proves minimum via d²A/dx² = 28 > 0 (or gradient sign change − → 0 → +)", keywords: ["28 > 0", "= 28", "- to +", "positive second derivative"] },
+        { point: "Explains why it is a minimum: d²A/dx² = 28 > 0, or dA/dx changes from − to +, or A is a quadratic with a positive x² term (∪-shaped graph)", keywords: ["28 > 0","= 28","- to +","positive second derivative","positive quadratic","∪"] },
       ],
       commonError: "Writing the perimeter of the x by 5x rectangle as 6x instead of 2(x + 5x) = 12x.",
       difficulty: "challenge",
@@ -909,7 +909,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "calculus-kinematics-ch-q08",
       question:
-        "Given that {{y = (2 sqrt(x) - 3)^2 / x}} for {{x > 0}}, find the exact value of {{dy/dx}} when {{x = 9}}. Give your answer as a fraction in simplest form.",
+        "**Extension (not on the 4MA1 specification).** Given that {{y = (2 sqrt(x) - 3)^2 / x}} for {{x > 0}}, find the exact value of {{dy/dx}} when {{x = 9}}. Give your answer as a fraction in simplest form.",
       answer: { type: "fraction", n: 1, d: 9, simplest: true },
       traps: [
         { spec: { type: "fraction", n: 1, d: 3 }, feedback: "Check 6 / (√9)³ = 6/27 = 2/9, then subtract 9/81 = 1/9 to get 1/9!" },

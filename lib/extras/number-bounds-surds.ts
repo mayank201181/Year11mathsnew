@@ -6,15 +6,15 @@ export const extras: TopicExtras = {
   didYouKnow: [
     "In 1991, during the Gulf War, a Patriot missile battery missed an incoming Scud because its internal clock stored {{0.1}} seconds in 24-bit binary — where {{1/10 = 0.0001100110011..._2}} is an **infinite recurring binary fraction**! Truncating that recurring tail caused a tiny bound drift that grew to {{0.34}} seconds over 100 hours — over {{600}} metres at missile speed.",
     "Every ISO paper size (A0, A1, A2, A3, A4, A5) is built on {{sqrt(2)}}. An A0 sheet has area **exactly** {{1}} m² with side ratio {{1 : sqrt(2)}} (so {{841}} mm × {{1189}} mm, rounded to the nearest mm). Fold it in half across the long side and the new ratio is {{1 : (sqrt(2) / 2)}} — rationalise {{2 / sqrt(2)}} and you get {{sqrt(2)}} right back!",
-    "The fraction {{1/7 = 0.142857142857...}} is a **cyclic number**: multiply {{142857}} by 2, 3, 4, 5, or 6 and the exact same six digits march round in a circle ({{285714}}, {{428571}}, {{571428}}, {{714285}}, {{857142}}) — until multiplying by 7 gives {{999999}}, confirming {{7 * (142857 / 999999) = 1}}!",
-    "Fractional and negative exponents were first written systematically by **John Wallis** in 1655 and **Isaac Newton** in 1676. Before them, {{x^2}} was a geometric square and {{x^3}} was a physical cube, so asking for {{x^(3/2)}} or {{x^(-2)}} sounded as nonsensical as asking for a 'negative-two-dimensional box'.",
+    "The repeating block of {{1/7 = 0.142857142857...}} is a **cyclic number**: multiply {{142857}} by 2, 3, 4, 5, or 6 and the exact same six digits march round in a circle ({{285714}}, {{428571}}, {{571428}}, {{714285}}, {{857142}}) — until multiplying by 7 gives {{999999}}, confirming {{7 * (142857 / 999999) = 1}}!",
+    "Fractional and negative powers were first written the modern way, as in {{a^(1/2)}} and {{a^(-1)}}, by **Isaac Newton** in a 1676 letter; **John Wallis** had suggested the idea in 1656. To many earlier mathematicians {{x^2}} was a geometric square and {{x^3}} a physical cube, so asking for {{x^(3/2)}} or {{x^(-2)}} sounded as nonsensical as asking for a 'negative-two-dimensional box'.",
     "The **Spiral of Theodorus** (c. 400 BC) constructs exact lengths {{sqrt(2), sqrt(3), sqrt(4), ..., sqrt(17)}} using nothing but right-angled triangles of leg {{1}} stacked edge-to-edge — proving geometrically that surds exist as real physical lengths even though no fraction can ever write them down.",
   ],
   activities: [
     {
       title: "Fold & Measure the √2 Paper Secret",
       emoji: "📐",
-      materials: ["One A4 sheet of paper", "A millimetre ruler", "A pencil"],
+      materials: ["Two A4 sheets of paper", "A millimetre ruler", "A pencil"],
       steps: [
         "Measure the short side and long side of an A4 sheet to the nearest millimetre ({{210}} mm and {{297}} mm). Write down the error interval for each measurement (±0.5 mm).",
         "Work out the **lower bound** and **upper bound** of the ratio `long ÷ short` using {{LB = 296.5 / 210.5}} and {{UB = 297.5 / 209.5}}.",
@@ -35,7 +35,7 @@ export const extras: TopicExtras = {
         "Label every simplified surd along its spoke ({{sqrt(4) = 2}}, {{sqrt(8) = 2*sqrt(2)}}).",
       ],
       maths:
-        "Each step applies {{(sqrt(n))^2 + 1^2 = n + 1}}, so the hypotenuse jumps cleanly from {{sqrt(n)}} to {{sqrt(n + 1)}}. Notice {{OA_8 = sqrt(8)}} is visibly **twice** as long as {{OA_2 = sqrt(2)}}, giving geometric proof that {{sqrt(8) = 2*sqrt(2)}}!",
+        "Each step applies {{(sqrt(n))^2 + 1^2 = n + 1}}, so the hypotenuse jumps cleanly from {{sqrt(n)}} to {{sqrt(n + 1)}}. Notice {{OA_8 = sqrt(8)}} is visibly **twice** as long as {{OA_2 = sqrt(2)}}, just as {{sqrt(8) = 2*sqrt(2)}} predicts!",
     },
   ],
   bonusDiagrams: [
@@ -55,6 +55,6 @@ export const extras: TopicExtras = {
   history: {
     title: "Hippasus and the Dangerous √2",
     story:
-      "Around 500 BC in southern Italy, the Pythagoreans taught that the entire universe — musical harmony, planetary orbits, and geometry — was governed by ratios of whole numbers (*rational* numbers). According to ancient legend, a Pythagorean thinker named **Hippasus of Metapontum** examined the diagonal of a simple {{1 * 1}} square and proved by contradiction that if {{sqrt(2) = p / q}} in lowest terms, then {{p^2 = 2q^2}} forces **both** {{p}} and {{q}} to be even, contradicting lowest terms! Numbers that refuse to be fractions were named *alogos* ('unspeakable'), later translated via Arabic *jadhr asamm* ('deaf/mute root') into Latin *surdus* — giving us the English word **surd**.",
+      "Around 500 BC in southern Italy, the Pythagoreans taught that the entire universe — musical harmony, planetary orbits, and geometry — was governed by ratios of whole numbers (*rational* numbers). According to ancient legend, a Pythagorean thinker named **Hippasus of Metapontum** examined the diagonal of a simple {{1 * 1}} square and proved by contradiction that if {{sqrt(2) = p / q}} in lowest terms, then {{p^2 = 2q^2}} forces **both** {{p}} and {{q}} to be even, contradicting lowest terms! Numbers that refuse to be fractions were named *alogos* ('without ratio' or 'speechless'), later translated via Arabic *jadhr asamm* ('deaf/mute root') into Latin *surdus* — giving us the English word **surd**.",
   },
 };

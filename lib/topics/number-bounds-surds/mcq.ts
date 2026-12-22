@@ -207,7 +207,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{8 + 2*sqrt(10)}}", "{{4 + sqrt(10)}}", "{{8 - 2*sqrt(10)}}", "{{2 + 2*sqrt(10)}}"],
         answerIndex: 0,
         explanation:
-          "Multiply top and bottom by the conjugate {{(4 + sqrt(10))}}: denominator is {{16 - 10 = 6}}, giving {{12(4 + sqrt(10)) / 6 = 2(4 + sqrt(10)) = 8 + 2*sqrt(10)}}. {{8 - 2*sqrt(10)}} keeps the minus sign instead of flipping to the conjugate.",
+          "Multiply top and bottom by the conjugate {{(4 + sqrt(10))}}: denominator is {{16 - 10 = 6}}, giving {{(12(4 + sqrt(10))) / 6 = 2(4 + sqrt(10)) = 8 + 2*sqrt(10)}}. {{8 - 2*sqrt(10)}} keeps the minus sign instead of flipping to the conjugate.",
         difficulty: "core",
         guideRef: "rationalising-denominators",
         hints: [
@@ -454,7 +454,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{22 - 24*sqrt(2)}}", "{{-2}}", "{{34 + 24*sqrt(2)}}", "{{34 - 24*sqrt(2)}}"],
         answerIndex: 3,
         explanation:
-          "{{(4 - 3*sqrt(2))(4 - 3*sqrt(2)) = 16 - 12*sqrt(2) - 12*sqrt(2) + 9(2) = 34 - 24*sqrt(2)}}. {{22 - 24*sqrt(2)}} writes {{(3*sqrt(2))^2 = 3 * 2 = 6}} instead of {{9 * 2 = 18}}, and {{-2}} drops the middle terms.",
+          "{{(4 - 3*sqrt(2))(4 - 3*sqrt(2)) = 16 - 12*sqrt(2) - 12*sqrt(2) + 9(2) = 34 - 24*sqrt(2)}}. {{22 - 24*sqrt(2)}} writes {{(3*sqrt(2))^2 = 3 * 2 = 6}} instead of {{9 * 2 = 18}}, and {{-2}} comes from {{4^2 - (3*sqrt(2))^2 = 16 - 18}}, treating {{(a - b)^2}} as {{a^2 - b^2}}.",
         difficulty: "core",
         guideRef: "surds-simplifying-expanding",
         hints: [
@@ -802,7 +802,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{15 + 5*sqrt(7)}} cm", "{{5 - 5*sqrt(7)}} cm", "{{30 - 10*sqrt(7)}} cm", "{{15 - 5*sqrt(7)}} cm"],
         answerIndex: 3,
         explanation:
-          "Half the sum of the parallel sides is {{((6 + 2*sqrt(7))) / 2 = 3 + sqrt(7)}}, so {{(3 + sqrt(7))h = 10 -> h = 10 / (3 + sqrt(7))}}. Multiplying by {{(3 - sqrt(7))}} over {{9 - 7 = 2}} gives {{5(3 - sqrt(7)) = 15 - 5*sqrt(7)}} cm. {{30 - 10*sqrt(7)}} forgets the {{1/2}} in the trapezium area formula or the denominator {{2}}.",
+          "Half the sum of the parallel sides is {{((6 + 2*sqrt(7))) / 2 = 3 + sqrt(7)}}, so {{(3 + sqrt(7))h = 10 -> h = 10 / (3 + sqrt(7))}}. Multiplying by {{(3 - sqrt(7))}} over {{9 - 7 = 2}} gives {{5(3 - sqrt(7)) = 15 - 5*sqrt(7)}} cm. {{30 - 10*sqrt(7)}} forgets to divide by the rationalised denominator {{2}}.",
         difficulty: "challenge",
         guideRef: "rationalising-denominators",
         hints: [
@@ -1352,7 +1352,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{69/50}}", "{{25/18}}", "{{137/99}}", "{{23/18}}"],
         answerIndex: 1,
         explanation:
-          "Let {{x = 1.388888...}}: {{10x = 13.8888...}} and {{100x = 138.8888...}}, so {{90x = 125}} and {{x = 125 / 90 = 25/18}} (dividing by {{5}}). {{69/50}} is the terminating decimal {{1.38}}, and {{137/99}} wrongly uses {{100x - x = 99x}} even though `3` does not recur.",
+          "Let {{x = 1.388888...}}: {{10x = 13.8888...}} and {{100x = 138.8888...}}, so {{90x = 125}} and {{x = 125 / 90 = 25/18}} (dividing by {{5}}). {{69/50}} is the terminating decimal {{1.38}}, and {{137/99}} wrongly treats `38` as the recurring block ({{1.383838...}}).",
         difficulty: "core",
         guideRef: "standard-form-recurring",
         hints: [
@@ -1363,7 +1363,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "number-bounds-surds-m5-q08",
-        question: "Work out {{0.545454... / 0.166666...}} (where `54` recurs in the first decimal and only `6` recurs in the second), giving your answer as a fraction in its simplest form.",
+        question: "Work out {{(0.545454...) / (0.166666...)}} (where `54` recurs in the first decimal and only `6` recurs in the second), giving your answer as a fraction in its simplest form.",
         options: ["{{1/11}}", "{{27/8}}", "{{135/44}}", "{{36/11}}"],
         answerIndex: 3,
         explanation:
@@ -1825,7 +1825,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{6 + sqrt(3)}}", "{{6 - 3*sqrt(3)}}", "{{6 + 11*sqrt(3)}}", "{{36 + 11*sqrt(3)}}"],
         answerIndex: 0,
         explanation:
-          "Simplify each term: {{sqrt(48) = 4*sqrt(3)}}, {{15 / sqrt(3) = 5*sqrt(3)}}, and {{12 / (3 - sqrt(3)) = 12(3 + sqrt(3)) / (9 - 3) = 6 + 2*sqrt(3)}}. Combining gives {{4*sqrt(3) - 5*sqrt(3) + 6 + 2*sqrt(3) = 6 + sqrt(3)}}. {{6 - 3*sqrt(3)}} fails to flip the sign in the conjugate {{3 + sqrt(3)}}, and {{36 + 11*sqrt(3)}} forgets to divide by {{9 - 3 = 6}}.",
+          "Simplify each term: {{sqrt(48) = 4*sqrt(3)}}, {{15 / sqrt(3) = 5*sqrt(3)}}, and {{12 / (3 - sqrt(3)) = (12(3 + sqrt(3))) / (9 - 3) = 6 + 2*sqrt(3)}}. Combining gives {{4*sqrt(3) - 5*sqrt(3) + 6 + 2*sqrt(3) = 6 + sqrt(3)}}. {{6 - 3*sqrt(3)}} fails to flip the sign in the conjugate {{3 + sqrt(3)}}, and {{36 + 11*sqrt(3)}} forgets to divide by {{9 - 3 = 6}}.",
         difficulty: "core",
         guideRef: "rationalising-denominators",
         hints: [

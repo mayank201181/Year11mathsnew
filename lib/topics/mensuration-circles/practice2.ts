@@ -15,7 +15,7 @@ export const morePapers: Paper[] = [
           "Simplifying the angle fraction gives {{135 / 360 = 3 / 8}}. The curved arc length is {{(3/8) * 2 * pi * 14 = 10.5 * pi = (21/2) * pi cm}}. Adding both straight radii ({{14 + 14 = 28 cm}}) gives total perimeter {{28 + (21/2) * pi cm}}. The sector area is {{(3/8) * pi * 14^2 = 73.5 * pi = 230.907...}}, which rounds to {{231 cm^2}} (3 s.f.).",
         markScheme: [
           {
-            point: "M1: Simplifies 135/360 = 3/8 and computes exact arc length (21/2)π (or 10.5π)",
+            point: "M1: Uses 135/360 (= 3/8) of 2π × 14 to get the exact arc length (21/2)π (or 10.5π)",
             keywords: ["3/8", "3 / 8", "10.5 * pi", "10.5π", "10.5*pi"],
           },
           {
@@ -156,7 +156,7 @@ export const morePapers: Paper[] = [
           "Dividing by {{3}}, the volume ratio (small to large) is {{k^3 = 192 / 375 = 64 / 125}}. Taking the cube root crosses the linear bridge to give {{k = cbrt(64 / 125) = 4 / 5 = 0.8}}. Squaring {{k}} gives the surface-area scale factor {{k^2 = (4 / 5)^2 = 16 / 25 = 0.64}}. Multiplying gives pot {{A}}'s exterior surface area: {{350 * (16 / 25) = 14 * 16 = 224 cm^2}}.",
         markScheme: [
           {
-            point: "M1: Simplifies volume ratio to 64/125 (or 125/64)",
+            point: "M1: Writes the volume ratio 192/375 (= 64/125), or the same ratio the other way up",
             keywords: ["64/125", "64 / 125", "125/64", "125 / 64"],
           },
           {
@@ -227,15 +227,15 @@ export const morePapers: Paper[] = [
           "Because {{PQ}} is a diameter, {{∠PRQ = 90°}} since *the angle in a semicircle is {{90°}}*. In triangle {{PRQ}}, angles sum to {{180°}}, so {{∠PQR = 180° - 90° - 26° = 64°}}. Since {{S}} lies on the arc between {{R}} and {{P}}, {{∠PQS = ∠PQR - ∠SQR = 64° - 35° = 29°}}. Finally, both {{∠PRS}} and {{∠PQS}} stand on arc {{PS}}, so {{∠PRS = 29°}} because *angles in the same segment are equal*.",
         markScheme: [
           {
-            point: "B1: States ∠PRQ = 90° (or ∠PSQ = 90°) with exact reason 'angle in a semicircle is 90°'",
+            point: "B1: States ∠PRQ = 90° (or ∠PSQ = 90°) with exact reason 'angle in a semicircle is 90°' (or ∠QOR = 52° with 'angle at the centre is twice the angle at the circumference')",
             keywords: ["semicircle", "90"],
           },
           {
-            point: "M1: Calculates intermediate angle ∠PQR = 64° (or ∠QPS = 61° via ∠SPR = 35°)",
+            point: "M1: Calculates a correct intermediate angle: ∠PQR = 64°, ∠QPS = 61° (via ∠SPR = 35°) or ∠POS = 58°",
             keywords: ["64", "61"],
           },
           {
-            point: "B1: Quotes exact reason 'angles in the same segment are equal'",
+            point: "B1: Quotes the exact reason for a later step: 'angles in the same segment are equal' (or 'opposite angles of a cyclic quadrilateral sum to 180°', or 'angles on a straight line sum to 180°' in the centre-angle method)",
             keywords: ["same segment"],
           },
           {
@@ -345,7 +345,7 @@ export const morePapers: Paper[] = [
             keywords: ["x^2 - 5x - 36", "x² - 5x - 36", "- 5x - 36"],
           },
           {
-            point: "M1: Factorises (x − 9)(x + 4) = 0 and selects positive root x = 9",
+            point: "M1: Solves the quadratic, e.g. (x − 9)(x + 4) = 0 or the quadratic formula, and selects the positive root x = 9",
             keywords: ["(x - 9)(x + 4)", "x = 9"],
           },
           {
@@ -379,7 +379,7 @@ export const morePapers: Paper[] = [
           "Setting up the sector area formula gives {{(theta/360) * pi * 18^2 = 135 * pi}}. Cancelling {{pi}} leaves {{(324 * theta) / 360 = 135}}, so {{theta / 360 = 135 / 324 = 5 / 12}} and {{theta = (5 / 12) * 360° = 150°}}. The curved arc length is therefore {{(5/12) * 2 * pi * 18 = 15 * pi cm}}.",
         markScheme: [
           {
-            point: "M1: Equates (θ/360) × π × 18² = 135π and cancels π (324θ/360 = 135 or θ/360 = 5/12)",
+            point: "M1: Equates (θ/360) × π × 18² = 135π and cancels π (324θ/360 = 135 or θ/360 = 5/12), or uses area = ½ × 18 × arc length",
             keywords: ["324", "5/12", "5 / 12"],
           },
           {
@@ -410,11 +410,11 @@ export const morePapers: Paper[] = [
           "(a) The sector's arc length is {{(216/360) * 2 * pi * 20 = (3/5) * 40 * pi = 24 * pi cm}}. When curled into a cone, this arc becomes the base circumference {{2 * pi * r = 24 * pi}}, giving base radius {{r = 12 cm}}. (b) The sector's radius {{20 cm}} becomes the cone's slant height {{l = 20 cm}}, so by Pythagoras the vertical height is {{h = sqrt(20^2 - 12^2) = sqrt(400 - 144) = sqrt(256) = 16 cm}}. (c) Cone volume is {{(1/3) * pi * 12^2 * 16 = 48 * 16 * pi = 768 * pi cm^3}}.",
         markScheme: [
           {
-            point: "M1: Simplifies 216/360 = 3/5 and calculates sector arc length 24π cm",
+            point: "M1: Uses 216/360 (= 3/5) to find the sector's arc length 24π cm (or its area 240π cm²)",
             keywords: ["24 * pi", "24π", "24*pi", "3/5"],
           },
           {
-            point: "A1: Equates 2πr = 24π to obtain cone base radius r = 12 cm",
+            point: "A1: Equates 2πr = 24π (or πr × 20 = 240π) to obtain cone base radius r = 12 cm",
             keywords: ["r = 12", "12 cm"],
           },
           {
@@ -525,7 +525,7 @@ export const morePapers: Paper[] = [
           "The linear scale factor from {{P}} to {{Q}} is {{k = 24 / 18 = 4 / 3}}. (a) Gold leaf covers surface area, which scales by {{k^2 = (4 / 3)^2 = 16 / 9}}, so coating statue {{Q}} costs {{£45 * (16 / 9) = £80}}. (b) Because both statues use the same uniform iron, mass scales with volume by {{k^3 = (4 / 3)^3 = 64 / 27}}, giving mass {{2.7 * (64 / 27) = 0.1 * 64 = 6.4 kg}}.",
         markScheme: [
           {
-            point: "M1: Simplifies linear scale factor k = 24/18 = 4/3",
+            point: "M1: Finds the linear scale factor k = 24/18 (= 4/3)",
             keywords: ["4/3", "4 / 3"],
           },
           {
@@ -596,15 +596,15 @@ export const morePapers: Paper[] = [
           "Along straight line {{ABE}}, {{∠ABC = 180° - 68° = 112°}} (angles on a straight line sum to {{180°}}). Because {{ABCD}} is a cyclic quadrilateral, *opposite angles of a cyclic quadrilateral sum to {{180°}}*, giving {{∠ADC = 180° - 112° = 68°}}. Since {{OA = OD}} (radii are equal), triangle {{OAD}} is isosceles so {{∠ODA = 31°}}, leaving {{∠ODC = 68° - 31° = 37°}}. Since {{OD = OC}} (radii are equal), triangle {{ODC}} is isosceles with {{∠OCD = 37°}}, so angles in a triangle give {{∠COD = 180° - 74° = 106°}}.",
         markScheme: [
           {
-            point: "M1: Finds ∠ABC = 112° and uses 'opposite angles of a cyclic quadrilateral sum to 180°' to get ∠ADC = 68°",
+            point: "M1: Finds ∠ABC = 112° and uses 'opposite angles of a cyclic quadrilateral sum to 180°' to get ∠ADC = 68° (or 'exterior angle of a cyclic quadrilateral = interior opposite angle')",
             keywords: ["112", "cyclic quadrilateral"],
           },
           {
-            point: "M1: Uses equal radii / isosceles triangle OAD to find ∠ODA = 31° and deduce ∠ODC = 37°",
+            point: "M1: Uses equal radii / isosceles triangle OAD to find ∠ODA = 31°, then ∠ODC = 37° (or ∠AOD = 118°)",
             keywords: ["37", "isosceles", "radii"],
           },
           {
-            point: "M1: Uses equal radii OD = OC in isosceles triangle ODC to state ∠OCD = 37° (sum 74°)",
+            point: "M1: Uses equal radii OD = OC in isosceles triangle ODC to state ∠OCD = 37° (or ∠AOC = 2 × 68° = 136°, 'angle at the centre is twice the angle at the circumference')",
             keywords: ["od = oc", "∠ocd = 37", "74"],
           },
           {
@@ -639,7 +639,7 @@ export const morePapers: Paper[] = [
             keywords: ["vertically opposite", "∠abx = ∠dcx", "∠abd = ∠acd"],
           },
           {
-            point: "M1: Concludes triangles are similar (AAA) and writes matching side ratio AX/DX = BX/XC",
+            point: "M1: Concludes triangles are similar (AAA) and writes matching side ratio AX/DX = BX/XC (or an equivalent, e.g. AX/BX = DX/XC)",
             keywords: ["aaa", "ax / dx", "ax/dx", "corresponding sides"],
           },
           {
@@ -647,12 +647,12 @@ export const morePapers: Paper[] = [
             keywords: ["cross-multiplying", "cross multiply", "cross-multiply"],
           },
         ],
-        commonError: "Mismatching corresponding sides (writing AX/BX = DX/XC) or writing 'bowtie angles' instead of 'angles in the same segment are equal'.",
+        commonError: "Mismatching corresponding sides (writing AX/XC = BX/XD, which pairs A with C) or writing 'bowtie angles' instead of 'angles in the same segment are equal'.",
         difficulty: "challenge",
         guideRef: "circle-theorems-angles",
         hints: [
           "Identify which chords subtend pairs of equal angles in {{△AXB}} and {{△DXC}} using *angles in the same segment are equal*.",
-          "Match corresponding vertices carefully ({{A <-> D}}, {{B <-> C}}, {{X <-> X}}) before writing the side-length ratio.",
+          "Match corresponding vertices carefully ({{A ↔ D}}, {{B ↔ C}}, {{X ↔ X}}) before writing the side-length ratio.",
           "Cross-multiply {{AX / DX = BX / XC}} to obtain the intersecting chords product.",
         ],
         strategy: "Prove AAA similarity, then match sides opposite equal angles",
@@ -667,7 +667,7 @@ export const morePapers: Paper[] = [
           "By the *alternate segment theorem*, the angle between tangent {{AT}} and chord {{AB}} equals the angle subtended by chord {{AB}} in the alternate segment, so {{∠ADB = 54°}}. Next, {{ABCD}} is a cyclic quadrilateral, and *opposite angles of a cyclic quadrilateral sum to {{180°}}*, giving {{∠BAD = 180° - 112° = 68°}}. Finally, angles in triangle {{ABD}} sum to {{180°}}, so {{∠ABD = 180° - 68° - 54° = 58°}} (equivalently {{∠ACB = 54° => ∠ACD = 112° - 54° = 58° = ∠ABD}} by *angles in the same segment*).",
         markScheme: [
           {
-            point: "B1: Uses the alternate segment theorem to state ∠ADB = 54° (or ∠ACB = 54°)",
+            point: "B1: Uses the alternate segment theorem to state ∠ADB = 54° (or ∠ACB = 54°, or ∠ABD = ∠DAS)",
             keywords: ["alternate segment"],
           },
           {
@@ -675,7 +675,7 @@ export const morePapers: Paper[] = [
             keywords: ["cyclic quadrilateral", "68", "∠acd"],
           },
           {
-            point: "M1: Applies angle sum of triangle ABD (or 'angles in the same segment are equal')",
+            point: "M1: Applies angle sum of triangle ABD (or 'angles in the same segment are equal', or angles on straight line SAT: ∠DAS = 180° − 54° − 68° = 58°)",
             keywords: ["triangle", "same segment"],
           },
           {
@@ -710,7 +710,7 @@ export const morePapers: Paper[] = [
             keywords: ["alternate segment"],
           },
           {
-            point: "M1: Concludes AAA similarity and writes corresponding ratio PT/PB = PA/PT",
+            point: "M1: Concludes AAA similarity and writes corresponding ratio PT/PB = PA/PT (or an equivalent, e.g. PT/PA = PB/PT)",
             keywords: ["pt / pb", "pt/pb", "aaa"],
           },
           {
@@ -722,7 +722,7 @@ export const morePapers: Paper[] = [
             keywords: ["16 cm", "= 16"],
           },
         ],
-        commonError: "Writing PT/PA = PB/PT with mismatched sides, or stopping at PB = 25 cm instead of subtracting PA = 9 cm to give chord AB = 16 cm.",
+        commonError: "Writing PT/PB = TA/PT with mismatched sides, or stopping at PB = 25 cm instead of subtracting PA = 9 cm to give chord AB = 16 cm.",
         difficulty: "challenge",
         guideRef: "tangents-alternate-chords",
         hints: [

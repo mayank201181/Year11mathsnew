@@ -153,7 +153,7 @@ export const drills: Drill[] = [
         answer: { type: "expression", expr: ans, form: "factorised" },
         solution: [
           ...(k > 1 ? [`Extract the highest common factor {{${k}}} first: {{${k}(${poly([[a * b, "x^2"], [a * q + b * p, "x"], [p * q, ""]])})}}.`] : []),
-          `Use {{ac = ${num(ac)}}}: split {{${num(a * q + b * p)}x}} into {{${num(m1)}x}} and {{${num(m2)}x}}.`,
+          `Use {{ac = ${num(ac)}}}: split {{${poly([[a * q + b * p, "x"]])}}} into {{${poly([[m1, "x"]])}}} and {{${poly([[m2, "x"]])}}}.`,
           `Factorise into brackets: {{${ans}}}.`,
         ],
         hint: k > 1
@@ -184,7 +184,7 @@ export const drills: Drill[] = [
         const trap = `${lin(1, p)}^2 ${c < 0 ? `- ${Math.abs(c)}` : `+ ${c}`}`;
         return {
           prompt: `Write {{${lhs}}} in the form {{(x + p)^2 + q}}.`,
-          answer: { type: "expression", expr: ans, form: "any" },
+          answer: { type: "expression", expr: ans, form: "simplified" },
           solution: [
             `Halve the coefficient of {{x}} ({{${num(2 * p)} ÷ 2 = ${num(p)}}}) to form {{${lin(1, p)}^2}}.`,
             `Subtract {{(${num(p)})^2 = ${p * p}}}: {{${lin(1, p)}^2 - ${p * p} ${c < 0 ? `- ${Math.abs(c)}` : `+ ${c}`} = ${ans}}}.`,
@@ -210,7 +210,7 @@ export const drills: Drill[] = [
         const trap = `${a}${lin(1, p)}^2 ${wrongQ < 0 ? `- ${Math.abs(wrongQ)}` : wrongQ > 0 ? `+ ${wrongQ}` : ""}`.trim();
         return {
           prompt: `Write {{${lhs}}} in the form {{a(x + p)^2 + q}}.`,
-          answer: { type: "expression", expr: ans, form: "any" },
+          answer: { type: "expression", expr: ans, form: "simplified" },
           solution: [
             `Factor {{${a}}} out of the first two terms: {{${a}(${poly([[1, "x^2"], [2 * p, "x"]])}) ${c < 0 ? `- ${Math.abs(c)}` : `+ ${c}`}}}.`,
             `Complete the square inside outer brackets: {{${a}(${lin(1, p)}^2 - ${p * p}) ${c < 0 ? `- ${Math.abs(c)}` : `+ ${c}`}}}.`,
@@ -280,7 +280,7 @@ export const drills: Drill[] = [
         const trap = `${lin(1, p)}/${lin(1, r)}`;
         return {
           prompt: `Simplify fully {{(${top})/(${bot})}}.`,
-          answer: { type: "expression", expr: ans, form: "any" },
+          answer: { type: "expression", expr: ans, form: "simplified" },
           solution: [
             `Factorise numerator: {{${top} = ${lin(1, p)}${lin(1, q)}}}.`,
             `Factorise denominator: {{${bot} = ${lin(1, p)}${lin(1, r)}}}.`,
@@ -320,7 +320,7 @@ export const drills: Drill[] = [
           : `(${n1})/(${poly([[2, "x"], [p + q, ""]])})`;
         return {
           prompt: `Express {{${A}/${lin(1, p)} ${sub ? "-" : "+"} ${B}/${lin(1, q)}}} as a single fraction in its simplest form.`,
-          answer: { type: "expression", expr: ans, form: "any" },
+          answer: { type: "expression", expr: ans, form: "simplified" },
           solution: [
             `Use the common denominator {{${lin(1, p)}${lin(1, q)}}}.`,
             `Combine numerators: {{${A}${lin(1, q)} ${sub ? "-" : "+"} ${B}${lin(1, p)} = ${numStr}}}.`,
@@ -356,7 +356,7 @@ export const drills: Drill[] = [
       const trap = `(${wrongNum})/(${lin(1, p)}${lin(1, q)})`;
       return {
         prompt: `Express {{${A}/${lin(1, p)} - (${secNum})/(${quadDen})}} as a single fraction in its simplest form.`,
-        answer: { type: "expression", expr: ans, form: "any" },
+        answer: { type: "expression", expr: ans, form: "simplified" },
         solution: [
           `Factorise the quadratic denominator: {{${quadDen} = ${lin(1, p)}${lin(1, q)}}}.`,
           `Combine over the LCD: {{(${A}${lin(1, q)} - (${secNum}))/(${lin(1, p)}${lin(1, q)})}}.`,
@@ -388,7 +388,7 @@ export const drills: Drill[] = [
           c = rng.int(1, a - 1);
           b = rng.nonZero(-7, 7);
           d = rng.int(1, 6);
-          if (a !== c) break;
+          if (gcd(gcd(b, d), a - c) === 1) break;
         }
         const lhs = poly([[a, "x"], [b, ""]]);
         const rhs = poly([[c, "x"], [d, "y"]]);

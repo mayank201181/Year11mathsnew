@@ -33,10 +33,10 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "trigonometry-3d-m1-q03",
         question: "In triangle {{ABC}}, {{angle A = 53°}}, {{angle B = 68°}} and {{AC = 14}} cm. What is the length of {{BC}} correct to 1 decimal place?",
-        options: ["{{16.2}} cm", "{{13.0}} cm", "{{10.4}} cm", "{{12.1}} cm"],
+        options: ["{{16.3}} cm", "{{13.0}} cm", "{{10.4}} cm", "{{12.1}} cm"],
         answerIndex: 3,
         explanation:
-          "Side {{AC = 14}} cm lies opposite {{angle B = 68°}}, and {{BC}} lies opposite {{angle A = 53°}}. By the Sine Rule, {{BC / (sin 53°) = 14 / (sin 68°)}}, so {{BC = (14 sin 53°)/(sin 68°) = 12.1}} cm. {{16.2}} cm swaps the opposite pairs ({{14 sin 68° / sin 53°}}).",
+          "Side {{AC = 14}} cm lies opposite {{angle B = 68°}}, and {{BC}} lies opposite {{angle A = 53°}}. By the Sine Rule, {{BC / (sin 53°) = 14 / (sin 68°)}}, so {{BC = (14 sin 53°)/(sin 68°) = 12.1}} cm. {{16.3}} cm swaps the opposite pairs ({{14 sin 68° / sin 53°}}).",
         difficulty: "core",
         guideRef: "sine-rule-ambiguous",
         hints: ["Draw triangle {{ABC}} and match each side to its opposite angle.", "Apply the Sine Rule {{BC / (sin 53°) = 14 / (sin 68°)}}."],
@@ -462,7 +462,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{4 sqrt(6)}} cm", "{{(4 sqrt(6))/3}} cm", "{{(8 sqrt(2))/3}} cm", "{{(8 sqrt(6))/3}} cm"],
         answerIndex: 3,
         explanation:
-          "Opposite {{angle KML = 60°}} is {{KL = 8}} cm, and opposite {{angle LKM = 45°}} is {{LM}}. By the Sine Rule, {{LM = (8 sin 45°)/(sin 60°) = (8 * sqrt(2)/2)/(sqrt(3)/2) = (8 sqrt(2))/(sqrt(3)) = (8 sqrt(6))/3}} cm. {{4 sqrt(6)}} cm drops the denominator {{3}} when rationalising {{sqrt(2)/sqrt(3)}}.",
+          "Opposite {{angle KML = 60°}} is {{KL = 8}} cm, and opposite {{angle LKM = 45°}} is {{LM}}. By the Sine Rule, {{LM = (8 sin 45°)/(sin 60°) = (8 * sqrt(2)/2)/(sqrt(3)/2) = (8 sqrt(2))/(sqrt(3)) = (8 sqrt(6))/3}} cm. {{4 sqrt(6)}} cm multiplies {{8 sin 45° = 4 sqrt(2)}} by {{sqrt(3)}} instead of dividing by {{sqrt(3)/2}}.",
         difficulty: "core",
         guideRef: "sine-rule-ambiguous",
         hints: ["Set up {{LM / (sin 45°) = 8 / (sin 60°)}} with exact values {{sin 45° = sqrt(2)/2}} and {{sin 60° = sqrt(3)/2}}.", "Rationalise the denominator of {{(8 sqrt(2))/(sqrt(3))}} by multiplying top and bottom by {{sqrt(3)}}."],
@@ -1004,7 +1004,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "trigonometry-3d-m5-q02",
-        question: "A solid right circular cone has base radius {{9}} cm and vertical height {{12}} cm. What is the angle between the sloping curved edge and the horizontal circular base, to 1 decimal place?",
+        question: "A solid right circular cone has base radius {{9}} cm and vertical height {{12}} cm. What is the angle between the slant edge (the straight line from the apex to the rim) and the horizontal circular base, to 1 decimal place?",
         options: ["{{36.9°}}", "{{48.6°}}", "{{41.4°}}", "{{53.1°}}"],
         answerIndex: 3,
         explanation:

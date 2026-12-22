@@ -2,11 +2,11 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Every time air-traffic radar checks whether a straight flight vector enters a circular storm cell, it is computing the discriminant b² − 4ac of a linear–quadratic simultaneous system in real time.",
+    "Does a straight flight path enter a circular storm cell on the radar? That is a linear–quadratic simultaneous problem: the sign of b² − 4ac tells you whether the path misses the storm, just touches it or cuts through it.",
   didYouKnow: [
     "Around 2000 BCE, Babylonian scribes solved simultaneous equations equivalent to x + y = p and xy = q on clay tablets — essentially completing the square 3,600 years before modern algebraic symbols existed.",
     "The symbols < and > were introduced by English mathematician Thomas Harriot (published in 1631), who designed the narrow point of < to point toward the smaller quantity.",
-    "In computer graphics (ray tracing), rendering a single frame of a 3D movie solves millions of line–sphere simultaneous quadratic equations per second — using b² − 4ac < 0 to skip pixels where a light ray misses a sphere!",
+    "In computer graphics, ray tracing works out where rays of light hit objects. For a sphere, each ray gives a line–sphere quadratic, and b² − 4ac < 0 means the ray misses, so the computer can skip that sphere!",
   ],
   activities: [
     {
@@ -37,13 +37,13 @@ export const extras: TopicExtras = {
   bonusDiagrams: [
     {
       title: "Ray-Tracing a Sphere: Discriminant in Action",
-      svg: '<svg viewBox="0 0 460 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three rays from a camera missing, grazing, and intersecting a sphere corresponding to negative, zero, and positive discriminants"><rect x="6" y="6" width="448" height="158" rx="12" fill="#0f172a"/><circle cx="310" cy="88" r="52" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/><circle cx="48" cy="118" r="7" fill="#fde047"/><text x="48" y="142" font-size="11" font-weight="bold" text-anchor="middle" fill="#fde047">Camera</text><line x1="55" y1="115" x2="300" y2="12" stroke="#f87171" stroke-width="2" stroke-dasharray="5,4"/><text x="150" y="40" font-size="11" font-weight="bold" fill="#fca5a5">Δ &lt; 0 (Miss)</text><line x1="55" y1="118" x2="340" y2="23" stroke="#fbbf24" stroke-width="2.2"/><circle cx="294" cy="39" r="4" fill="#fbbf24"/><text x="448" y="30" font-size="11" font-weight="bold" text-anchor="end" fill="#fde047">Δ = 0 (Tangent)</text><line x1="55" y1="120" x2="420" y2="96" stroke="#4ade80" stroke-width="2.2"/><circle cx="259" cy="107" r="4" fill="#4ade80"/><circle cx="361" cy="100" r="4" fill="#4ade80"/><text x="422" y="114" font-size="11" font-weight="bold" text-anchor="end" fill="#86efac">Δ &gt; 0 (2 hits)</text></svg>',
-      caption: "Every 3D video game shader tests b² − 4ac to see if a light ray misses (Δ < 0), grazes (Δ = 0), or pierces (Δ > 0) an object.",
+      svg: '<svg viewBox="0 0 460 170" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three rays from a camera missing, grazing, and intersecting a sphere corresponding to negative, zero, and positive discriminants"><rect x="6" y="6" width="448" height="158" rx="12" fill="#0f172a"/><circle cx="310" cy="88" r="52" fill="#1e293b" stroke="#38bdf8" stroke-width="2.5"/><circle cx="48" cy="118" r="7" fill="#fde047"/><text x="48" y="142" font-size="11" font-weight="bold" text-anchor="middle" fill="#fde047">Camera</text><line x1="55" y1="115" x2="300" y2="12" stroke="#f87171" stroke-width="2" stroke-dasharray="5,4"/><text x="150" y="40" font-size="11" font-weight="bold" fill="#fca5a5">Δ &lt; 0 (Miss)</text><line x1="55" y1="118" x2="340" y2="23" stroke="#fbbf24" stroke-width="2.2"/><circle cx="294" cy="39" r="4" fill="#fbbf24"/><text x="448" y="30" font-size="11" font-weight="bold" text-anchor="end" fill="#fde047">Δ = 0 (Tangent)</text><line x1="55" y1="120" x2="420" y2="96" stroke="#4ade80" stroke-width="2.2"/><circle cx="259" cy="107" r="4" fill="#4ade80"/><circle cx="361" cy="100" r="4" fill="#4ade80"/><text x="440" y="117" font-size="11" font-weight="bold" text-anchor="end" fill="#86efac">Δ &gt; 0 (2 hits)</text></svg>',
+      caption: "In ray tracing, the sign of b² − 4ac shows whether a light ray misses (Δ < 0), grazes (Δ = 0), or pierces (Δ > 0) a sphere.",
     },
   ],
   history: {
-    title: "Al-Khwarizmi's Six Canonical Quadratics",
+    title: "Al-Khwarizmi's Six Types of Equation",
     story:
-      "In 820 CE in Baghdad, Muhammad ibn Musa al-Khwarizmi wrote Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala — giving us the word 'algebra' from al-jabr ('restoring/completing'). Because negative numbers were not yet accepted as coefficients, he classified quadratics into six separate geometric cases and proved each one by literally completing a physical square!",
+      "Around 820 CE in Baghdad, Muhammad ibn Musa al-Khwarizmi wrote Al-Kitab al-Mukhtasar fi Hisab al-Jabr wal-Muqabala — giving us the word 'algebra' from al-jabr ('restoring/completing'). Because negative numbers were not yet accepted as coefficients, he sorted linear and quadratic equations into six separate types, and justified his rules for the three hardest ones by literally completing a square in a diagram!",
   },
 };

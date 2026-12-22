@@ -76,7 +76,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{(5x + 7)/4}}", "{{(4x + 7)/5}}", "{{5/(4x - 7)}}", "{{(5x - 7)/4}}"],
         answerIndex: 0,
         explanation:
-          "Swap {{x}} and {{y}} in {{y = (4x - 7)/5}}: {{x = (4y - 7)/5 => 5x = 4y - 7 => y = (5x + 7)/4}}. {{5/(4x - 7)}} confuses the inverse function {{f^(-1)(x)}} with the reciprocal {{1/f(x)}}.",
+          "Swap {{x}} and {{y}} in {{y = (4x - 7)/5}}: {{x = (4y - 7)/5 => 5x = 4y - 7 => y = (5x + 7)/4}}. {{5/(4x - 7)}} confuses the inverse function {{f^(-1)(x)}} with the reciprocal {{1/(f(x))}}.",
         difficulty: "core",
         guideRef: "composite-inverse-functions",
         hints: ["Write {{y = (4x - 7)/5}} and swap {{x}} and {{y}}.", "Multiply by {{5}}, add {{7}}, then divide by {{4}}."],
@@ -327,7 +327,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{8/5}}", "{{-8/5}}", "{{5/8}}", "{{2/5}}"],
         answerIndex: 0,
         explanation:
-          "{{f^(-1)(3) = x}} means {{f(x) = 3}}, so solve {{(x + 5)/(2x - 1) = 3 => x + 5 = 6x - 3 => 5x = 8 => x = 8/5}}. {{5/8}} wrongly takes {{1 / f(3) = 1 / (8/5)}}.",
+          "{{f^(-1)(3) = x}} means {{f(x) = 3}}, so solve {{(x + 5)/(2x - 1) = 3 => x + 5 = 6x - 3 => 5x = 8 => x = 8/5}}. {{5/8}} wrongly takes {{1/(f(3)) = 1/(8/5)}}.",
         difficulty: "core",
         guideRef: "composite-inverse-functions",
         hints: ["Use the shortcut: {{f^(-1)(3) = x}} is equivalent to solving {{f(x) = 3}}!", "Multiply both sides of {{(x + 5)/(2x - 1) = 3}} by {{(2x - 1)}}."],
@@ -919,7 +919,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{(3, -8)}}", "{{(-3, 1/8)}}", "{{(8, -3)}}", "{{(-8, 3)}}"],
         answerIndex: 2,
         explanation:
-          "The graph of {{y = f^(-1)(x)}} is the reflection of {{y = f(x)}} in the line {{y = x}}, which swaps {{x}} and {{y}}: {{f(-3) = 8 => f^(-1)(8) = -3}}, giving {{(8, -3)}}. {{(-3, 1/8)}} confuses {{f^(-1)(x)}} with the reciprocal {{1/f(x)}}, and {{(3, -8)}} negates both coordinates without swapping.",
+          "The graph of {{y = f^(-1)(x)}} is the reflection of {{y = f(x)}} in the line {{y = x}}, which swaps {{x}} and {{y}}: {{f(-3) = 8 => f^(-1)(8) = -3}}, giving {{(8, -3)}}. {{(-3, 1/8)}} confuses {{f^(-1)(x)}} with the reciprocal {{1/(f(x))}}, and {{(3, -8)}} negates both coordinates without swapping.",
         difficulty: "core",
         guideRef: "composite-inverse-functions",
         hints: ["Geometrically, {{y = f^(-1)(x)}} reflects {{y = f(x)}} in the line {{y = x}}.", "If {{f(-3) = 8}}, what is {{f^(-1)(8)}}?"],
@@ -1181,7 +1181,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = 1.5}}", "{{x = 4/7}}", "{{x = -3.5}}", "{{x = 3.5}}"],
         answerIndex: 3,
         explanation:
-          "Swap {{x}} and {{y}}: {{x = (7y - 4)/(2y - 3) => 2xy - 3x = 7y - 4 => y(2x - 7) = 3x - 4 => f^(-1)(x) = (3x - 4)/(2x - 7)}}. Setting the denominator {{2x - 7 = 0}} excludes {{x = 3.5}}. {{x = 4/7}} sets the numerator of {{f(x)}} to zero (excluding values for {{1/f(x)}} instead of {{f^(-1)(x)}}).",
+          "Swap {{x}} and {{y}}: {{x = (7y - 4)/(2y - 3) => 2xy - 3x = 7y - 4 => y(2x - 7) = 3x - 4 => f^(-1)(x) = (3x - 4)/(2x - 7)}}. Setting the denominator {{2x - 7 = 0}} excludes {{x = 3.5}}. {{x = 4/7}} sets the numerator of {{f(x)}} to zero (excluding values for {{1/(f(x))}} instead of {{f^(-1)(x)}}).",
         difficulty: "challenge",
         guideRef: "composite-inverse-functions",
         hints: ["Find {{f^(-1)(x)}} first by swapping {{x}} and {{y}} and multiplying up {{(2y - 3)}}.", "Collect all {{y}}-terms on one side and factorise {{y}} out: {{y(2x - 7) = 3x - 4}}.", "Set the denominator of {{f^(-1)(x)}} equal to zero."],
@@ -1206,7 +1206,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{2}}", "{{-2}}", "{{4}}", "{{-4}}"],
         answerIndex: 0,
         explanation:
-          "Substituting {{(3, 8)}} gives {{8 = k/3^2 = k/9 => k = 72}}. At {{x = -6}}, {{y = 72/(-6)^2 = 72/36 = 2}}. {{-2}} wrongly evaluates {{(-6)^2}} as {{-36}} (or treats the curve as {{k/x}}), and {{4}} halves {{8}} instead of dividing by {{2^2 = 4}}.",
+          "Substituting {{(3, 8)}} gives {{8 = k/3^2 = k/9 => k = 72}}. At {{x = -6}}, {{y = 72/(-6)^2 = 72/36 = 2}}. {{-2}} wrongly evaluates {{(-6)^2}} as {{-36}}, {{-4}} treats the curve as {{y = k/x}} (so {{k = 24}} and {{24/(-6) = -4}}), and {{4}} halves {{8}} instead of dividing by {{2^2 = 4}}.",
         difficulty: "core",
         guideRef: "cubic-reciprocal-exponential",
         hints: ["Substitute {{x = 3, y = 8}} into {{y = k/x^2}} to find {{k}}.", "Evaluate {{k/(-6)^2}}, remembering that squaring a negative number gives a positive number."],

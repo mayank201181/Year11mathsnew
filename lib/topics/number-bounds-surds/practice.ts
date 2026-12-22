@@ -170,7 +170,7 @@ export const practice: TopicPractice = {
       solution: [
         "Multiply top and bottom by the conjugate {{(3 - sqrt(5))}}.",
         "Denominator: {{3^2 - (sqrt(5))^2 = 9 - 5 = 4}}.",
-        "{{8(3 - sqrt(5)) / 4 = 2(3 - sqrt(5)) = 6 - 2*sqrt(5)}}.",
+        "{{(8(3 - sqrt(5))) / 4 = 2(3 - sqrt(5)) = 6 - 2*sqrt(5)}}.",
       ],
       difficulty: "core",
       guideRef: "rationalising-denominators",
@@ -292,11 +292,11 @@ export const practice: TopicPractice = {
             "Let {{x = 0.2636363...}}. Multiply by 10 to shift the non-recurring digit: {{10x = 2.636363...}}, and multiply by 1000: {{1000x = 263.636363...}}. Subtracting gives {{1000x - 10x = 990x = 261}}, so {{x = 261 / 990}}. Dividing numerator and denominator by 9 gives {{x = 29 / 110}}.",
           markScheme: [
             {
-              point: "Forms two powers-of-10 multiples with aligned recurring tails (10x = 2.6363... and 1000x = 263.6363...)",
+              point: "Forms two multiples of x with matching recurring tails, e.g. 10x = 2.6363... and 1000x = 263.6363... (x = 0.26363... with 100x = 26.3636... is equally correct)",
               keywords: ["10x", "1000x", "99x = 26.1"],
             },
             {
-              point: "Subtracts to eliminate the infinite decimal tail (990x = 261 or 261/990)",
+              point: "Subtracts to eliminate the infinite decimal tail (990x = 261 or 261/990, or 99x = 26.1)",
               keywords: ["990x", "261"],
             },
             {
@@ -304,7 +304,7 @@ export const practice: TopicPractice = {
               keywords: ["29/110", "29 / 110"],
             },
           ],
-          commonError: "Using 100x − x = 99x when the tenths digit `2` does not recur, or writing 29/110 from a calculator with zero algebraic lines.",
+          commonError: "Treating all three digits as recurring (999x = 263) when the tenths digit `2` does not recur, or writing 29/110 from a calculator with zero algebraic lines.",
           difficulty: "core",
           guideRef: "standard-form-recurring",
           hints: [
@@ -425,7 +425,7 @@ export const practice: TopicPractice = {
           solution: [
             "Multiply top and bottom by {{(4 - sqrt(5))}}.",
             "Denominator: {{4^2 - (sqrt(5))^2 = 16 - 5 = 11}}.",
-            "{{22(4 - sqrt(5)) / 11 = 2(4 - sqrt(5)) = 8 - 2*sqrt(5)}}.",
+            "{{(22(4 - sqrt(5))) / 11 = 2(4 - sqrt(5)) = 8 - 2*sqrt(5)}}.",
           ],
           difficulty: "core",
           guideRef: "rationalising-denominators",
@@ -626,11 +626,11 @@ export const practice: TopicPractice = {
             "Multiply the fraction top and bottom by the conjugate {{3 - sqrt(5)}}: denominator is {{3^2 - (sqrt(5))^2 = 9 - 5 = 4}}, and numerator is {{(3 - 3*sqrt(5))(3 - sqrt(5)) = 9 - 3*sqrt(5) - 9*sqrt(5) + 15 = 24 - 12*sqrt(5)}}, giving {{(24 - 12*sqrt(5)) / 4 = 6 - 3*sqrt(5)}}. Also {{sqrt(45) = sqrt(9 * 5) = 3*sqrt(5)}}. Adding gives {{(6 - 3*sqrt(5)) + 3*sqrt(5) = 6}}, so the value is 6.",
           markScheme: [
             {
-              point: "Multiplies numerator and denominator by conjugate 3 − sqrt(5) with denominator 9 − 5 = 4",
+              point: "Multiplies numerator and denominator by conjugate 3 − sqrt(5) with denominator 9 − 5 = 4 (or puts everything over the common denominator 3 + √5)",
               keywords: ["3 - sqrt(5)", "3 − sqrt(5)", "conjugate", "9 - 5"],
             },
             {
-              point: "Expands numerator to 24 − 12*sqrt(5) and simplifies fraction to 6 − 3*sqrt(5)",
+              point: "Expands numerator to 24 − 12*sqrt(5) and simplifies fraction to 6 − 3*sqrt(5) (or reaches (18 + 6√5)/(3 + √5))",
               keywords: ["24 - 12", "24 − 12", "6 - 3", "6 − 3"],
             },
             {
@@ -638,7 +638,7 @@ export const practice: TopicPractice = {
               keywords: ["3*sqrt(5)", "3 sqrt(5)", "3√5", "9 * 5", "9 × 5"],
             },
             {
-              point: "Cancels −3*sqrt(5) + 3*sqrt(5) to conclude the integer value is 6",
+              point: "Cancels −3*sqrt(5) + 3*sqrt(5) (or the common factor 3 + √5) to conclude the integer value is 6",
               keywords: ["= 6", "is 6", "equals 6", "value 6"],
             },
           ],
@@ -722,7 +722,7 @@ export const practice: TopicPractice = {
           solution: [
             "Multiply top and bottom by {{(2*sqrt(6) + 3)}}.",
             "Denominator: {{(2*sqrt(6))^2 - 3^2 = 24 - 9 = 15}}.",
-            "Cancel {{15}}: {{15(2*sqrt(6) + 3) / 15 = 3 + 2*sqrt(6)}}.",
+            "Cancel {{15}}: {{(15(2*sqrt(6) + 3)) / 15 = 3 + 2*sqrt(6)}}.",
           ],
           commonError: "Evaluating (2√6)² as 12 instead of 24.",
           difficulty: "core",
@@ -742,7 +742,7 @@ export const practice: TopicPractice = {
           ],
           solution: [
             "Divide: {{x = 9 / (sqrt(7) - 2)}}.",
-            "Multiply top and bottom by {{(sqrt(7) + 2)}}: {{x = 9(sqrt(7) + 2) / (7 - 4) = 3(sqrt(7) + 2) = 6 + 3*sqrt(7)}}.",
+            "Multiply top and bottom by {{(sqrt(7) + 2)}}: {{x = (9(sqrt(7) + 2)) / (7 - 4) = 3(sqrt(7) + 2) = 6 + 3*sqrt(7)}}.",
           ],
           difficulty: "core",
           guideRef: "rationalising-denominators",
@@ -783,7 +783,7 @@ export const practice: TopicPractice = {
               keywords: ["6x - 3", "2x + 4", "3^(1/2)", "3^0.5"],
             },
             {
-              point: "Combines right-hand side exponent by subtracting 1/2 to get 2x + 7/2 (or 2x + 3.5)",
+              point: "Combines the √3 correctly: subtracts 1/2 on the right to get 2x + 7/2 (or 2x + 3.5), or multiplies both sides by √3 to get 6x − 5/2 = 2x + 4",
               keywords: ["7/2", "3.5", "4 - 1/2", "4 - 0.5"],
             },
             {
@@ -953,7 +953,7 @@ export const practice: TopicPractice = {
       question: "Solve {{4^(2x + 1) = 8 * sqrt(2) * 2^x}}.",
       answer: { type: "number", value: 0.5, display: "{{1/2}}" },
       traps: [
-        { spec: { type: "number", value: 0.75 }, feedback: "Remember 4^(2x + 1) = (2^2)^(2x + 1) = 2^(4x + 2), not 2^(4x + 1)." },
+        { spec: {"type":"number","value":0.8333,"tolerance":0.005}, feedback: "Remember 4^(2x + 1) = (2^2)^(2x + 1) = 2^(4x + 2), not 2^(4x + 1)." },
       ],
       solution: [
         "Rewrite every factor in base 2: {{(2^2)^(2x + 1) = 2^3 * 2^(1/2) * 2^x}}.",

@@ -271,10 +271,10 @@ function LineCircleIntersectionLab() {
             <PlaneGrid plane={plane} step={1} labels={false} />
             {[-5, 5].map((v) => (
               <g key={v}>
-                <text x={plane.px(v)} y={plane.py(0) + 13} fontSize={10} textAnchor="middle" className="fill-ink-2">
+                <text x={plane.px(v) + (v > 0 ? 5 : -5)} y={plane.py(0) + 13} fontSize={10} textAnchor={v > 0 ? "start" : "end"} className="fill-ink-2">
                   {v}
                 </text>
-                <text x={plane.px(0) - 6} y={plane.py(v) + 3} fontSize={10} textAnchor="end" className="fill-ink-2">
+                <text x={plane.px(0) - 6} y={plane.py(v) + (v > 0 ? -5 : 13)} fontSize={10} textAnchor="end" className="fill-ink-2">
                   {v}
                 </text>
               </g>

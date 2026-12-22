@@ -41,7 +41,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "calculus-kinematics-p3-q02",
         question:
-          "A curve has equation {{y = (2x - 5)(x + 3) + 16/sqrt(x)}} for {{x > 0}}. Show clear algebraic working to find {{dy/dx}} and evaluate {{dy/dx}} when {{x = 4}}.",
+          "**Extension (not on the 4MA1 specification).** A curve has equation {{y = (2x - 5)(x + 3) + 16/sqrt(x)}} for {{x > 0}}. Show clear algebraic working to find {{dy/dx}} and evaluate {{dy/dx}} when {{x = 4}}.",
         marks: 3,
         modelAnswer:
           "Expand the product and write the root in index form first: {{y = 2x^2 + 6x - 5x - 15 + 16x^(-1/2) = 2x^2 + x - 15 + 16x^(-1/2)}}. Differentiating term-by-term gives {{dy/dx = 4x + 1 - 8x^(-3/2) = 4x + 1 - 8/(x sqrt(x))}}. At {{x = 4}}, {{4^(3/2) = (sqrt(4))^3 = 8}}, so {{dy/dx = 4(4) + 1 - 8/8 = 17 - 1 = 16}}.",
@@ -114,19 +114,19 @@ export const morePapers: Paper[] = [
           "At {{x = 3}}, {{y = 2(9) - 27 + 12 = 3}}, giving the point {{(3, 3)}}. Differentiating gives {{dy/dx = 4x - 9}}, so at {{x = 3}} the tangent gradient is {{m_T = 12 - 9 = 3}}. Because the normal is perpendicular to the tangent, its gradient is {{m_N = -1/3}}. Using {{y - 3 = (-1/3)(x - 3)}} and multiplying through by {{3}} gives {{3y - 9 = -x + 3}}, which rearranges to {{x + 3y - 12 = 0}}.",
         markScheme: [
           {
-            point: "Evaluates y(3) = 3 and differentiates accurately to dy/dx = 4x − 9",
-            keywords: ["4x - 9", "(3, 3)"],
+            point: "Differentiates to dy/dx = 4x − 9 and finds the tangent gradient 3 at x = 3",
+            keywords: ["4x - 9"],
           },
           {
-            point: "Finds tangent gradient 3 and takes negative reciprocal m_N = −1/3",
+            point: "Takes the negative reciprocal to get the normal gradient m_N = −1/3",
             keywords: ["-1/3"],
           },
           {
-            point: "Forms normal equation y − 3 = (−1/3)(x − 3) (or y = −1/3 x + 4)",
+            point: "Finds the point (3, 3) and forms the normal equation y − 3 = (−1/3)(x − 3) (or y = −1/3 x + 4)",
             keywords: ["y - 3 = (-1/3)(x - 3)", "3y - 9 = -x + 3", "y = -1/3 x + 4"],
           },
           {
-            point: "Rearranges cleanly into integer form x + 3y − 12 = 0 (or −x − 3y + 12 = 0)",
+            point: "Rearranges into integer form x + 3y − 12 = 0 (or any integer multiple of it, e.g. −x − 3y + 12 = 0)",
             keywords: ["x + 3y - 12 = 0", "-x - 3y + 12 = 0"],
           },
         ],
@@ -143,7 +143,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "calculus-kinematics-p3-q05",
         question:
-          "A curve has equation {{y = 2x^3 - 3x^2 - 12x + 8}}. Find the coordinates of both stationary points on the curve, and use the second derivative to determine the nature of each stationary point.",
+          "A curve has equation {{y = 2x^3 - 3x^2 - 12x + 8}}. Find the coordinates of both stationary points on the curve, and determine the nature of each one, giving a reason.",
         marks: 5,
         modelAnswer:
           "Differentiating gives {{dy/dx = 6x^2 - 6x - 12}}. At a stationary point, {{dy/dx = 0}}, so {{6(x^2 - x - 2) = 6(x - 2)(x + 1) = 0}}, yielding {{x = -1}} and {{x = 2}}. Substituting into the original curve: at {{x = -1}}, {{y = -2 - 3 + 12 + 8 = 15}} giving {{(-1, 15)}}; at {{x = 2}}, {{y = 16 - 12 - 24 + 8 = -12}} giving {{(2, -12)}}. Differentiating again gives {{(d^2 y)/(dx^2) = 12x - 6}}. At {{x = -1}}, {{(d^2 y)/(dx^2) = -18 < 0}}, proving {{(-1, 15)}} is a peak (max); at {{x = 2}}, {{(d^2 y)/(dx^2) = 18 > 0}}, proving {{(2, -12)}} is a trough (min).",
@@ -161,12 +161,12 @@ export const morePapers: Paper[] = [
             keywords: ["(2, -12)", "y = -12"],
           },
           {
-            point: "Computes second derivative d²y/dx² = 12x − 6",
-            keywords: ["12x - 6"],
+            point: "Uses a valid test for the nature: second derivative d²y/dx² = 12x − 6, or the sign of dy/dx either side, or the shape of a positive cubic",
+            keywords: ["12x - 6","positive cubic","either side"],
           },
           {
-            point: "Evaluates −18 < 0 (local maximum at (−1, 15)) and 18 > 0 (local minimum at (2, −12))",
-            keywords: ["-18 < 0", "18 > 0", "-18"],
+            point: "Concludes that (−1, 15) is the local maximum and (2, −12) is the local minimum (−18 < 0 and 18 > 0 if the second derivative is used)",
+            keywords: ["-18 < 0","18 > 0","-18","(-1, 15) is the local max","(-1, 15) is a local max","(-1, 15) is the max","(-1, 15) is a max"],
           },
         ],
         commonError:
@@ -182,36 +182,15 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "calculus-kinematics-p3-q06",
         question:
-          "A closed rectangular storage box has base width {{x}} cm, base length {{3x}} cm, and height {{h}} cm. Its total surface area (all {{6}} faces) is {{648}} cm².\n\n(a) Show clearly that the volume {{V}} cm³ of the box is given by {{V = 243x - 9/4 x^3}}.\n(b) Use calculus to find the value of {{x}} that maximises {{V}}, calculate this maximum volume, and prove that it is a maximum.",
+          "A closed rectangular storage box has base width {{x}} cm, base length {{3x}} cm, and height {{h}} cm. Its total surface area (all {{6}} faces) is {{648}} cm².\n\n(a) Show clearly that the volume {{V}} cm³ of the box is given by {{V = 243x - 9/4 x^3}}.\n(b) Use calculus to find the value of {{x}} that maximises {{V}}, calculate this maximum volume, and explain why it is a maximum.",
         diagram:
           '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180" role="img" aria-label="Closed rectangular storage box of base width x cm, base length 3x cm, and height h cm"><rect x="0" y="0" width="380" height="180" rx="12" fill="#f8fafc"/><polygon points="75,65 245,65 295,35 125,35" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><rect x="75" y="65" width="170" height="80" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/><polygon points="245,65 295,35 295,115 245,145" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/><text x="160" y="164" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">3x cm</text><text x="285" y="142" font-size="13" font-weight="bold" fill="#1e3a8a">x cm</text><text x="312" y="80" font-size="13" font-weight="bold" fill="#b91c1c">h cm</text></svg>',
-        marks: 5,
+        marks: 6,
         modelAnswer:
           "(a) Summing all six faces gives {{2(3x^2) + 2(xh) + 2(3xh) = 6x^2 + 8xh = 648}}. Rearranging gives {{8xh = 648 - 6x^2}}, so {{h = (648 - 6x^2)/(8x) = (324 - 3x^2)/(4x)}}. Substituting into {{V = 3x^2 h}} gives {{V = 3x^2((324 - 3x^2)/(4x)) = (3x/4)(324 - 3x^2) = 243x - 9/4 x^3}}.\n(b) Differentiating gives {{dV/dx = 243 - 27/4 x^2}}. At a stationary point {{dV/dx = 0}}, so {{27/4 x^2 = 243 => x^2 = 36 => x = 6}} cm (rejecting {{-6}} since {{x > 0}}). Evaluating the peak capacity gives {{V = 243(6) - 9/4(216) = 1458 - 486 = 972}} cm³. Since {{(d^2 V)/(dx^2) = -27/2 x}}, at {{x = 6}} we have {{-81 < 0}}, proving it is a peak (max).",
-        markScheme: [
-          {
-            point: "Forms surface area equation 6x² + 8xh = 648 and makes h the subject",
-            keywords: ["6x^2 + 8xh", "324 - 3x^2", "(648 - 6x^2)/(8x)"],
-          },
-          {
-            point: "Substitutes h into V = 3x²h with visible algebraic simplification",
-            keywords: ["3x^2 h", "(3x/4)(324 - 3x^2)", "3x^2("],
-          },
-          {
-            point: "Differentiates to dV/dx = 243 − (27/4)x² and equates to 0",
-            keywords: ["243 - 27/4 x^2", "243 - (27/4)x^2", "27/4 x^2 = 243"],
-          },
-          {
-            point: "Solves x² = 36 to find x = 6 cm and calculates maximum volume 972 cm³",
-            keywords: ["x = 6", "972"],
-          },
-          {
-            point: "Justifies maximum using d²V/dx² = −(27/2)x giving −81 < 0",
-            keywords: ["-81", "-27/2", "negative"],
-          },
-        ],
+        markScheme: [{"point":"Forms surface area equation 6x² + 8xh = 648 and makes h the subject","keywords":["6x^2 + 8xh","324 - 3x^2","(648 - 6x^2)/(8x)"]},{"point":"Substitutes h into V = 3x²h with visible algebraic simplification","keywords":["3x^2 h","(3x/4)(324 - 3x^2)","3x^2("]},{"point":"Differentiates to dV/dx = 243 − (27/4)x² and equates to 0","keywords":["243 - 27/4 x^2","243 - (27/4)x^2","27/4 x^2 = 243"]},{"point":"Solves x² = 36 to find x = 6 cm","keywords":["x = 6"]},{"point":"Calculates maximum volume 972 cm³","keywords":["972"]},{"point":"Justifies the maximum: d²V/dx² = −(27/2)x = −81 < 0, or dV/dx changes from + to − at x = 6, or V is a negative cubic so its right-hand turning point is the maximum","keywords":["-81","-27/2","negative","+ to -"]}],
         commonError:
-          "Counting only 3 faces instead of 6 in the surface area constraint, stopping at x = 6 without finding V = 972, or omitting the second-derivative proof.",
+          "Counting only 3 faces instead of 6 in the surface area constraint, stopping at x = 6 without finding V = 972, or giving no reason why it is a maximum.",
         difficulty: "core",
         guideRef: "stationary-points-optimisation",
         hints: [
@@ -335,7 +314,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "calculus-kinematics-p3-q10",
         question:
-          "A curve has equation {{y = 4x + 16/x - 5}} for {{x != 0}}.\n\n(a) Find the coordinates of both stationary points on the curve.\n(b) Use the second derivative to determine the nature of each stationary point, explaining why the local minimum has a **larger** {{y}}-coordinate than the local maximum.",
+          "A curve has equation {{y = 4x + 16/x - 5}} for {{x != 0}}.\n\n(a) Find the coordinates of both stationary points on the curve.\n(b) Determine the nature of each stationary point, giving a reason, and explain why the local minimum has a **larger** {{y}}-coordinate than the local maximum.",
         marks: 5,
         modelAnswer:
           "(a) Rewriting {{y = 4x + 16x^(-1) - 5}} and differentiating gives {{dy/dx = 4 - 16x^(-2) = 4 - 16/x^2}}. Setting {{dy/dx = 0}} gives {{4x^2 = 16 => x^2 = 4}}, so {{x = 2}} or {{x = -2}}. Substituting into {{y}}: at {{x = 2}}, {{y = 8 + 8 - 5 = 11}} giving {{(2, 11)}}; at {{x = -2}}, {{y = -8 - 8 - 5 = -21}} giving {{(-2, -21)}}.\n(b) Differentiating again yields {{(d^2 y)/(dx^2) = 32x^(-3) = 32/x^3}}. At {{x = 2}}, {{32/8 = 4 > 0}} so {{(2, 11)}} is a local minimum; at {{x = -2}}, {{32/(-8) = -4 < 0}} so {{(-2, -21)}} is a local maximum. The minimum lies above the maximum because the curve has a vertical asymptote at {{x = 0}} splitting the graph into two separate branches, and local extrema only compare nearby points on the same branch.",
@@ -353,8 +332,8 @@ export const morePapers: Paper[] = [
             keywords: ["(2, 11)", "(-2, -21)"],
           },
           {
-            point: "Finds d²y/dx² = 32/x³, evaluating +4 > 0 (min at (2, 11)) and −4 < 0 (max at (−2, −21))",
-            keywords: ["32/x^3", "32x^(-3)"],
+            point: "Shows that (2, 11) is a local minimum and (−2, −21) is a local maximum with a valid reason: d²y/dx² = 32/x³ (+4 > 0 and −4 < 0), or the sign of dy/dx either side, or the shape of each branch",
+            keywords: ["32/x^3","32x^(-3)","either side","∪"],
           },
           {
             point: "Explains that x = 0 is a vertical asymptote / discontinuity separating two branches",
@@ -381,7 +360,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "calculus-kinematics-p4-q01",
         question:
-          "Given that {{y = (4x - 1)(x^2 + 3)}} for all real {{x}}, expand the brackets first and find {{dy/dx}} and {{(d^2 y)/(dx^2)}}.",
+          "**Extension (not on the 4MA1 specification).** Given that {{y = (4x - 1)(x^2 + 3)}} for all real {{x}}, expand the brackets first and find {{dy/dx}} and {{(d^2 y)/(dx^2)}}.",
         marks: 3,
         modelAnswer:
           "Expanding the product BEFORE differentiating gives {{y = 4x^3 + 12x - x^2 - 3 = 4x^3 - x^2 + 12x - 3}}. Differentiating term-by-term gives {{dy/dx = 12x^2 - 2x + 12}}. Differentiating a second time gives {{(d^2 y)/(dx^2) = 24x - 2}}.",
@@ -413,7 +392,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "calculus-kinematics-p4-q02",
         question:
-          "Given that {{y = (3x + 2)^2 / (x sqrt(x))}} for {{x > 0}}, express {{y}} as a sum of powers of {{x}} and hence find {{dy/dx}} in index form.",
+          "**Extension (not on the 4MA1 specification).** Given that {{y = (3x + 2)^2 / (x sqrt(x))}} for {{x > 0}}, express {{y}} as a sum of powers of {{x}} and hence find {{dy/dx}} in index form.",
         marks: 4,
         modelAnswer:
           "Expand the numerator to {{9x^2 + 12x + 4}} and write the denominator as {{x * x^(1/2) = x^(3/2)}}. Dividing each term by {{x^(3/2)}} (subtracting {{3/2}} from each power) yields {{y = 9x^(1/2) + 12x^(-1/2) + 4x^(-3/2)}}. Differentiating term-by-term gives {{dy/dx = (9/2)x^(-1/2) - 6x^(-3/2) - 6x^(-5/2)}}.",
@@ -494,11 +473,11 @@ export const morePapers: Paper[] = [
             keywords: ["3x^2 - 12x - 15", "(x - 5)(x + 1)"],
           },
           {
-            point: "Solves quadratic inequality f'(x) < 0 to state −1 < x < 5",
+            point: "Solves quadratic inequality f'(x) < 0 to state −1 < x < 5 (accept −1 ≤ x ≤ 5)",
             keywords: ["-1 < x < 5"],
           },
           {
-            point: "Identifies x = 5 as the minimum using f''(x) = 6x − 12 (18 > 0) or gradient sign change",
+            point: "Identifies x = 5, not x = −1, as the local minimum (no reason is required; e.g. f''(5) = 18 > 0, gradient changes from − to +, or right-hand turning point of a positive cubic)",
             keywords: ["6x - 12", "18 > 0", "- to +", "x = 5"],
           },
           {
@@ -520,27 +499,10 @@ export const morePapers: Paper[] = [
         id: "calculus-kinematics-p4-q05",
         question:
           "A particle {{P}} moves along a straight line so that its velocity {{v}} m/s at time {{t}} seconds ({{t >= 0}}) is given by {{v = 24t - 3t^2 - 21}}.\n\n(a) Find the range of values of {{t}} for which {{P}} is moving in the positive direction.\n(b) Use calculus to find the **maximum velocity** reached by {{P}}, justifying why it is a maximum.",
-        marks: 4,
+        marks: 5,
         modelAnswer:
           "(a) Moving in the positive direction requires {{v > 0}}, so {{-3t^2 + 24t - 21 > 0}}. Dividing by {{-3}} reverses the inequality to {{t^2 - 8t + 7 < 0}}, which factorises to {{(t - 1)(t - 7) < 0}}, giving {{1 < t < 7}}.\n(b) Stationary velocity occurs when {{a = dv/dt = 24 - 6t = 0}}, giving {{t = 4}} s. Substituting {{t = 4}} gives maximum velocity {{v(4) = 24(4) - 3(16) - 21 = 96 - 48 - 21 = 27}} m/s. Since {{(d^2 v)/(dt^2) = -6 < 0}}, this turning point is confirmed as a peak (max).",
-        markScheme: [
-          {
-            point: "Rearranges v > 0 to t² − 8t + 7 < 0 and factorises to (t − 1)(t − 7) < 0",
-            keywords: ["(t - 1)(t - 7)", "t^2 - 8t + 7"],
-          },
-          {
-            point: "States correct positive-direction interval 1 < t < 7",
-            keywords: ["1 < t < 7"],
-          },
-          {
-            point: "Differentiates velocity to a = 24 − 6t and sets a = 0 to find t = 4 s",
-            keywords: ["24 - 6t", "t = 4"],
-          },
-          {
-            point: "Evaluates maximum velocity 27 m/s and justifies via d²v/dt² = −6 < 0",
-            keywords: ["27", "-6 < 0"],
-          },
-        ],
+        markScheme: [{"point":"Rearranges v > 0 to t² − 8t + 7 < 0 and factorises to (t − 1)(t − 7) < 0","keywords":["(t - 1)(t - 7)","t^2 - 8t + 7"]},{"point":"States correct positive-direction interval 1 < t < 7","keywords":["1 < t < 7"]},{"point":"Differentiates velocity to a = 24 − 6t and sets a = 0 to find t = 4 s","keywords":["24 - 6t","t = 4"]},{"point":"Evaluates the maximum velocity as 27 m/s","keywords":["27"]},{"point":"Gives a valid reason why it is a maximum: d²v/dt² = −6 < 0, or dv/dt changes from + to −, or v is a quadratic with a negative t² term (∩-shaped graph)","keywords":["-6 < 0","+ to -","negative quadratic","∩"]}],
         commonError:
           "Forgetting to flip the inequality sign when dividing by −3, or stopping at t = 4 without computing v(4) = 27 m/s.",
         difficulty: "core",
@@ -578,8 +540,8 @@ export const morePapers: Paper[] = [
             keywords: ["12/(4 + pi)", "x(4 + pi)"],
           },
           {
-            point: "Proves maximum via d²A/dx² = −4 − π < 0",
-            keywords: ["-4 - pi", "-(4 + pi)"],
+            point: "Justifies the maximum: d²A/dx² = −4 − π < 0, or dA/dx changes from + to −, or A is a quadratic with a negative x² term (∩-shaped graph)",
+            keywords: ["-4 - pi","-(4 + pi)","negative quadratic","+ to -","∩"],
           },
         ],
         commonError:
@@ -664,7 +626,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Equating displacements s_A = s_B instead of velocities v_A = v_B, or forgetting to divide by t only after factoring out t = 0.",
+          "Equating displacements s_A = s_B instead of velocities v_A = v_B, or cancelling t from 3t² = 12t without noting that t = 0 is also a solution.",
         difficulty: "challenge",
         guideRef: "kinematics-calculus",
         hints: [
@@ -699,8 +661,8 @@ export const morePapers: Paper[] = [
             keywords: ["r = 4", "64 pi"],
           },
           {
-            point: "Proves maximum via d²V/dr² = −3πr giving −12π < 0 at r = 4",
-            keywords: ["-3 pi r", "-12 pi"],
+            point: "Justifies the maximum: d²V/dr² = −3πr = −12π < 0 at r = 4, or dV/dr changes from + to −, or V is a negative cubic so its right-hand turning point is the maximum",
+            keywords: ["-3 pi r","-12 pi","negative cubic","+ to -"],
           },
         ],
         commonError:

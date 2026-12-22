@@ -2,10 +2,10 @@ import type { TopicExtras } from "../types.ts";
 
 export const extras: TopicExtras = {
   hook:
-    "Why does {{y = f(x + 5)}} drag a graph *left* instead of right, and how did a nine-year-old schoolboy sum {{1 + 2 + ... + 100}} in three seconds flat while the rest of his class scribbled on slates?",
+    "Why does {{y = f(x + 5)}} drag a graph *left* instead of right, and how is a young schoolboy said to have summed {{1 + 2 + ... + 100}} in moments while the rest of his class scribbled on slates?",
   didYouKnow: [
     "If {{f}} puts on your socks and {{g}} puts on your shoes, then {{gf}} works fine — and its inverse {{(gf)^(-1) = f^(-1)g^(-1)}} takes off your shoes *first*, then your socks! Mathematicians call this the **Socks-and-Shoes Theorem** for composite inverses.",
-    "Every rational function {{f(x) = (ax + b)/(cx - a)}} (where the denominator's constant is the negative of the numerator's {{x}}-coefficient, like {{(2x + 5)/(x - 2)}}) is **self-inverse**: {{f(f(x)) = x}} for every valid {{x}}!",
+    "Every rational function {{f(x) = (ax + b)/(cx - a)}} (where the denominator's constant is the negative of the numerator's {{x}}-coefficient, like {{(2x + 5)/(x - 2)}}) is **self-inverse** as long as {{a^2 + bc != 0}}: {{f(f(x)) = x}} for every valid {{x}}!",
     "The sum of the first {{n}} odd numbers {{1 + 3 + 5 + ... + (2n - 1)}} is an arithmetic series with {{a = 1}} and {{d = 2}}: {{S_n = (n/2)(2 + 2n - 2) = n^2}} — every partial sum is a perfect square!",
     "A hyperbola {{y = k/x}} is actually a rotated conic section: slice a double cone vertically and rotate the axes {{45°}}, and you get {{xy = k}}.",
   ],
@@ -15,7 +15,7 @@ export const extras: TopicExtras = {
       emoji: "🪞",
       materials: ["Paper", "Pen", "Calculator or Desmos"],
       steps: [
-        "Pick any three non-zero integers {{a}}, {{b}} and {{c}}, and build {{f(x) = (ax + b)/(cx - a)}} (for example {{f(x) = (3x + 7)/(x - 3)}}).",
+        "Pick any three non-zero integers {{a}}, {{b}} and {{c}} with {{a^2 + bc != 0}}, and build {{f(x) = (ax + b)/(cx - a)}} (for example {{f(x) = (3x + 7)/(x - 3)}}).",
         "Choose a secret starting number like {{x = 5}} (avoiding {{x = a/c}}), compute {{f(5)}}, and then plug that output straight back into {{f}}!",
         "Now swap {{x}} and {{y}} algebraically to prove why {{f^(-1)(x)}} is identical to {{f(x)}}, and check its symmetry across the line {{y = x}}.",
       ],
@@ -44,8 +44,8 @@ export const extras: TopicExtras = {
     },
   ],
   history: {
-    title: "Brunswick, 1786: Nine-Year-Old Gauss Stuns Herr Büttner",
+    title: "Brunswick, 1780s: The Legend of Young Gauss and Herr Büttner",
     story:
-      "When schoolmaster J. G. Büttner ordered his noisy primary class in Brunswick to sum the integers from 1 to 100 hoping for an hour of peace, nine-year-old Carl Friedrich Gauss laid his slate on the desk almost immediately with a single number written on it: 5050. Spotting 50 symmetric pairs of 101 launched a lifetime in which Gauss transformed number theory, astronomy, magnetism and differential geometry.",
+      "The story goes that when schoolmaster J. G. Büttner ordered his noisy primary class in Brunswick to sum the integers from 1 to 100 hoping for an hour of peace, young Carl Friedrich Gauss laid his slate on the desk almost immediately with a single number written on it: 5050. (The earliest account mentions only “an arithmetic series”; later writers added the numbers.) The trick is to spot 50 symmetric pairs of 101. Gauss went on to transform number theory, astronomy, magnetism and differential geometry.",
   },
 };

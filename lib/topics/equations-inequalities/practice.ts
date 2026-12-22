@@ -78,7 +78,7 @@ export const practice: TopicPractice = {
       solution: [
         "Let adult {{= a}} and child {{= c}}: {{2a + 3c = 43}} and {{3a + 2c = 47}}.",
         "Multiply the first by {{2}} ({{4a + 6c = 86}}) and the second by {{3}} ({{9a + 6c = 141}}).",
-        "Subtract: {{5a = 55 => a = \\$11}}.",
+        "Subtract: {{5a = 55 => a = $11}}.",
       ],
       difficulty: "core",
       guideRef: "linear-simultaneous",
@@ -189,7 +189,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "equations-inequalities-p1-q02",
           question: "Solve {{3x^2 - 7x - 5 = 0}}. Give the **positive** solution correct to 2 decimal places.",
-          answer: { type: "number", value: 2.91, tolerance: 0.01, allowFraction: false },
+          answer: { type: "number", value: 2.91, tolerance: 0.005, allowFraction: false },
           traps: [
             { spec: { type: "number", value: 0.57, tolerance: 0.02 }, feedback: "Remember −b when b = −7 is −(−7) = +7, not −7!" },
             { spec: { type: "number", value: 8.72, tolerance: 0.02 }, feedback: "Divide by 2a = 2(3) = 6, not just 2!" },
@@ -372,8 +372,8 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Multiply both sides by {{-1}} and reverse the inequality sign: {{x^2 + x - 12 > 0}}. Factorising gives {{(x + 4)(x - 3) > 0}}, so the critical values are {{-4}} and {{3}}. Sketching a U-shaped parabola above the axis gives two separate tails: {{x < -4}} or {{x > 3}}.",
           markScheme: [
-            { point: "Multiplies by −1 to make +x² and reverses < to > (x² + x − 12 > 0)", keywords: ["x^2 + x - 12 > 0", "reverse", "flip"] },
-            { point: "Factorises into (x + 4)(x − 3)", keywords: ["(x + 4)(x - 3)", "(x - 3)(x + 4)"] },
+            { point: "Rearranges to x² + x − 12 > 0, reversing < to > (or keeps 12 − x − x² < 0 and uses an n-shaped parabola)", keywords: ["x^2 + x - 12 > 0", "reverse", "flip"] },
+            { point: "Factorises into (x + 4)(x − 3) or an equivalent such as (4 + x)(3 − x), or uses the quadratic formula", keywords: ["(x + 4)(x - 3)", "(x - 3)(x + 4)"] },
             { point: "Identifies critical values −4 and 3", keywords: ["-4", "critical"] },
             { point: "Writes two separate outer tails: x < −4 or x > 3", keywords: ["x < -4", "x > 3"] },
           ],
@@ -390,9 +390,9 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Substitute {{y = 2x - 5}} into {{x^2 + y^2 = 5}}: {{x^2 + (2x - 5)^2 = 5 => x^2 + 4x^2 - 20x + 25 = 5 => 5x^2 - 20x + 20 = 0}}. Dividing by {{5}} gives {{x^2 - 4x + 4 = 0}}, which factorises as {{(x - 2)^2 = 0}} (or discriminant {{(-4)^2 - 4(1)(4) = 0}}). Because there is exactly one repeated root {{x = 2}}, the line is a tangent. At {{x = 2}}, {{y = 2(2) - 5 = -1}}, so the point of contact is {{(2, -1)}}.",
           markScheme: [
-            { point: "Substitutes y = 2x − 5 to form x² + (2x − 5)² = 5", keywords: ["(2x - 5)^2", "4x^2 - 20x + 25"] },
-            { point: "Simplifies to 5x² − 20x + 20 = 0 or x² − 4x + 4 = 0", keywords: ["5x^2 - 20x + 20", "x^2 - 4x + 4"] },
-            { point: "Shows repeated factor (x − 2)² = 0 or zero discriminant to prove tangency", keywords: ["(x - 2)^2", "repeated", "discriminant"] },
+            { point: "Substitutes the line into the circle, e.g. x² + (2x − 5)² = 5", keywords: ["(2x - 5)^2", "4x^2 - 20x + 25"] },
+            { point: "Simplifies to a correct quadratic, e.g. 5x² − 20x + 20 = 0 or x² − 4x + 4 = 0 (in y: y² + 2y + 1 = 0)", keywords: ["5x^2 - 20x + 20", "x^2 - 4x + 4"] },
+            { point: "Shows a repeated root, e.g. (x − 2)² = 0, or a zero discriminant, to prove tangency", keywords: ["(x - 2)^2", "repeated", "discriminant"] },
             { point: "States point of contact (2, −1)", keywords: ["(2, -1)", "y = -1"] },
           ],
           commonError: "Solving for (2, −1) without explicitly stating why one repeated root / zero discriminant proves tangency.",
@@ -411,7 +411,7 @@ export const practice: TopicPractice = {
             { point: "Clears denominators: 5(x + 3) + 2(2x − 1) = (2x − 1)(x + 3)", keywords: ["5(x + 3)", "2(2x - 1)"] },
             { point: "Expands both sides: 9x + 13 and 2x² + 5x − 3", keywords: ["9x + 13", "2x^2 + 5x - 3"] },
             { point: "Rearranges to 2x² − 4x − 16 = 0 or x² − 2x − 8 = 0", keywords: ["2x^2 - 4x - 16", "x^2 - 2x - 8"] },
-            { point: "Factorises into (x − 4)(x + 2) = 0", keywords: ["(x - 4)(x + 2)", "(x + 2)(x - 4)"] },
+            { point: "Solves the quadratic by a correct shown method, e.g. (x − 4)(x + 2) = 0 or the quadratic formula", keywords: ["(x - 4)(x + 2)", "(x + 2)(x - 4)"] },
             { point: "Finds both solutions x = 4 and x = −2", keywords: ["x = 4", "x = -2"] },
           ],
           commonError: "Leaving the RHS as 1 instead of multiplying it by (2x − 1)(x + 3).",
@@ -446,7 +446,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "equations-inequalities-p2-q02",
           question: "Solve {{2x^2 + 9x - 7 = 0}}. Give the **negative** solution correct to 3 significant figures.",
-          answer: { type: "number", value: -5.18, tolerance: 0.01, allowFraction: false },
+          answer: { type: "number", value: -5.18, tolerance: 0.005, allowFraction: false },
           traps: [
             { spec: { type: "number", value: -3.5, tolerance: 0.02 }, feedback: "Watch −4ac: −4(2)(−7) = +56, so b² − 4ac = 81 + 56 = 137, not 81 − 56 = 25!" },
           ],
@@ -632,10 +632,10 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Rearrange the linear equation to {{y = 2x - 3}} and substitute into the curve: {{x^2 + (2x - 3)^2 - x(2x - 3) = 21}}. Expanding gives {{x^2 + 4x^2 - 12x + 9 - 2x^2 + 3x = 21}}, which simplifies to {{3x^2 - 9x - 12 = 0}}, or {{x^2 - 3x - 4 = 0}}. Factorising gives {{(x - 4)(x + 1) = 0}}, so {{x = 4}} or {{x = -1}}. Substituting into {{y = 2x - 3}}: when {{x = 4}}, {{y = 5}}; when {{x = -1}}, {{y = -5}}. Solutions: {{(4, 5)}} and {{(-1, -5)}}.",
           markScheme: [
-            { point: "Rearranges linear equation to y = 2x − 3", keywords: ["2x - 3"] },
-            { point: "Substitutes into quadratic curve including (2x − 3)²", keywords: ["(2x - 3)^2", "4x^2 - 12x + 9"] },
-            { point: "Simplifies to 3x² − 9x − 12 = 0 or x² − 3x − 4 = 0", keywords: ["3x^2 - 9x - 12", "x^2 - 3x - 4"] },
-            { point: "Factorises to find x = 4 and x = −1", keywords: ["(x - 4)(x + 1)", "x = 4"] },
+            { point: "Rearranges the linear equation, e.g. y = 2x − 3 (or x = (y + 3)/2)", keywords: ["2x - 3"] },
+            { point: "Substitutes it into the curve to get an equation in one letter, e.g. x² + (2x − 3)² − x(2x − 3) = 21", keywords: ["(2x - 3)^2", "4x^2 - 12x + 9"] },
+            { point: "Simplifies to a correct quadratic, e.g. 3x² − 9x − 12 = 0 or x² − 3x − 4 = 0 (in y: y² = 25)", keywords: ["3x^2 - 9x - 12", "x^2 - 3x - 4"] },
+            { point: "Solves it to find x = 4 and x = −1 (or y = 5 and y = −5)", keywords: ["(x - 4)(x + 1)", "x = 4"] },
             { point: "Pairs coordinates (4, 5) and (−1, −5)", keywords: ["(4, 5)", "(-1, -5)"] },
           ],
           commonError: "Writing −x(2x − 3) as −2x² − 3x instead of −2x² + 3x.",
@@ -656,7 +656,7 @@ export const practice: TopicPractice = {
             "Sam forgot brackets around {{b = -6}}: {{(-6)^2 = +36}}, not {{-36}}, because squaring a negative number gives a positive. The true discriminant is {{36 + 28 = 64 > 0}}. Factorising {{(x - 7)(x + 1) = 0}} gives the two real roots {{x = 7}} and {{x = -1}}.",
           markScheme: [
             { point: "Explains (−6)² = +36 (positive), not −36", keywords: ["(-6)^2", "+36", "36 + 28", "positive"] },
-            { point: "Finds the true discriminant 64", keywords: ["64"] },
+            { point: "Uses a correct method to solve the equation: the true discriminant 36 + 28 = 64, or factorising to (x − 7)(x + 1) = 0", keywords: ["64","(x - 7)(x + 1)"] },
             { point: "Finds the roots x = 7 and x = −1", keywords: ["x = 7", "(x - 7)(x + 1)"] },
           ],
           commonError: "Typing −6² into a calculator without brackets.",
@@ -673,7 +673,7 @@ export const practice: TopicPractice = {
             "Solving the linear inequality: {{4x > 12 => x > 3}}. Factorising the quadratic inequality: {{(2x + 3)(x - 6) < 0}}, which has critical values {{-1.5}} and {{6}}, giving {{-1.5 < x < 6}}. Overlapping {{x > 3}} and {{-1.5 < x < 6}} on a number line gives {{3 < x < 6}}.",
           markScheme: [
             { point: "Solves linear inequality to obtain x > 3", keywords: ["x > 3"] },
-            { point: "Factorises quadratic into (2x + 3)(x − 6)", keywords: ["(2x + 3)(x - 6)", "(x - 6)(2x + 3)"] },
+            { point: "Factorises the quadratic into (2x + 3)(x − 6), or uses the formula to get the critical values −1.5 and 6", keywords: ["(2x + 3)(x - 6)", "(x - 6)(2x + 3)"] },
             { point: "Finds quadratic interval −1.5 < x < 6", keywords: ["-1.5 < x < 6", "-3/2 < x < 6"] },
             { point: "Intersects both intervals to give 3 < x < 6", keywords: ["3 < x < 6"] },
           ],
@@ -713,9 +713,7 @@ export const practice: TopicPractice = {
       id: "equations-inequalities-ch-q02",
       question: "A motorboat travels {{30}} km upstream against a steady river current of {{3}} km/h and immediately returns {{30}} km downstream. The entire round trip takes {{4}} hours {{10}} minutes. Find the speed of the boat in still water (in km/h).",
       answer: { type: "number", value: 15, display: "15 km/h" },
-      traps: [
-        { spec: { type: "fraction", n: 72, d: 5 }, feedback: "Convert 4 hours 10 minutes carefully: 10 minutes is 1/6 of an hour, so total time is 25/6 hours (not 4.1 hours!)." },
-      ],
+      traps: [{"spec":{"type":"number","value":14.4},"feedback":"14.4 km/h is 60 km ÷ 25/6 hours, the average speed for the whole trip. That ignores the current: add the two separate times, 30/(v − 3) and 30/(v + 3)."},{"spec":{"type":"number","value":15.2,"tolerance":0.05},"feedback":"Convert 4 hours 10 minutes carefully: 10 minutes is 1/6 of an hour, so total time is 25/6 hours (not 4.1 hours!)."}],
       solution: [
         "Convert {{4}} h {{10}} min to hours: {{4 + 10/60 = 25/6}} hours.",
         "Let still-water speed be {{v}}: {{30/(v - 3) + 30/(v + 3) = 25/6}}.",
@@ -737,7 +735,7 @@ export const practice: TopicPractice = {
       question: "Solve the disguised simultaneous system {{6/x + 4/y = 5}} and {{9/x - 8/y = 4}}. Give your answer as {{(x, y)}}.",
       answer: { type: "list", values: [1.5, 4], ordered: true, display: "(1.5, 4)" },
       traps: [
-        { spec: { type: "list", values: [0.25, 1.5], ordered: true }, feedback: "Remember u = 1/x and v = 1/y — take reciprocals in the right order (x, y)!" },
+        { spec: {"type":"list","values":[0.6667,0.25],"ordered":true,"tolerance":0.007}, feedback: "Those are the values of u = 1/x and v = 1/y — now take reciprocals to get x and y!" },
       ],
       solution: [
         "Substitute {{u = 1/x}} and {{v = 1/y}}: {{6u + 4v = 5}} and {{9u - 8v = 4}}.",

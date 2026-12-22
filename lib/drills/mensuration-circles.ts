@@ -387,7 +387,7 @@ export const drills: Drill[] = [
 
       if (tier === 2) {
         const [a, b] = rng.pick(COPRIME_PAIRS.slice(0, 8));
-        const c = rng.pick([2, 3, 5, 6, 7]);
+        const c = rng.pick([18, 20, 24, 27, 30]);
         const m = rng.int(2, 6);
         const areaSmall = c * a * a;
         const areaLarge = c * b * b;
@@ -437,7 +437,7 @@ export const drills: Drill[] = [
       const vFrust = vFull - vSmall;
       if (rng.bool()) {
         return {
-          prompt: `A pyramid is sliced parallel to its base so that the height of the top small pyramid to the height of the whole pyramid is {{${a} : ${b}}}. Given that the bottom **frustum** has volume {{${vFrust} cm^3}}, find the volume of the top small pyramid in {{cm^3}}.`,
+          prompt: `A pyramid is sliced parallel to its base so that the ratio of the height of the top small pyramid to the height of the whole pyramid is {{${a} : ${b}}}. Given that the bottom **frustum** has volume {{${vFrust} cm^3}}, find the volume of the top small pyramid in {{cm^3}}.`,
           answer: { type: "number", value: vSmall },
           solution: [
             `Small pyramid : full pyramid volume ratio {{= ${a}^3 : ${b}^3 = ${a * a * a} : ${b * b * b}}}.`,

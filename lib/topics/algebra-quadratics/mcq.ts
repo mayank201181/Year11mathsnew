@@ -771,7 +771,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{x = 3}}", "{{x = -17}}", "{{x = -3}}", "{{x = 6}}"],
         answerIndex: 0,
         explanation:
-          "Factor {{4}} out of the {{x}}-terms: {{4(x^2 - 6x) + 19 = 4(x - 3)^2 - 17}}. The vertex sits at {{(3, -17)}}, so the vertical line of symmetry is {{x = 3}}. {{x = 6}} forgets to divide {{-24}} by {{4}} before halving.",
+          "Factor {{4}} out of the {{x}}-terms: {{4(x^2 - 6x) + 19 = 4(x - 3)^2 - 17}}. The vertex sits at {{(3, -17)}}, so the vertical line of symmetry is {{x = 3}}. {{x = 6}} divides {{-24}} by {{4}} but forgets to halve the {{-6}}.",
         difficulty: "core",
         guideRef: "completing-the-square",
         hints: [
@@ -856,7 +856,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "algebraic-fractions",
         hints: [
-          "Write {{-1}} over the common denominator as {{-(x - 1)(x + 2)/((x - 1)(x + 2))}}.",
+          "Write {{-1}} over the common denominator as {{-((x - 1)(x + 2))/((x - 1)(x + 2))}}.",
           "Expand {{2(x + 2) + 3(x - 1) = 5x + 1}} and {{(x - 1)(x + 2) = x^2 + x - 2}}.",
           "Subtract {{(x^2 + x - 2)}} carefully from {{5x + 1}}.",
         ],

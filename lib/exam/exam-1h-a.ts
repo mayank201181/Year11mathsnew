@@ -32,7 +32,7 @@ export const paper: ExamPaper = {
       guideRef: "expanding-three-brackets",
       difficulty: "warmup",
       question: "Expand and simplify {{(x + 4)(x - 3)(2x + 1)}}.",
-      answer: { type: "expression", expr: "2x^3 + 3x^2 - 23x - 12", form: "expanded" },
+      answer: { type: "expression", expr: "2x^3 + 3x^2 - 23x - 12", form: "simplified" },
       solution: [
         "First expand two brackets: {{(x + 4)(x - 3) = x^2 + x - 12}}.",
         "Multiply every term by {{(2x + 1)}}: {{2x(x^2 + x - 12) + 1(x^2 + x - 12) = 2x^3 + 2x^2 - 24x + x^2 + x - 12}}.",
@@ -224,7 +224,7 @@ export const paper: ExamPaper = {
       options: ["{{68°}}", "{{136°}}", "{{112°}}", "{{44°}}"],
       answerIndex: 2,
       explanation:
-        "By 'angle at the centre is twice the angle at the circumference', angle {{ABC = 136° / 2 = 68°}}. Since {{ABCD}} is a cyclic quadrilateral, opposite angles sum to {{180°}}, so angle {{ADC = 180° - 68° = 112°}}. ({{68°}} is the trap of halving {{136°}} when {{D}} is on the minor arc rather than the major arc.)",
+        "By 'angle at the centre is twice the angle at the circumference', angle {{ABC = (136°)/2 = 68°}}. Since {{ABCD}} is a cyclic quadrilateral, opposite angles sum to {{180°}}, so angle {{ADC = 180° - 68° = 112°}}. ({{68°}} is the trap of halving {{136°}} when {{D}} is on the minor arc rather than the major arc.)",
       hints: ["Find angle {{ABC}} on the major arc first using the angle-at-the-centre theorem.", "Now use opposite angles in cyclic quadrilateral {{ABCD}}."],
     },
     {
@@ -252,7 +252,7 @@ export const paper: ExamPaper = {
         "Factorise {{x^2 - 9 = (x - 3)(x + 3)}}, which is the lowest common denominator.",
         "Rewrite over {{(x - 3)(x + 3)}}: {{((2x + 1)(x + 3) - (x^2 + 33)) / ((x - 3)(x + 3))}}.",
         "Expand the numerator carefully (subtracting BOTH {{x^2}} and {{33}}): {{2x^2 + 7x + 3 - x^2 - 33 = x^2 + 7x - 30}}.",
-        "Factorise the numerator: {{(x + 10)(x - 3) / ((x - 3)(x + 3)) = (x + 10)/(x + 3)}}.",
+        "Factorise the numerator: {{((x + 10)(x - 3)) / ((x - 3)(x + 3)) = (x + 10)/(x + 3)}}.",
       ],
       traps: [
         { spec: { type: "expression", expr: "(x^2 + 7x + 36)/((x - 3)(x + 3))" }, feedback: "Sign trap! Subtracting (x² + 33) means −x² − 33, not −x² + 33." },
@@ -314,7 +314,7 @@ export const paper: ExamPaper = {
       solution: [
         "Differentiate: {{dy/dx = 3x^2 - 12x - 15}}.",
         "At stationary points {{dy/dx = 0}}: {{3(x^2 - 4x - 5) = 3(x - 5)(x + 1) = 0}}, so {{x = -1}} or {{x = 5}}.",
-        "For a positive cubic ({{+x^3}}), the left turning point {{x = -1}} is the local maximum (check {{d^2y/dx^2 = 6(-1) - 12 = -18 < 0}}).",
+        "For a positive cubic ({{+x^3}}), the left turning point {{x = -1}} is the local maximum (check {{(d^2y)/(dx^2) = 6(-1) - 12 = -18 < 0}}).",
         "Substitute {{x = -1}} into the original curve: {{y = (-1)^3 - 6(-1)^2 - 15(-1) + 8 = -1 - 6 + 15 + 8 = 16}}.",
       ],
       traps: [
@@ -333,15 +333,15 @@ export const paper: ExamPaper = {
       question: "A bag contains {{5}} red counters and {{4}} blue counters. Two counters are taken from the bag at random **without replacement**. Given that at least one of the two counters is red, find the probability that **both** counters are red. Give your answer as a fraction in its simplest form.",
       answer: { type: "fraction", n: 1, d: 3, simplest: true },
       solution: [
-        "{{P(both red) = (5/9) * (4/8) = 20/72}}.",
-        "{{P(at least one red) = 1 - P(both blue) = 1 - (4/9)*(3/8) = 1 - 12/72 = 60/72}}.",
-        "Conditional probability {{P(RR | at least one R) = (20/72) / (60/72) = 20/60 = 1/3}}.",
+        "P(both red) {{= (5/9) * (4/8) = 20/72}}.",
+        "P(at least one red) = 1 − P(both blue) {{= 1 - (4/9)*(3/8) = 1 - 12/72 = 60/72}}.",
+        "Conditional probability P(both red | at least one red) {{= (20/72) / (60/72) = 20/60 = 1/3}}.",
       ],
       traps: [
         { spec: { type: "fraction", n: 5, d: 18 }, feedback: "5/18 is the unconditional P(both red) — divide by P(at least one red) = 60/72 for the conditional probability!" },
       ],
       commonError: "Calculating P(RR) = 20/72 = 5/18 without dividing by the conditioning event P(at least one red) = 60/72.",
-      hints: ["Use {{P(A | B) = P(A ∩ B) / P(B)}}.", "Find {{P(both red)}} and {{P(at least one red) = 1 - P(both blue)}} over 72."],
+      hints: ["Use {{P(A | B) = (P(A ∩ B)) / (P(B))}}.", "Find P(both red) and P(at least one red) = 1 − P(both blue), both over 72."],
     },
     {
       kind: "short",
@@ -396,9 +396,9 @@ export const paper: ExamPaper = {
       guideRef: "sine-rule-ambiguous",
       difficulty: "challenge",
       question: "In triangle {{PQR}}, {{PQ = 14}} cm, {{QR = 10}} cm, angle {{QPR = 35°}}, and angle {{PRQ}} is **obtuse**. Calculate the size of angle {{PQR}} in degrees, correct to 1 decimal place.",
-      answer: { type: "number", value: 18.4, tolerance: 0.1, display: "18.4°" },
+      answer: { type: "number", value: 18.4, tolerance: 0.05, display: "18.4°" },
       solution: [
-        "By the Sine Rule: {{sin(PRQ) / 14 = sin(35°) / 10 => sin(PRQ) = 1.4 * sin(35°) ≈ 0.80301}}.",
+        "By the Sine Rule: {{(sin(PRQ)) / 14 = (sin(35°)) / 10 => sin(PRQ) = 1.4 * sin(35°) ≈ 0.80301}}.",
         "Calculator gives acute angle {{arcsin(0.80301) = 53.418°}}.",
         "Because angle {{PRQ}} is obtuse, {{angle PRQ = 180° - 53.418° = 126.582°}}.",
         "Angles in triangle {{PQR}} sum to {{180°}}: {{angle PQR = 180° - 35° - 126.582° = 18.418° = 18.4°}} (1 d.p.).",
@@ -408,7 +408,7 @@ export const paper: ExamPaper = {
       ],
       commonError: "Taking the calculator's acute arcsin value 53.4° instead of 180° − 53.4° = 126.6° for the ambiguous obtuse case.",
       hints: [
-        "Use the Sine Rule {{sin(PRQ)/14 = sin(35°)/10}} to find {{sin(PRQ)}}.",
+        "Use the Sine Rule {{(sin(PRQ))/14 = (sin(35°))/10}} to find {{sin(PRQ)}}.",
         "Remember {{sin(180° - theta) = sin(theta)}}: subtract the acute arcsin angle from {{180°}} to get obtuse angle {{PRQ}}.",
         "Subtract {{35°}} and obtuse {{PRQ}} from {{180°}} to find angle {{PQR}}.",
       ],
@@ -448,9 +448,9 @@ export const paper: ExamPaper = {
       modelAnswer:
         "Let the two consecutive odd integers be 2n − 1 and 2n + 1, where n is any integer. Difference of their squares = (2n + 1)² − (2n − 1)² = (4n² + 4n + 1) − (4n² − 4n + 1) = 8n. Since n is an integer, 8n has a factor of 8, so it is always a multiple of 8.",
       markScheme: [
-        { point: "Represents two consecutive odd integers algebraically (e.g. 2n + 1 and 2n − 1, or 2n + 1 and 2n + 3)", keywords: ["2n + 1", "2n - 1", "2n − 1", "2n + 3"] },
-        { point: "Sets up the difference of squares and expands at least one bracket accurately to 4n² ± ...", keywords: ["4n^2", "4n²"] },
-        { point: "Simplifies expression accurately to 8n or 8(n + 1)", keywords: ["8n", "8(n + 1)", "8(n+1)"] },
+        { point: "Represents two consecutive odd integers algebraically (e.g. 2n + 1 and 2n − 1, or 2n + 1 and 2n + 3, or n and n + 2 with n stated to be odd)", keywords: ["2n + 1", "2n - 1", "2n − 1", "2n + 3"] },
+        { point: "Sets up the difference of squares and expands at least one bracket accurately (e.g. to 4n² ± ...), or factorises it using a² − b² = (a − b)(a + b)", keywords: ["4n^2", "4n²"] },
+        { point: "Simplifies expression accurately to 8n or 8(n + 1), or the equivalent for their integers (e.g. −8n, 8(n + 2), or 4(n + 1) with n odd)", keywords: ["8n", "8(n + 1)", "8(n+1)"] },
         { point: "Concludes with factor of 8 / integer n statement proving it is a multiple of 8", keywords: ["factor of 8", "integer", "8(", "8n"] },
       ],
       commonError: "Using n and n + 2 (which could be even!) instead of 2n + 1 and 2n + 3, or only testing numerical examples like 5² − 3² = 16.",

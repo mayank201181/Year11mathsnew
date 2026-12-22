@@ -125,7 +125,7 @@ export const drills: Drill[] = [
           answer: { type: "number", value: grad },
           solution: [
             `Differentiate: {{dy/dx = ${dStr}}}.`,
-            `Substitute {{x = ${num(x0)}}}: {{${3 * a}(${br(x0)})^2 + ${br(2 * b)}(${br(x0)}) + ${br(c)} = ${num(grad)}}}.`,
+            `Substitute {{x = ${num(x0)}}}: {{${3 * a}(${num(x0)})^2 + ${br(2 * b)}(${num(x0)}) + ${br(c)} = ${num(grad)}}}.`,
           ],
           hint: "Put brackets around negative x-values when squaring!",
           traps: [{ spec: { type: "number", value: yVal }, feedback: "That's the y-coordinate — substitute into dy/dx for the gradient!" }],
@@ -146,7 +146,7 @@ export const drills: Drill[] = [
         solution: [
           `Rewrite {{y = ${aPart} ${k < 0 ? "-" : "+"} ${Math.abs(k)}x^(-1)}}.`,
           `{{dy/dx = ${2 * a}x ${-k < 0 ? "-" : "+"} ${Math.abs(k)}/x^2}}.`,
-          `At {{x = ${num(x0)}}}: {{${2 * a}(${br(x0)}) ${-q < 0 ? "−" : "+"} ${Math.abs(q)} = ${num(grad)}}}.`,
+          `At {{x = ${num(x0)}}}: {{${2 * a}(${num(x0)}) ${-q < 0 ? "−" : "+"} ${Math.abs(q)} = ${num(grad)}}}.`,
         ],
         hint: "Rewrite k/x as k·x^(−1) so its derivative is −k/x².",
         traps: [{ spec: { type: "number", value: wrongSign }, feedback: "Remember d/dx(k/x) = −k/x² changes the sign!" }],
@@ -295,7 +295,7 @@ export const drills: Drill[] = [
             `{{(d^2 y)/(dx^2) = ${poly([[6, "x"], [2 * B, ""]])}}}: at {{x = ${num(r1)}}} this is {{${num(3 * (r1 - r2))} < 0}} (local maximum).`,
             `At {{x = ${num(r1)}}}, {{y = ${num(yMax)}}}.`,
           ],
-          hint: "Solve dy/dx = 0 and check d²y/dx² < 0 to pick the local maximum x-value.",
+          hint: "Solve dy/dx = 0. A positive cubic has its local maximum at the smaller x-value (extension check: d²y/dx² < 0 there).",
           traps: [
             { spec: { type: "number", value: yMin }, feedback: "That's the local minimum (where d²y/dx² > 0), not the local maximum!" },
             { spec: { type: "number", value: r1 }, feedback: "That's the x-coordinate — substitute back into y!" },

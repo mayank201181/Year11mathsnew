@@ -210,7 +210,7 @@ function VennConditionalLab() {
       title="2-Set Venn Shading & Conditional Probability Lab"
       tryThis={[
         "Click **(A ∪ B)′** and **A′** to see why De Morgan's Law distinguishes outside-both from outside-A.",
-        "Compare **P(A ∩ B)** (out of ξ) with **P(A | B)** (out of B only) as you slide n(B only)!",
+        "Compare **P(A ∩ B)** (out of ξ) with **P(A | B)** (out of everything in B) as you slide n(B only)!",
       ]}
       caption={
         <span>
@@ -287,10 +287,10 @@ function VennConditionalLab() {
           <text x="28" y="34" fontSize={14} fontWeight={800} fill="#0f172a">
             ξ (Total = {total})
           </text>
-          <text x="145" y="54" fontSize={13} fontWeight={800} fill="#1d4ed8">
+          <text x="96" y="66" fontSize={13} fontWeight={800} fill="#1d4ed8">
             A ({nA})
           </text>
-          <text x="322" y="54" fontSize={13} fontWeight={800} fill="#047857">
+          <text x="345" y="66" fontSize={13} fontWeight={800} fill="#047857">
             B ({nB})
           </text>
 

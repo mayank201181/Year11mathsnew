@@ -131,7 +131,7 @@ export const drills: Drill[] = [
         const floorOnly = roundTo(Math.sqrt(l * l + w * w), 1);
         return {
           prompt: `A cuboid measures {{${l}}} cm long, {{${w}}} cm wide and {{${h}}} cm high. Calculate the length of its space diagonal in cm, correct to 1 decimal place.`,
-          answer: { type: "number", value: d, tolerance: 0.1, display: `${d} cm` },
+          answer: { type: "number", value: d, tolerance: 0.05, display: `${d} cm` },
           solution: [
             `Apply 3D Pythagoras: {{d = sqrt(${l}^2 + ${w}^2 + ${h}^2) = sqrt(${sumSq})}}.`,
             `{{d = ${d}}} cm (1 d.p.).`,
@@ -153,7 +153,7 @@ export const drills: Drill[] = [
         const edgeTrap = roundTo(Math.atan(h / l) * ADEG, 1);
         return {
           prompt: `Cuboid {{ABCDEFGH}} has horizontal base {{ABCD}} with {{AB = ${l}}} cm, {{BC = ${w}}} cm and vertical height {{CG = ${h}}} cm. Calculate the angle between space diagonal {{AG}} and the horizontal plane {{ABCD}}, in degrees correct to 1 decimal place.`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans}°` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans}°` },
           solution: [
             `Find the base shadow diagonal: {{AC = sqrt(${l}^2 + ${w}^2) = sqrt(${acSq}) ≈ ${ac}}} cm.`,
             `In right-angled triangle {{ACG}}, {{tan(angle GAC) = ${h} / sqrt(${acSq})}}, so {{angle GAC = ${ans}°}} (1 d.p.).`,
@@ -175,7 +175,7 @@ export const drills: Drill[] = [
       if (askFace) {
         return {
           prompt: `A right square-based pyramid {{VABCD}} has horizontal base side {{${side}}} cm and vertical height {{VO = ${h}}} cm above centre {{O}}. Calculate the angle between a **sloping triangular face** and the base {{ABCD}}, in degrees correct to 1 decimal place.`,
-          answer: { type: "number", value: faceAngle, tolerance: 0.1, display: `${faceAngle}°` },
+          answer: { type: "number", value: faceAngle, tolerance: 0.05, display: `${faceAngle}°` },
           solution: [
             `Drop to the midpoint {{M}} of a base edge: {{OM = ${side} / 2 = ${halfSide}}} cm.`,
             `In right-angled triangle {{VOM}}, {{tan(angle VMO) = ${h} / ${halfSide}}}, giving {{${faceAngle}°}} (1 d.p.).`,
@@ -188,7 +188,7 @@ export const drills: Drill[] = [
       }
       return {
         prompt: `A right square-based pyramid {{VABCD}} has horizontal base side {{${side}}} cm and vertical height {{VO = ${h}}} cm above centre {{O}}. Calculate the angle between **sloping edge {{VC}}** and the base {{ABCD}}, in degrees correct to 1 decimal place.`,
-        answer: { type: "number", value: edgeAngle, tolerance: 0.1, display: `${edgeAngle}°` },
+        answer: { type: "number", value: edgeAngle, tolerance: 0.05, display: `${edgeAngle}°` },
         solution: [
           `Half of base diagonal {{AC}} is {{OC = ${halfSide} sqrt(2)}} cm.`,
           `In right-angled triangle {{VOC}}, {{tan(angle VCO) = ${h} / (${halfSide} sqrt(2))}}, giving {{${edgeAngle}°}} (1 d.p.).`,
@@ -219,7 +219,7 @@ export const drills: Drill[] = [
         const swapTrap = roundTo((a * Math.sin(A * DEG)) / Math.sin(B * DEG), 1);
         return {
           prompt: `In triangle {{ABC}}, {{angle A = ${A}°}}, {{angle B = ${B}°}} and {{BC = ${a}}} cm. Calculate the length of {{AC}} in cm, correct to 1 decimal place.`,
-          answer: { type: "number", value: b, tolerance: 0.1, display: `${b} cm` },
+          answer: { type: "number", value: b, tolerance: 0.05, display: `${b} cm` },
           solution: [
             `Match opposite pairs: {{BC = ${a}}} cm is opposite {{${A}°}}, and {{AC}} is opposite {{${B}°}}.`,
             `{{AC = (${a} sin ${B}°) / (sin ${A}°) = ${b}}} cm (1 d.p.).`,
@@ -247,7 +247,7 @@ export const drills: Drill[] = [
         const trap = roundTo(acuteR, 1);
         return {
           prompt: `In triangle {{PQR}}, {{PQ = ${pq}}} cm, {{QR = ${qr}}} cm and {{angle QPR = ${P}°}}. Given that **angle {{PRQ}} is obtuse**, calculate {{angle PRQ}} in degrees correct to 1 decimal place.`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans}°` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans}°` },
           solution: [
             `By the Sine Rule: {{(sin R)/${pq} = (sin ${P}°)/${qr} => sin R = ${roundTo(ratio, 4)}}}.`,
             `Acute calculator angle {{= ${trap}°}}; since {{angle PRQ}} is obtuse, {{180° - ${roundTo(acuteR, 2)}° = ${ans}°}} (1 d.p.).`,
@@ -264,7 +264,7 @@ export const drills: Drill[] = [
       const areaAcuteTrap = roundTo(0.5 * pq * qr * Math.sin((180 - P - acuteR) * DEG), 1);
       return {
         prompt: `In triangle {{PQR}}, {{PQ = ${pq}}} cm, {{QR = ${qr}}} cm, {{angle QPR = ${P}°}} and **angle {{PRQ}} is obtuse**. Calculate the **area** of triangle {{PQR}} in cm², correct to 1 decimal place.`,
-        answer: { type: "number", value: areaObtuse, tolerance: 0.15, display: `${areaObtuse} cm²` },
+        answer: { type: "number", value: areaObtuse, tolerance: 0.05, display: `${areaObtuse} cm²` },
         solution: [
           `Sine Rule gives acute {{${roundTo(acuteR, 2)}°}}, so obtuse {{angle PRQ = 180° - ${roundTo(acuteR, 2)}° = ${roundTo(obtuseR, 2)}°}}.`,
           `Included {{angle PQR = 180° - ${P}° - ${roundTo(obtuseR, 2)}° = ${roundTo(Q, 2)}°}}.`,
@@ -293,7 +293,7 @@ export const drills: Drill[] = [
         const doubleTrap = roundTo(a * b * Math.sin(C * DEG), 1);
         return {
           prompt: `Calculate the area of a triangle with sides {{${a}}} cm and {{${b}}} cm and included angle {{${C}°}}. Give your answer in cm² correct to 1 decimal place.`,
-          answer: { type: "number", value: area, tolerance: 0.1, display: `${area} cm²` },
+          answer: { type: "number", value: area, tolerance: 0.05, display: `${area} cm²` },
           solution: [
             `Apply {{"Area" = (1/2)ab sin C = (1/2)(${a})(${b}) sin ${C}°}}.`,
             `{{"Area" = ${area}}} cm² (1 d.p.).`,
@@ -313,7 +313,7 @@ export const drills: Drill[] = [
         const minusTrap = roundTo(Math.sqrt(Math.max(1, b * b + c * c + 2 * b * c * Math.cos(A * DEG))), 1);
         return {
           prompt: `In triangle {{ABC}}, {{b = ${b}}} cm, {{c = ${c}}} cm and obtuse included angle {{A = ${A}°}}. Calculate the length of side {{a}} in cm, correct to 1 decimal place.`,
-          answer: { type: "number", value: ans, tolerance: 0.1, display: `${ans} cm` },
+          answer: { type: "number", value: ans, tolerance: 0.05, display: `${ans} cm` },
           solution: [
             `Apply {{a^2 = ${b}^2 + ${c}^2 - 2(${b})(${c}) cos ${A}°}}.`,
             `Because {{cos ${A}° < 0}}, {{a^2 = ${b * b + c * c} + ${roundTo(-2 * b * c * Math.cos(A * DEG), 2)} = ${roundTo(aSq, 2)}}}.`,
@@ -344,7 +344,7 @@ export const drills: Drill[] = [
       const signTrap = roundTo(180 - C, 1);
       return {
         prompt: `A triangle has side lengths {{${a}}} cm, {{${b}}} cm and {{${c}}} cm. Calculate the size of its **largest** angle in degrees, correct to 1 decimal place.`,
-        answer: { type: "number", value: C, tolerance: 0.1, display: `${C}°` },
+        answer: { type: "number", value: C, tolerance: 0.05, display: `${C}°` },
         solution: [
           `The largest angle {{C}} is opposite longest side {{${c}}} cm: {{cos C = (${a}^2 + ${b}^2 - ${c}^2) / (2 * ${a} * ${b}) = ${numVal} / ${denVal}}}.`,
           `{{C = cos^(-1)(${numVal}/${denVal}) = ${C}°}} (1 d.p.).`,
@@ -415,7 +415,7 @@ export const drills: Drill[] = [
         const wrong2 = roundTo(isSin ? 360 - x1 : 180 - x1, 1);
         return {
           prompt: `Solve {{${den} ${isSin ? "sin" : "cos"} x = ${num}}} for {{0° <= x <= 360°}}. Give both answers in degrees correct to 1 decimal place, separated by a comma.`,
-          answer: { type: "list", values: [x1, x2], tolerance: 0.15, display: `${x1}°, ${x2}°` },
+          answer: { type: "list", values: [x1, x2], tolerance: 0.05, display: `${x1}°, ${x2}°` },
           solution: [
             `Divide by {{${den}}}: {{${isSin ? "sin" : "cos"} x = ${num}/${den}}}.`,
             `Principal acute solution: {{x_1 = ${x1}°}}.`,
@@ -443,7 +443,7 @@ export const drills: Drill[] = [
       const padB1 = String(b1).padStart(3, "0");
       return {
         prompt: `A vessel sails {{${d1}}} km from {{A}} to {{B}} on a bearing of {{${padB1}°}}, then sails {{${d2}}} km from {{B}} to {{C}} on a bearing of {{${b2}°}}. Calculate the direct distance {{AC}} in km, correct to 1 decimal place.`,
-        answer: { type: "number", value: ac, tolerance: 0.1, display: `${ac} km` },
+        answer: { type: "number", value: ac, tolerance: 0.05, display: `${ac} km` },
         solution: [
           `At {{B}}, back-bearing of {{A}} is {{${padB1}° + 180° = ${backB}°}}, so interior {{angle ABC = ${backB}° - ${b2}° = ${intAngle}°}}.`,
           `By the Cosine Rule: {{AC = sqrt(${d1}^2 + ${d2}^2 - 2(${d1})(${d2}) cos ${intAngle}°) = ${ac}}} km (1 d.p.).`,

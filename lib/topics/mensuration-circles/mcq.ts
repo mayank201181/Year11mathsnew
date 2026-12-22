@@ -127,7 +127,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Points {{A, B, C}} lie on a circle with centre {{O}}, with {{C}} on the major arc {{AB}}. Given {{∠AOB = 136°}}, find {{∠ACB}}.",
         diagram:
-          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-label="Circle with centre O, angle AOB equal to 136 degrees, and point C on the major arc"><circle cx="110" cy="82" r="62" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><circle cx="110" cy="82" r="3" fill="#0f172a"/><polyline points="56,113 110,82 164,113" fill="none" stroke="#dc2626" stroke-width="2"/><polyline points="56,113 118,21 164,113" fill="none" stroke="#1e293b" stroke-width="1.8"/><text x="110" y="74" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">O</text><text x="110" y="102" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">136°</text><text x="44" y="120" font-size="12" font-weight="bold" fill="#0f172a">A</text><text x="170" y="120" font-size="12" font-weight="bold" fill="#0f172a">B</text><text x="120" y="15" font-size="12" font-weight="bold" fill="#0f172a">C</text></svg>',
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-label="Circle with centre O, angle AOB equal to 136 degrees, and point C on the major arc"><circle cx="110" cy="82" r="62" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><circle cx="110" cy="82" r="3" fill="#0f172a"/><polyline points="52.5,105.2 110,82 167.5,105.2" fill="none" stroke="#dc2626" stroke-width="2"/><polyline points="52.5,105.2 118,20.5 167.5,105.2" fill="none" stroke="#1e293b" stroke-width="1.8"/><text x="110" y="74" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">O</text><text x="110" y="102" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">136°</text><text x="39" y="112" font-size="12" font-weight="bold" fill="#0f172a">A</text><text x="173" y="112" font-size="12" font-weight="bold" fill="#0f172a">B</text><text x="120" y="15" font-size="12" font-weight="bold" fill="#0f172a">C</text></svg>',
         options: ["{{44°}}", "{{68°}}", "{{22°}}", "{{136°}}"],
         answerIndex: 1,
         explanation:
@@ -236,14 +236,14 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "mensuration-circles-m1-q16",
         question:
-          "Two mathematically similar pentagons have perimeters {{12 cm}} and {{30 cm}}. The smaller pentagon has area {{20 cm^2}}. Find the area of the larger pentagon.",
+          "Two mathematically similar pentagons have perimeters {{24 cm}} and {{60 cm}}. The smaller pentagon has area {{20 cm^2}}. Find the area of the larger pentagon.",
         options: ["{{125 cm^2}}", "{{50 cm^2}}", "{{312.5 cm^2}}", "{{80 cm^2}}"],
         answerIndex: 0,
         explanation:
-          "The linear scale factor is {{k = 30 / 12 = 5 / 2}}, so the area scale factor is {{k^2 = 25 / 4 = 6.25}}. Larger area {{= 20 * 6.25 = 125 cm^2}}. {{50 cm^2}} multiplies by the linear factor {{k = 2.5}} instead of squaring it, while {{312.5 cm^2}} wrongly cubes {{k}}.",
+          "The linear scale factor is {{k = 60 / 24 = 5 / 2}}, so the area scale factor is {{k^2 = 25 / 4 = 6.25}}. Larger area {{= 20 * 6.25 = 125 cm^2}}. {{50 cm^2}} multiplies by the linear factor {{k = 2.5}} instead of squaring it, while {{312.5 cm^2}} wrongly cubes {{k}}.",
         difficulty: "warmup",
         guideRef: "area-volume-similarity",
-        hints: ["Find the linear scale factor {{k = 30 / 12}}, then multiply the area by {{k^2}}."],
+        hints: ["Find the linear scale factor {{k = 60 / 24}}, then multiply the area by {{k^2}}."],
       },
       {
         kind: "mcq",
@@ -434,7 +434,7 @@ export const mcqPapers: Paper[] = [
         question:
           "Points {{A, B, C, D}} lie in order around a circle, and chords {{AC}} and {{BD}} intersect at {{X}}. Given {{∠BAC = 34°}} and {{∠ACD = 49°}}, find {{∠AXB}}.",
         diagram:
-          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-label="Circle with points A, B, C, D and intersecting chords AC and BD meeting at X, angle BAC is 34 degrees and angle ACD is 49 degrees"><circle cx="110" cy="80" r="62" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><line x1="56" y1="49" x2="164" y2="111" stroke="#1e293b" stroke-width="1.8"/><line x1="154" y1="36" x2="66" y2="124" stroke="#1e293b" stroke-width="1.8"/><line x1="56" y1="49" x2="154" y2="36" stroke="#2563eb" stroke-width="1.8"/><line x1="164" y1="111" x2="66" y2="124" stroke="#2563eb" stroke-width="1.8"/><text x="44" y="48" font-size="12" font-weight="bold" fill="#0f172a">A</text><text x="160" y="34" font-size="12" font-weight="bold" fill="#0f172a">B</text><text x="170" y="117" font-size="12" font-weight="bold" fill="#0f172a">C</text><text x="52" y="133" font-size="12" font-weight="bold" fill="#0f172a">D</text><text x="110" y="72" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">X</text><text x="80" y="55" font-size="10" font-weight="bold" fill="#1d4ed8">34°</text><text x="133" y="116" font-size="10" font-weight="bold" fill="#b45309">49°</text></svg>',
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" role="img" aria-label="Circle with points A, B, C, D and intersecting chords AC and BD meeting at X, angle BAC is 34 degrees and angle ACD is 49 degrees"><circle cx="110" cy="80" r="62" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><line x1="53.8" y1="53.8" x2="167.1" y2="104.2" stroke="#1e293b" stroke-width="1.8"/><line x1="153.8" y1="36.2" x2="91.9" y2="139.3" stroke="#1e293b" stroke-width="1.8"/><line x1="53.8" y1="53.8" x2="153.8" y2="36.2" stroke="#2563eb" stroke-width="1.8"/><line x1="167.1" y1="104.2" x2="91.9" y2="139.3" stroke="#2563eb" stroke-width="1.8"/><text x="41" y="53" font-size="12" font-weight="bold" fill="#0f172a">A</text><text x="159" y="34" font-size="12" font-weight="bold" fill="#0f172a">B</text><text x="173" y="110" font-size="12" font-weight="bold" fill="#0f172a">C</text><text x="84" y="154" font-size="12" font-weight="bold" fill="#0f172a">D</text><text x="119" y="77" font-size="11" font-weight="bold" fill="#dc2626" text-anchor="middle">X</text><text x="88" y="62" font-size="10" font-weight="bold" fill="#1d4ed8" text-anchor="middle">34°</text><text x="138" y="108" font-size="10" font-weight="bold" fill="#b45309" text-anchor="middle">49°</text></svg>',
         options: ["{{97°}}", "{{98°}}", "{{83°}}", "{{131°}}"],
         answerIndex: 0,
         explanation:
@@ -484,11 +484,11 @@ export const mcqPapers: Paper[] = [
         question:
           "Line {{AT}} is a tangent to a circle at {{A}}. Points {{B}} and {{C}} lie on the circle so that acute {{∠BAT = 58°}} and {{∠ABC = 74°}} (with {{C}} in the alternate segment). Find {{∠BAC}}.",
         diagram:
-          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 165" role="img" aria-label="Circle with tangent AT at A and inscribed triangle ABC, angle BAT is 58 degrees and angle ABC is 74 degrees"><circle cx="115" cy="76" r="54" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><line x1="35" y1="130" x2="195" y2="130" stroke="#dc2626" stroke-width="2.2"/><polygon points="115,130 162,50 67,51" fill="#dbeafe" fill-opacity="0.5" stroke="#1e293b" stroke-width="1.8"/><text x="115" y="147" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">A</text><text x="188" y="146" font-size="12" font-weight="bold" fill="#dc2626">T</text><text x="169" y="50" font-size="12" font-weight="bold" fill="#0f172a">B</text><text x="53" y="50" font-size="12" font-weight="bold" fill="#0f172a">C</text><text x="142" y="124" font-size="10.5" font-weight="bold" fill="#dc2626">58°</text><text x="139" y="64" font-size="10.5" font-weight="bold" fill="#1d4ed8">74°</text></svg>',
+          '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 165" role="img" aria-label="Circle with tangent AT at A and inscribed triangle ABC, angle BAT is 58 degrees and angle ABC is 74 degrees"><circle cx="115" cy="76" r="54" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/><line x1="35" y1="130" x2="195" y2="130" stroke="#dc2626" stroke-width="2.2"/><polygon points="115,130 163.5,52.3 86.4,30.2" fill="#dbeafe" fill-opacity="0.5" stroke="#1e293b" stroke-width="1.8"/><text x="115" y="147" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">A</text><text x="188" y="146" font-size="12" font-weight="bold" fill="#dc2626">T</text><text x="170" y="52" font-size="12" font-weight="bold" fill="#0f172a">B</text><text x="74" y="27" font-size="12" font-weight="bold" fill="#0f172a">C</text><text x="128" y="119" font-size="10" font-weight="bold" fill="#dc2626">58°</text><text x="132" y="65" font-size="10" font-weight="bold" fill="#1d4ed8">74°</text></svg>',
         options: ["{{48°}}", "{{32°}}", "{{58°}}", "{{64°}}"],
         answerIndex: 0,
         explanation:
-          "By the alternate segment theorem, {{∠ACB = ∠BAT = 58°}}. Angles in {{△ABC}} give {{∠BAC = 180° - 74° - 58° = 48°}}. {{32°}} wrongly assumes {{AB}} is perpendicular to {{AT}} ({{90° - 58°}}), which only holds if {{AB}} is a diameter.",
+          "By the alternate segment theorem, {{∠ACB = ∠BAT = 58°}}. Angles in {{△ABC}} give {{∠BAC = 180° - 74° - 58° = 48°}}. {{32°}} wrongly assumes {{AC}} is perpendicular to {{AT}} ({{90° - 58°}}), which only holds if {{AC}} is a diameter.",
         difficulty: "core",
         guideRef: "tangents-alternate-chords",
         hints: [
@@ -1152,7 +1152,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "mensuration-circles-m4-q11",
         question:
-          "Two mathematically similar glass bottles hold {{250 ml}} and {{686 ml}} of oil. If {{25 cm^2}} of foil wraps the smaller bottle, how much foil is needed to wrap the larger bottle?",
+          "Two mathematically similar glass bottles hold {{250 ml}} and {{686 ml}} of oil. If {{25 cm^2}} of foil covers the neck of the smaller bottle, how much foil is needed to cover the neck of the larger bottle?",
         options: ["{{35 cm^2}}", "{{49 cm^2}}", "{{68.6 cm^2}}", "{{34.3 cm^2}}"],
         answerIndex: 1,
         explanation:
@@ -1268,7 +1268,7 @@ export const mcqPapers: Paper[] = [
         options: ["{{76°}}", "{{52°}}", "{{38°}}", "{{64°}}"],
         answerIndex: 0,
         explanation:
-          "By the alternate segment theorem, {{∠ACB = ∠BAT = 52°}}. Because {{AB = AC}}, triangle {{ABC}} is isosceles with equal base angles {{∠ABC = ∠ACB = 52°}}, giving {{∠BAC = 180° - 104° = 76°}}. {{64°}} wrongly treats {{52°}} as the apex angle of the isosceles triangle, while {{38°}} wrongly assumes {{AB}} is perpendicular to tangent {{AT}}.",
+          "By the alternate segment theorem, {{∠ACB = ∠BAT = 52°}}. Because {{AB = AC}}, triangle {{ABC}} is isosceles with equal base angles {{∠ABC = ∠ACB = 52°}}, giving {{∠BAC = 180° - 104° = 76°}}. {{64°}} wrongly treats {{52°}} as the apex angle of the isosceles triangle, while {{38°}} wrongly assumes {{AC}} is perpendicular to tangent {{AT}}.",
         difficulty: "core",
         guideRef: "tangents-alternate-chords",
         hints: [

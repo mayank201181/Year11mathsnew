@@ -15,7 +15,7 @@ export const morePapers: Paper[] = [
           "This is an arithmetic series with {{a = 18}} and {{d = 3}}. Using {{S_n = (n/2)(2a + (n - 1)d)}} gives {{S_n = (n/2)(36 + 3n - 3) = (n/2)(3n + 33) = (3/2)n^2 + (33/2)n}}. Setting {{(3/2)n^2 + (33/2)n = 585}}, multiply by {{2}} and divide by {{3}} to obtain {{n^2 + 11n - 390 = 0}}. Factorising yields {{(n - 15)(n + 26) = 0}}, so {{n = 15}} or {{n = -26}}. Because {{n}} must be a positive integer, reject {{-26}}, giving {{15}} days.",
         markScheme: [
           {
-            point: "Substitutes a = 18 and d = 3 into S_n = (n/2)(2a + (n − 1)d) to obtain (n/2)(3n + 33)",
+            point: "Substitutes a = 18 and d = 3 into S_n = (n/2)(2a + (n − 1)d), or a = 18 and last term l = 3n + 15 into (n/2)(a + l), to obtain (n/2)(3n + 33)",
             keywords: ["3n + 33", "36 + 3n - 3", "2(18) + (n - 1)(3)"],
           },
           {
@@ -47,14 +47,14 @@ export const morePapers: Paper[] = [
           "A quadratic sequence begins {{6, 13, 26, 45, 70, ...}}. Find a simplified expression for its {{n}}th term {{u_n}}, and determine with algebraic justification whether {{300}} is a term in this sequence.",
         marks: 4,
         modelAnswer:
-          "The first differences are {{7, 13, 19, 25}} and the constant second difference is {{6}}, so {{2a = 6 => a = 3}}. Subtracting {{3n^2}} ({{3, 12, 27, 48, 75}}) from {{6, 13, 26, 45, 70}} leaves the linear sequence {{3, 1, -1, -3, -5}}, which has rule {{-2n + 5}}. Hence {{u_n = 3n^2 - 2n + 5}}. Testing terms around {{300}}: {{u_{10} = 3(100) - 20 + 5 = 285}} and {{u_{11} = 3(121) - 22 + 5 = 346}} (equivalently solving {{3n^2 - 2n - 295 = 0}} gives non-integer {{n ~= 10.25}}). Since the sequence strictly increases and {{285 < 300 < 346}}, {{300}} is not a term in the sequence.",
+          "The first differences are {{7, 13, 19, 25}} and the constant second difference is {{6}}, so {{2a = 6 => a = 3}}. Subtracting {{3n^2}} ({{3, 12, 27, 48, 75}}) from {{6, 13, 26, 45, 70}} leaves the linear sequence {{3, 1, -1, -3, -5}}, which has rule {{-2n + 5}}. Hence {{u_n = 3n^2 - 2n + 5}}. Testing terms around {{300}}: {{u_{10} = 3(100) - 20 + 5 = 285}} and {{u_{11} = 3(121) - 22 + 5 = 346}} (equivalently solving {{3n^2 - 2n - 295 = 0}} gives non-integer {{n ~= 10.26}}). Since the sequence strictly increases and {{285 < 300 < 346}}, {{300}} is not a term in the sequence.",
         markScheme: [
           {
             point: "Finds constant second difference 6 and halves to obtain a = 3",
             keywords: ["a = 3", "2a = 6", "second difference is 6"],
           },
           {
-            point: "Subtracts 3n² to identify the linear remainder −2n + 5",
+            point: "Subtracts 3n² to identify the linear remainder −2n + 5 (or uses 3a + b = 7 and a + b + c = 6 to get b = −2, c = 5)",
             keywords: ["-2n + 5", "5 - 2n", "3, 1, -1"],
           },
           {
@@ -62,8 +62,8 @@ export const morePapers: Paper[] = [
             keywords: ["3n^2 - 2n + 5"],
           },
           {
-            point: "Justifies 300 is not a term via u_10 = 285 < 300 < 346 = u_11 or non-integer root n ≈ 10.25",
-            keywords: ["285", "346", "10.25", "not a term"],
+            point: "Justifies 300 is not a term via u_10 = 285 < 300 < 346 = u_11 or non-integer root n ≈ 10.26 (accept 10.3 or 10.25…)",
+            keywords: ["285", "346", "10.2", "not a term"],
           },
         ],
         commonError: "Using the second difference 6 directly as a instead of halving to a = 3, or stating 'no' without algebraic proof.",
@@ -85,11 +85,11 @@ export const morePapers: Paper[] = [
           "Let {{y = (5x - 1)/(x + 3)}} and swap {{x}} and {{y}}: {{x = (5y - 1)/(y + 3)}}. Clearing the denominator gives {{xy + 3x = 5y - 1}}. Grouping all {{y}}-terms together gives {{3x + 1 = 5y - xy = y(5 - x)}}, so {{f^(-1)(x) = (3x + 1)/(5 - x)}} (equivalently {{(-3x - 1)/(x - 5)}}). Division by zero occurs when {{5 - x = 0}}, so {{x = 5}} must be excluded from the domain of {{f^(-1)}}. Finally, {{f^(-1)(x) = 4}} is equivalent to {{x = f(4) = (5(4) - 1)/(4 + 3) = 19/7}}.",
         markScheme: [
           {
-            point: "Swaps x and y and clears denominator to get xy + 3x = 5y − 1",
+            point: "Swaps x and y and clears denominator to get xy + 3x = 5y − 1 (or, if swapping at the end, xy + 3y = 5x − 1)",
             keywords: ["xy + 3x", "x(y + 3)"],
           },
           {
-            point: "Collects y-terms, factorises y(5 − x) or y(x − 5), and states f⁻¹(x) = (3x + 1)/(5 − x) or (−3x − 1)/(x − 5)",
+            point: "Collects the terms in the new subject, factorises y(5 − x) or y(x − 5) (or x(5 − y) before swapping), and states f⁻¹(x) = (3x + 1)/(5 − x) or (−3x − 1)/(x − 5)",
             keywords: ["(3x + 1)/(5 - x)", "(-3x - 1)/(x - 5)", "y(5 - x)", "y(x - 5)"],
           },
           {
@@ -163,11 +163,11 @@ export const morePapers: Paper[] = [
             keywords: ["(0, -10)", "y-intercept is -10"],
           },
           {
-            point: "Factorises −2(x − 1)(x − 5) = 0 to find x-intercepts (1, 0) and (5, 0)",
+            point: "Factorises −2(x − 1)(x − 5) = 0, or uses the quadratic formula or completed square, to find x-intercepts (1, 0) and (5, 0)",
             keywords: ["(1, 0)", "(5, 0)", "(x - 1)(x - 5)"],
           },
           {
-            point: "Completes the square to 8 − 2(x − 3)² (or uses symmetry x = 3 to find y = 8)",
+            point: "Completes the square to 8 − 2(x − 3)² (or uses symmetry, x = −b/(2a) or dy/dx = 0 to get x = 3, then finds y = 8)",
             keywords: ["8 - 2(x - 3)^2", "-2(x - 3)^2 + 8", "(x - 3)^2"],
           },
           {
@@ -341,11 +341,11 @@ export const morePapers: Paper[] = [
             keywords: ["scale factor 1/2"],
           },
           {
-            point: "States stretch parallel to the y-axis with scale factor 4 (applied before the vertical shift)",
+            point: "States stretch parallel to the y-axis with scale factor 4 (before the shift of 1 down, or after a shift of 1/4 down)",
             keywords: ["scale factor 4"],
           },
           {
-            point: "States translation by column vector (0, −1) / 1 unit down",
+            point: "States translation by column vector (0, −1) / 1 unit down (or (0, −1/4) if it is done before the vertical stretch)",
             keywords: ["(0, -1)", "1 unit down"],
           },
           {
@@ -386,7 +386,7 @@ export const morePapers: Paper[] = [
             keywords: ["4n^2 - 11n + 7"],
           },
           {
-            point: "Subtracts S_(n−1) from S_n cleanly using brackets",
+            point: "Subtracts the whole of S_(n−1) from S_n with every sign changed correctly: 4n² − 3n − 4n² + 11n − 7",
             keywords: ["(4n^2 - 3n) - (4n^2 - 11n + 7)", "+ 11n - 7"],
           },
           {
@@ -416,7 +416,7 @@ export const morePapers: Paper[] = [
           "In an arithmetic sequence, consecutive differences are equal: {{(3k - 2) - (k + 5) = (4k + 1) - (3k - 2)}}. Simplifying both sides gives {{2k - 7 = k + 3}}, so {{k = 10}}. Substituting {{k = 10}} gives the first three terms {{15, 28, 41}}, hence {{a = 15}} and {{d = 13}}. Finally, {{S_{24} = (24/2)(2(15) + 23(13)) = 12 * (30 + 299) = 12 * 329 = 3948}}.",
         markScheme: [
           {
-            point: "Equates consecutive differences (3k − 2) − (k + 5) = (4k + 1) − (3k − 2) to form 2k − 7 = k + 3",
+            point: "Equates consecutive differences (3k − 2) − (k + 5) = (4k + 1) − (3k − 2) to form 2k − 7 = k + 3, or uses 2(3k − 2) = (k + 5) + (4k + 1)",
             keywords: ["2k - 7 = k + 3", "(3k - 2) - (k + 5)"],
           },
           {
@@ -467,7 +467,7 @@ export const morePapers: Paper[] = [
             keywords: ["6x^2 + 12x - 18", "x^2 + 2x - 3"],
           },
           {
-            point: "Factorises to (x + 3)(x − 1) = 0 and states both solutions x = 1 and x = −3",
+            point: "Solves by factorising to (x + 3)(x − 1) = 0, by the formula or by completing the square, and states both solutions x = 1 and x = −3",
             keywords: ["(x + 3)(x - 1)", "x = -3"],
           },
         ],
@@ -494,7 +494,7 @@ export const morePapers: Paper[] = [
             keywords: ["xy - 3x = 3y + 5", "14x/14"],
           },
           {
-            point: "Factorises y(x − 3) = 3x + 5 and concludes f⁻¹(x) = (3x + 5)/(x − 3) = f(x)",
+            point: "Factorises y(x − 3) = 3x + 5 and concludes f⁻¹(x) = (3x + 5)/(x − 3) = f(x) (or simplifies ff(x) = 14x/14 = x and concludes f is self-inverse)",
             keywords: ["y(x - 3)", "ff(x) = x"],
           },
           {

@@ -94,7 +94,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "algebra-quadratics-quiz-q05",
       question: "Write {{x^2 + 10x + 18}} in completed-square form {{(x + p)^2 + q}}.",
-      answer: { type: "expression", expr: "(x + 5)^2 - 7", form: "any" },
+      answer: { type: "expression", expr: "(x + 5)^2 - 7", form: "simplified" },
       traps: [
         {
           spec: { type: "expression", expr: "(x + 5)^2 + 18" },
@@ -143,7 +143,7 @@ export const practice: TopicPractice = {
       id: "algebra-quadratics-quiz-q07",
       question: "Simplify fully {{(x^2 + 7x + 12)/(x^2 - 9)}}.",
       commonError: "Cancelling the x² terms or the x's across the + and − signs instead of factorising both quadratics first — only whole bracket factors like (x + 3) can cancel.",
-      answer: { type: "expression", expr: "(x + 4)/(x - 3)", form: "any" },
+      answer: { type: "expression", expr: "(x + 4)/(x - 3)", form: "simplified" },
       solution: [
         "Factorise numerator and denominator: {{((x + 3)(x + 4))/((x - 3)(x + 3))}}.",
         "Cancel the shared factor {{(x + 3)}} to leave {{(x + 4)/(x - 3)}}.",
@@ -157,7 +157,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "algebra-quadratics-quiz-q08",
       question: "Express {{4/(x + 3) - 1/(x - 2)}} as a single fraction in its simplest form.",
-      answer: { type: "expression", expr: "(3x - 11)/((x + 3)(x - 2))", form: "any" },
+      answer: { type: "expression", expr: "(3x - 11)/((x + 3)(x - 2))", form: "simplified" },
       traps: [
         {
           spec: { type: "expression", expr: "(3x - 5)/((x + 3)(x - 2))" },
@@ -254,7 +254,7 @@ export const practice: TopicPractice = {
           answer: { type: "expression", expr: "6x^3 + 5x^2 - 17x - 6", form: "expanded" },
           traps: [
             {
-              spec: { type: "expression", expr: "6x^3 + 19x^2 - 17x - 6" },
+              spec: { type: "expression", expr: "6x^3 + 19x^2 + 11x - 6" },
               feedback: "In {{(3x + 1)(2x - 3)}}, the middle term is {{-9x + 2x = -7x}}, not {{+7x}}.",
             },
           ],
@@ -355,7 +355,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p1-q06",
           question: "Write {{3x^2 - 18x + 20}} in the form {{a(x + p)^2 + q}}.",
-          answer: { type: "expression", expr: "3(x - 3)^2 - 7", form: "any" },
+          answer: { type: "expression", expr: "3(x - 3)^2 - 7", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "3(x - 3)^2 + 11" },
@@ -438,7 +438,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p1-q09",
           question: "Simplify fully {{(4x^2 - 9)/(2x^2 + 7x + 6)}}.",
-          answer: { type: "expression", expr: "(2x - 3)/(x + 2)", form: "any" },
+          answer: { type: "expression", expr: "(2x - 3)/(x + 2)", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "(2x + 3)/(x + 2)" },
@@ -463,7 +463,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p1-q10",
           question: "Express {{(x^2 - 4x)/(x^2 - 1) ÷ (2x - 8)/(x + 1)}} as a single fraction in its simplest form.",
-          answer: { type: "expression", expr: "x/(2x - 2)", form: "any" },
+          answer: { type: "expression", expr: "x/(2x - 2)", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "(2x - 2)/x" },
@@ -487,7 +487,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p1-q11",
           question: "Express {{5/(x + 4) - (2x - 17)/(x^2 + 3x - 4)}} as a single fraction in its simplest form.",
-          answer: { type: "expression", expr: "3/(x - 1)", form: "any" },
+          answer: { type: "expression", expr: "3/(x - 1)", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "(3x - 22)/((x + 4)(x - 1))" },
@@ -548,11 +548,11 @@ export const practice: TopicPractice = {
               keywords: ["2n - 1", "2n-1", "2n + 1", "2n+1", "2n + 3", "2n+3"],
             },
             {
-              point: "M1: Expands at least one squared odd expression accurately, e.g. 4n² + 4n + 1",
+              point: "M1: Expands at least one squared odd expression accurately, e.g. 4n² + 4n + 1 (or uses the difference of two squares, e.g. 2 × 4n)",
               keywords: ["4n^2 + 4n + 1", "4n^2+4n+1", "4n^2 + 12n + 9"],
             },
             {
-              point: "A1: Simplifies to 8n or 8(n + 1) and states divisibility conclusion",
+              point: "A1: Simplifies to 8n or 8(n + 1) (or another form fully shown to be a multiple of 8) and states the divisibility conclusion",
               keywords: ["8n", "8(n + 1)", "8(n+1)", "divisible by eight"],
             },
           ],
@@ -720,7 +720,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p2-q06",
           question: "Write {{4x^2 + 16x + 9}} in the form {{a(x + p)^2 + q}}.",
-          answer: { type: "expression", expr: "4(x + 2)^2 - 7", form: "any" },
+          answer: { type: "expression", expr: "4(x + 2)^2 - 7", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "4(x + 2)^2 + 5" },
@@ -743,7 +743,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p2-q07",
           question: "Write {{5 - 12x - 3x^2}} in the form {{q - a(x + p)^2}}.",
-          answer: { type: "expression", expr: "17 - 3(x + 2)^2", form: "any" },
+          answer: { type: "expression", expr: "17 - 3(x + 2)^2", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "-7 - 3(x + 2)^2" },
@@ -773,7 +773,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p2-q08",
           question: "Simplify fully {{(12 - 3x)/(x^2 - x - 12)}}.",
-          answer: { type: "expression", expr: "-3/(x + 3)", form: "any" },
+          answer: { type: "expression", expr: "-3/(x + 3)", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "3/(x + 3)" },
@@ -797,7 +797,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p2-q09",
           question: "Express {{2/(x - 4) + 3/(x + 1)}} as a single fraction in its simplest form.",
-          answer: { type: "expression", expr: "(5x - 10)/((x - 4)(x + 1))", form: "any" },
+          answer: { type: "expression", expr: "(5x - 10)/((x - 4)(x + 1))", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "5/(2x - 3)" },
@@ -819,7 +819,7 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "algebra-quadratics-p2-q10",
           question: "Express {{7/(x + 2) - (3x - 29)/(x^2 - x - 6)}} as a single fraction in its simplest form.",
-          answer: { type: "expression", expr: "4/(x - 3)", form: "any" },
+          answer: { type: "expression", expr: "4/(x - 3)", form: "simplified" },
           traps: [
             {
               spec: { type: "expression", expr: "(4x - 50)/((x - 3)(x + 2))" },
@@ -905,19 +905,19 @@ export const practice: TopicPractice = {
             "Let the first number be {{2m + 1}} and the second be {{2n + 1}}, where {{m}} and {{n}} are independent whole numbers. Multiplying them gives {{(2m + 1)(2n + 1) = 4mn + 2m + 2n + 1 = 2(2mn + m + n) + 1}}. Since {{2mn + m + n}} is a whole number, twice it is even, so adding one guarantees an odd result.",
           markScheme: [
             {
-              point: "M1: Writes first odd integer as 2m + 1 (or 2a + 1, 2p + 1)",
+              point: "M1: Writes the first odd integer in general form, e.g. 2m + 1 (or 2m − 1, or any other letter)",
               keywords: ["2m + 1", "2m+1", "2m - 1", "2a + 1", "2p + 1"],
             },
             {
-              point: "M1: Uses a DIFFERENT integer variable for the second odd integer, e.g. 2n + 1",
+              point: "M1: Uses a DIFFERENT integer variable for the second odd integer, e.g. 2n + 1 (or 2n − 1)",
               keywords: ["2n + 1", "2n+1", "2n - 1", "2b + 1", "2q + 1"],
             },
             {
-              point: "A1: Expands product accurately to 4mn + 2m + 2n + 1",
+              point: "A1: Expands their product accurately, e.g. 4mn + 2m + 2n + 1 (or 4mn − 2m − 2n + 1 from 2m − 1 and 2n − 1)",
               keywords: ["4mn + 2m + 2n + 1", "4mn+2m+2n+1", "4ab + 2a + 2b + 1", "4pq + 2p + 2q + 1"],
             },
             {
-              point: "R1: Factorises into 2(2mn + m + n) + 1 (even + 1) and concludes",
+              point: "R1: Writes it as 2 × an integer + 1, e.g. 2(2mn + m + n) + 1 (even + 1), and concludes it is odd",
               keywords: ["2(2mn + m + n) + 1", "2(2ab + a + b) + 1", "2(2pq + p + q) + 1", "twice"],
             },
           ],
@@ -1061,7 +1061,7 @@ export const practice: TopicPractice = {
       answer: { type: "fraction", n: -31, d: 4, simplest: true, form: "improper" },
       traps: [
         {
-          spec: { type: "fraction", n: -14, d: 4 },
+          spec: { type: "fraction", n: 19, d: 4 },
           feedback: "Multiply {{-25/4}} by {{3}} to get {{-75/4}} before adding {{11 = 44/4}}!",
         },
       ],
@@ -1083,7 +1083,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "algebra-quadratics-ch-q06",
       question: "Simplify fully {{(6x^2 + 7x - 3)/(10 - 5x) ÷ (2x^2 + 9x + 9)/(x^2 + x - 6)}}.",
-      answer: { type: "expression", expr: "(1 - 3x)/5", form: "any" },
+      answer: { type: "expression", expr: "(1 - 3x)/5", form: "simplified" },
       traps: [
         {
           spec: { type: "expression", expr: "(3x - 1)/5" },
@@ -1133,7 +1133,7 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "algebra-quadratics-ch-q08",
       question: "Make {{x}} the subject of the self-inverse formula {{y = (4x - 3)/(2x - 4)}}. Give the expression for {{x}} in terms of {{y}}.",
-      commonError: "Leaving x on both sides (e.g. x = (4 + ... x)/...) instead of collecting every x-term on one side and factorising x out.",
+      commonError: "Leaving x on both sides (e.g. x = (2xy − 4y + 3)/4) instead of collecting every x-term on one side and factorising x out.",
       answer: { type: "expression", expr: "(4y - 3)/(2y - 4)", form: "any" },
       solution: [
         "Multiply by {{(2x - 4)}}: {{2xy - 4y = 4x - 3}}.",

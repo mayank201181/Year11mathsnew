@@ -70,7 +70,7 @@ export const paper: ExamPaper = {
       guideRef: "quadratic-equations",
       difficulty: "core",
       question: "Solve {{3x^2 - 7x - 5 = 0}}. Give both solutions correct to 2 decimal places.",
-      answer: { type: "list", values: [2.91, -0.57], ordered: false, tolerance: 0.01, display: "2.91, −0.57" },
+      answer: { type: "list", values: [2.91, -0.57], ordered: false, tolerance: 0.005, display: "2.91, −0.57" },
       solution: [
         "Identify {{a = 3}}, {{b = -7}}, {{c = -5}} and substitute into {{x = (-b ± sqrt(b^2 - 4ac)) / (2a)}}.",
         "Discriminant: {{(-7)^2 - 4(3)(-5) = 49 + 60 = 109}}.",
@@ -196,7 +196,7 @@ export const paper: ExamPaper = {
       guideRef: "bearings-and-trig-graphs",
       difficulty: "core",
       question: "Ship {{Q}} is {{15}} km from port {{P}} on a bearing of {{040°}}. Ship {{R}} is {{20}} km from port {{P}} on a bearing of {{130°}}. Calculate the **bearing of {{Q}} from {{R}}**, correct to 1 decimal place.",
-      answer: { type: "number", value: 346.9, tolerance: 0.1, display: "346.9°" },
+      answer: { type: "number", value: 346.9, tolerance: 0.05, display: "346.9°" },
       solution: [
         "At port {{P}}, angle {{QPR = 130° - 40° = 90°}}, so triangle {{PQR}} is right-angled at {{P}}.",
         "In right-angled triangle {{PQR}}: {{tan(PRQ) = PQ / PR = 15 / 20 = 0.75 => angle PRQ = arctan(0.75) = 36.87°}}.",
@@ -253,7 +253,7 @@ export const paper: ExamPaper = {
       topicId: "sequences-functions-graphs",
       guideRef: "cubic-reciprocal-exponential",
       difficulty: "core",
-      question: "An exponential curve has equation {{y = k * a^x}}, where {{k}} and {{a}} are positive constants. The curve passes through {{(0, 5)}} and {{(3, 40)}}. Find the value of {{y}} when {{x = 5}}.",
+      question: "**Extension (not on the 4MA1 specification).** An exponential curve has equation {{y = k * a^x}}, where {{k}} and {{a}} are positive constants. The curve passes through {{(0, 5)}} and {{(3, 40)}}. Find the value of {{y}} when {{x = 5}}.",
       options: ["{{160}}", "{{80}}", "{{65}}", "{{320}}"],
       answerIndex: 0,
       explanation:
@@ -307,7 +307,7 @@ export const paper: ExamPaper = {
       guideRef: "sectors-segments",
       difficulty: "core",
       question: "{{OAB}} is a sector of a circle with centre {{O}}, radius {{10}} cm and sector angle {{60°}}. Calculate the area of the minor **segment** bounded by chord {{AB}} and arc {{AB}}. Give your answer in cm² correct to 3 significant figures.",
-      answer: { type: "number", value: 9.06, tolerance: 0.03, display: "9.06 cm²" },
+      answer: { type: "number", value: 9.06, tolerance: 0.005, display: "9.06 cm²" },
       solution: [
         "Area of sector {{OAB = (60/360) * pi * 10^2 = (50/3)*pi ≈ 52.3599}} cm².",
         "Area of triangle {{OAB = (1/2) * 10 * 10 * sin(60°) = 25*sqrt(3) ≈ 43.3013}} cm².",
@@ -326,14 +326,14 @@ export const paper: ExamPaper = {
       guideRef: "upper-lower-bounds",
       difficulty: "core",
       question: "A sprinter runs {{400}} m (measured correct to the nearest {{10}} m) in {{52.4}} seconds (measured correct to the nearest {{0.1}} s). Calculate the **upper bound** of the sprinter's average speed in m/s, correct to 2 decimal places.",
-      answer: { type: "number", value: 7.74, tolerance: 0.015, display: "7.74 m/s" },
+      answer: { type: "number", value: 7.74, tolerance: 0.005, display: "7.74 m/s" },
       solution: [
         "Distance {{400}} m to nearest {{10}} m has upper bound {{400 + 5 = 405}} m.",
         "Time {{52.4}} s to nearest {{0.1}} s has lower bound {{52.4 - 0.05 = 52.35}} s.",
         "Maximum speed {{= d_UB / t_LB = 405 / 52.35 = 7.73639... = 7.74}} m/s (2 d.p.).",
       ],
       traps: [
-        { spec: { type: "number", value: 7.72, tolerance: 0.01 }, feedback: "7.72 divides UB by UB (405 / 52.45) — to MAXIMISE a quotient, divide UB by LB (52.35)!" },
+        { spec: { type: "number", value: 7.72, tolerance: 0.005 }, feedback: "7.72 divides UB by UB (405 / 52.45) — to MAXIMISE a quotient, divide UB by LB (52.35)!" },
         { spec: { type: "number", value: 7.65, tolerance: 0.015 }, feedback: "400 m is to the nearest 10 m, so the upper bound is 405 m, not 400.5 m!" },
       ],
       commonError: "Dividing 405 by 52.45 instead of 52.35, or using 400.5 m instead of 405 m.",
@@ -388,7 +388,7 @@ export const paper: ExamPaper = {
       traps: [
         { spec: { type: "number", value: 7.55, tolerance: 0.05 }, feedback: "7.55 cm (√57) uses acute angle ABC = 60° — since ABC is OBTUSE, ABC = 120° and cos(120°) = −0.5!" },
       ],
-      commonError: "Using acute angle 60° instead of obtuse angle 120° (where cos 120° = −1/2 makes −2bc cos B positive!).",
+      commonError: "Using acute angle 60° instead of obtuse angle 120° (where cos 120° = −1/2 makes −2ac cos B positive!).",
       hints: [
         "Use {{(1/2)(7)(8)sin(ABC) = 14*sqrt(3)}} to find {{sin(ABC)}}.",
         "Since {{ABC}} is obtuse, subtract {{60°}} from {{180°}} to get {{120°}}.",
@@ -406,10 +406,10 @@ export const paper: ExamPaper = {
       modelAnswer:
         "AB = b − a, so OP = OA + (3/5)AB = a + (3/5)(b − a) = (2/5)a + (3/5)b. Since OM = (1/2)b, MP = OP − OM = (2/5)a + (3/5)b − (1/2)b = (2/5)a + (1/10)b = (1/10)(4a + b). Also MQ = OQ − OM = (2a + b) − (1/2)b = 2a + (1/2)b = (1/2)(4a + b). Therefore MQ = 5 MP, so MQ is parallel to MP, and because they share the common point M, the points M, P and Q are collinear.",
       markScheme: [
-        { point: "Finds AB = b − a and position vector OP = (2/5)a + (3/5)b", keywords: ["b - a", "b − a", "2/5", "3/5"] },
-        { point: "Finds MP = (2/5)a + (1/10)b in simplified form", keywords: ["1/10", "0.1b", "4a + b"] },
-        { point: "Finds MQ = 2a + (1/2)b (or PQ = (8/5)a + (2/5)b) and shows scalar multiple (MQ = 5 MP or PQ = 4 MP)", keywords: ["5 mp", "5mp", "4 mp", "4mp", "scalar multiple", "parallel"] },
-        { point: "States parallel AND common point M (or P) to conclude collinearity", keywords: ["common point", "share point", "share m", "through m", "collinear"] },
+        { point: "Finds AB = b − a (or BA = a − b) and uses AP : PB = 3 : 2 to reach P, e.g. OP = (2/5)a + (3/5)b, AP = (3/5)(b − a) or BP = (2/5)(a − b)", keywords: ["b - a", "b − a", "2/5", "3/5"] },
+        { point: "Finds one vector along the line in simplified form: MP = (2/5)a + (1/10)b, or PQ = (8/5)a + (2/5)b", keywords: ["1/10", "0.1b", "4a + b"] },
+        { point: "Finds a second vector along the line, e.g. MQ = 2a + (1/2)b or PQ = (8/5)a + (2/5)b, and shows one is a scalar multiple of the other (e.g. MQ = 5 MP, PQ = 4 MP or MQ = (5/4)PQ)", keywords: ["5 mp", "5mp", "4 mp", "4mp", "scalar multiple", "parallel"] },
+        { point: "States parallel AND common point M (or P or Q) to conclude collinearity", keywords: ["common point", "share point", "share m", "through m", "collinear"] },
       ],
       commonError: "Showing MQ = 5 MP and writing 'therefore collinear' without explicitly stating both 'parallel' and 'share a common point M' (loses final A1 mark!).",
       hints: [
