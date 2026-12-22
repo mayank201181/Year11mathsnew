@@ -23,7 +23,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "number-bounds-surds-m1-q02",
-        question: "A positive number {{y}} is **truncated** to 2 decimal places to give {{3.48}}. Which inequality shows the error interval for {{y}}?",
+        question: "**Extension (not on the 4MA1 specification).** A positive number {{y}} is **truncated** to 2 decimal places to give {{3.48}}. Which inequality shows the error interval for {{y}}?",
         options: ["{{3.48 <= y <= 3.49}}", "{{3.475 <= y < 3.485}}", "{{3.48 <= y < 3.49}}", "{{3.47 <= y < 3.49}}"],
         answerIndex: 2,
         explanation:
@@ -46,7 +46,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "upper-lower-bounds",
         hints: [
-          "Find the bounds of {{a}} (nearest 10 -> ±5) and {{b}} (nearest 1 -> ±0.5) first.",
+          "Find the bounds of {{a}} (nearest 10 → ±5) and {{b}} (nearest 1 → ±0.5) first.",
           "To make {{a - b}} as large as possible, subtract the **smallest** possible value of {{b}} from the **largest** possible value of {{a}}.",
         ],
       },
@@ -121,7 +121,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "fractional-negative-indices",
         hints: [
-          "Use Flip -> Root -> Power: flip {{4/9}} to {{9/4}} to clear the minus sign.",
+          "Use Flip → Root → Power: flip {{4/9}} to {{9/4}} to clear the minus sign.",
           "Take the square root of {{9/4}}, then cube numerator and denominator.",
         ],
       },
@@ -963,7 +963,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "number-bounds-surds-m4-q02",
-        question: "A positive number {{k}} is **truncated** to 1 decimal place as {{9.0}}. Which inequality is the correct error interval for {{k}}?",
+        question: "**Extension (not on the 4MA1 specification).** A positive number {{k}} is **truncated** to 1 decimal place as {{9.0}}. Which inequality is the correct error interval for {{k}}?",
         options: ["{{8.95 <= k < 9.05}}", "{{8.9 <= k < 9.1}}", "{{9.0 <= k < 9.1}}", "{{9.0 <= k <= 9.1}}"],
         answerIndex: 2,
         explanation:
@@ -986,7 +986,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "upper-lower-bounds",
         hints: [
-          "Find {{LB_d = 115}} (nearest 10 -> ±5) and {{UB_f = 8.05}} (1 d.p. -> ±0.05).",
+          "Find {{LB_d = 115}} (nearest 10 → ±5) and {{UB_f = 8.05}} (1 d.p. → ±0.05).",
           "To minimise a quotient {{d / f}}, compute {{LB_d / UB_f}}.",
         ],
       },
@@ -1091,7 +1091,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "fractional-negative-indices",
         hints: [
-          "Use Flip -> Root -> Power: {{(1/16)^(-3/4) = 16^(3/4)}}.",
+          "Use Flip → Root → Power: {{(1/16)^(-3/4) = 16^(3/4)}}.",
           "Find the 4th root of {{16}}, then cube it.",
         ],
       },
@@ -1592,7 +1592,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "upper-lower-bounds",
         hints: [
-          "In {{150}} to 2 s.f., the 2nd significant figure (`5`) is in the tens column -> {{UB_A = 155}}.",
+          "In {{150}} to 2 s.f., the 2nd significant figure (`5`) is in the tens column → {{UB_A = 155}}.",
           "Rearrange {{A = pi * r^2}} to make {{r}} the subject: {{r = sqrt(A / pi)}}.",
           "Evaluate {{sqrt(155 / pi)}} to 3 significant figures.",
         ],

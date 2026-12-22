@@ -9,11 +9,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m1-q01",
         question:
-          "Given the column vectors {{p = (3, -2)}} and {{q = (-1, 5)}}, work out {{2p - 3q}}.",
-        options: ["{{(9, 11)}}", "{{(3, -19)}}", "{{(3, 11)}}", "{{(9, -19)}}"],
+          "Given the column vectors {{p = col(3, -2)}} and {{q = col(-1, 5)}}, work out {{2p - 3q}}.",
+        options: ["{{col(9, 11)}}", "{{col(3, -19)}}", "{{col(3, 11)}}", "{{col(9, -19)}}"],
         answerIndex: 3,
         explanation:
-          "{{2p = (6, -4)}} and {{3q = (-3, 15)}}. Subtracting component-by-component gives {{(6 - (-3), -4 - 15) = (9, -19)}}. {{(3, -19)}} comes from forgetting that {{6 - (-3) = +9}}.",
+          "{{2p = col(6, -4)}} and {{3q = col(-3, 15)}}. Subtracting component-by-component gives {{col(6 - (-3), -4 - 15) = col(9, -19)}}. {{col(3, -19)}} comes from forgetting that {{6 - (-3) = +9}}.",
         difficulty: "warmup",
         guideRef: "vector-geometry-proofs",
         hints: ["First multiply {{p}} by 2 and {{q}} by 3.", "Watch the double negative in the horizontal component: {{6 - (-3)}}."],
@@ -23,7 +23,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m1-q02",
         question:
-          "Find the magnitude (length) of the column vector {{v = (-8, 15)}}.",
+          "Find the magnitude (length) of the column vector {{v = col(-8, 15)}}.",
         options: ["{{13}}", "{{7}}", "{{17}}", "{{23}}"],
         answerIndex: 2,
         explanation:
@@ -243,11 +243,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m1-q16",
         question:
-          "Point {{A}} has position vector {{OA = (4, -3)}} and the displacement vector from {{A}} to {{B}} is {{AB = (-7, 9)}}. What is the position vector {{OB}}?",
-        options: ["{{(-3, 6)}}", "{{(11, -12)}}", "{{(-11, 12)}}", "{{(-3, -12)}}"],
+          "Point {{A}} has position vector {{OA = col(4, -3)}} and the displacement vector from {{A}} to {{B}} is {{AB = col(-7, 9)}}. What is the position vector {{OB}}?",
+        options: ["{{col(-3, 6)}}", "{{col(11, -12)}}", "{{col(-11, 12)}}", "{{col(-3, -12)}}"],
         answerIndex: 0,
         explanation:
-          "Routing nose-to-tail gives {{OB = OA + AB = (4 + (-7), -3 + 9) = (-3, 6)}}. {{(-11, 12)}} computes {{AB - OA}} and {{(11, -12)}} computes {{OA - AB}}, reversing the vector addition.",
+          "Routing nose-to-tail gives {{OB = OA + AB = col(4 + (-7), -3 + 9) = col(-3, 6)}}. {{col(-11, 12)}} computes {{AB - OA}} and {{col(11, -12)}} computes {{OA - AB}}, reversing the vector addition.",
         difficulty: "warmup",
         guideRef: "vector-geometry-proofs",
         hints: [
@@ -583,7 +583,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m2-q15",
         question:
-          "Given column vectors {{a = (4, -3)}} and {{b = (-2, k)}}, and {{2a + b = (6, 5)}}, find the value of {{k}}.",
+          "Given column vectors {{a = col(4, -3)}} and {{b = col(-2, k)}}, and {{2a + b = col(6, 5)}}, find the value of {{k}}.",
         options: ["{{-1}}", "{{2}}", "{{11}}", "{{8}}"],
         answerIndex: 2,
         explanation:
@@ -723,7 +723,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m3-q03",
         question:
-          "The column vector {{v = (k, -12)}} has magnitude {{|v| = 13}}, where {{k < 0}}. Find {{k}}.",
+          "The column vector {{v = col(k, -12)}} has magnitude {{|v| = 13}}, where {{k < 0}}. Find {{k}}.",
         options: ["{{-1}}", "{{-5}}", "{{5}}", "{{-25}}"],
         answerIndex: 1,
         explanation:
@@ -1045,11 +1045,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m4-q01",
         question:
-          "Points {{A}} and {{B}} have position vectors {{OA = (-6, 4)}} and {{OB = (10, -2)}}. What is the position vector of {{M}}, the midpoint of {{AB}}?",
-        options: ["{{(8, -3)}}", "{{(4, 2)}}", "{{(2, 1)}}", "{{(-8, 3)}}"],
+          "Points {{A}} and {{B}} have position vectors {{OA = col(-6, 4)}} and {{OB = col(10, -2)}}. What is the position vector of {{M}}, the midpoint of {{AB}}?",
+        options: ["{{col(8, -3)}}", "{{col(4, 2)}}", "{{col(2, 1)}}", "{{col(-8, 3)}}"],
         answerIndex: 2,
         explanation:
-          "The midpoint position vector averages the two endpoints: {{OM = (1/2)(OA + OB) = (1/2)((-6 + 10, 4 + (-2))) = (2, 1)}}. {{(8, -3)}} computes {{(1/2)(OB - OA) = AM}}, the displacement from {{A}} to {{M}}, rather than the position vector from {{O}}.",
+          "The midpoint position vector averages the two endpoints: {{OM = (1/2)(OA + OB) = (1/2)col(-6 + 10, 4 + (-2)) = col(2, 1)}}. {{col(8, -3)}} computes {{(1/2)(OB - OA) = AM}}, the displacement from {{A}} to {{M}}, rather than the position vector from {{O}}.",
         difficulty: "warmup",
         guideRef: "vector-geometry-proofs",
         hints: [
@@ -1062,7 +1062,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m4-q02",
         question:
-          "Find the exact magnitude of the column vector {{w = (-6, 3)}}, leaving your answer as a simplified surd.",
+          "Find the exact magnitude of the column vector {{w = col(-6, 3)}}, leaving your answer as a simplified surd.",
         options: ["{{3*sqrt(5)}}", "{{3*sqrt(3)}}", "{{5*sqrt(3)}}", "{{9}}"],
         answerIndex: 0,
         explanation:
@@ -1428,11 +1428,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m5-q01",
         question:
-          "Points {{A}}, {{B}}, and {{C}} have position vectors {{OA = (2, -1)}}, {{OB = (7, 3)}}, and {{OC = (5, 9)}}. Given that {{ABCD}} is a parallelogram (vertices in order around the perimeter), find the position vector {{OD}}.",
-        options: ["{{(4, -7)}}", "{{(0, 5)}}", "{{(10, 13)}}", "{{(14, 11)}}"],
+          "Points {{A}}, {{B}}, and {{C}} have position vectors {{OA = col(2, -1)}}, {{OB = col(7, 3)}}, and {{OC = col(5, 9)}}. Given that {{ABCD}} is a parallelogram (vertices in order around the perimeter), find the position vector {{OD}}.",
+        options: ["{{col(4, -7)}}", "{{col(0, 5)}}", "{{col(10, 13)}}", "{{col(14, 11)}}"],
         answerIndex: 1,
         explanation:
-          "Tracing {{A -> B -> C -> D}} around the perimeter makes side {{AD}} equal and parallel to {{BC}}. Since {{BC = OC - OB = (-2, 6)}}, we get {{OD = OA + BC = (2 + (-2), -1 + 6) = (0, 5)}}. {{(10, 13)}} computes {{OC + AB}}, which places {{D}} at the fourth vertex of {{ABDC}} instead of {{ABCD}}.",
+          "Tracing {{A -> B -> C -> D}} around the perimeter makes side {{AD}} equal and parallel to {{BC}}. Since {{BC = OC - OB = col(-2, 6)}}, we get {{OD = OA + BC = col(2 + (-2), -1 + 6) = col(0, 5)}}. {{col(10, 13)}} computes {{OC + AB}}, which places {{D}} at the fourth vertex of {{ABDC}} instead of {{ABCD}}.",
         difficulty: "core",
         guideRef: "vector-geometry-proofs",
         hints: [
@@ -1467,11 +1467,11 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m5-q03",
         question:
-          "Column vectors {{u = (3, -5)}} and {{v = (2k - 1, 15)}} are parallel. Find the value of {{k}}.",
+          "Column vectors {{u = col(3, -5)}} and {{v = col(2k - 1, 15)}} are parallel. Find the value of {{k}}.",
         options: ["{{-4}}", "{{5}}", "{{-5}}", "{{4}}"],
         answerIndex: 0,
         explanation:
-          "Comparing bottom components gives the scalar multiplier {{15 / (-5) = -3}}, so {{v = -3 * u = (-9, 15)}}. Setting {{2k - 1 = -9}} gives {{2k = -8}}, so {{k = -4}}. {{5}} uses multiplier {{+3}} instead of {{-3}}, forgetting that {{15}} and {{-5}} have opposite signs.",
+          "Comparing bottom components gives the scalar multiplier {{15 / (-5) = -3}}, so {{v = -3 * u = col(-9, 15)}}. Setting {{2k - 1 = -9}} gives {{2k = -8}}, so {{k = -4}}. {{5}} uses multiplier {{+3}} instead of {{-3}}, forgetting that {{15}} and {{-5}} have opposite signs.",
         difficulty: "core",
         guideRef: "vector-geometry-proofs",
         hints: [
@@ -1831,15 +1831,15 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "vectors-sets-stats-m6-q03",
         question:
-          "Points {{A}} and {{B}} have position vectors {{OA = (2, -1)}} and {{OB = (k, 5)}}, where {{k < 0}}. Given that the length {{|AB| = 10}}, find {{k}}.",
+          "Points {{A}} and {{B}} have position vectors {{OA = col(2, -1)}} and {{OB = col(k, 5)}}, where {{k < 0}}. Given that the length {{|AB| = 10}}, find {{k}}.",
         options: ["{{-8}}", "{{10}}", "{{-6}}", "{{-10}}"],
         answerIndex: 2,
         explanation:
-          "{{AB = OB - OA = (k - 2, 5 - (-1)) = (k - 2, 6)}}. Using Pythagoras, {{(k - 2)^2 + 6^2 = 10^2 => (k - 2)^2 = 64}}, so {{k - 2 = 8}} ({{k = 10}}) or {{k - 2 = -8}} ({{k = -6}}). Because {{k < 0}}, {{k = -6}}. {{10}} ignores the negative condition, and {{-8}} forgets to add {{2}} when solving {{k - 2 = -8}}.",
+          "{{AB = OB - OA = col(k - 2, 5 - (-1)) = col(k - 2, 6)}}. Using Pythagoras, {{(k - 2)^2 + 6^2 = 10^2 => (k - 2)^2 = 64}}, so {{k - 2 = 8}} ({{k = 10}}) or {{k - 2 = -8}} ({{k = -6}}). Because {{k < 0}}, {{k = -6}}. {{10}} ignores the negative condition, and {{-8}} forgets to add {{2}} when solving {{k - 2 = -8}}.",
         difficulty: "core",
         guideRef: "vector-geometry-proofs",
         hints: [
-          "First find {{AB = OB - OA = (k - 2, 6)}} (watch {{5 - (-1) = 6}}!).",
+          "First find {{AB = OB - OA = col(k - 2, 6)}} (watch {{5 - (-1) = 6}}!).",
           "Solve {{(k - 2)^2 + 36 = 100}} and select the solution with {{k < 0}}.",
         ],
         strategy: "Form displacement vector AB, square magnitude, then filter by sign",

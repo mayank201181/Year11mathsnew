@@ -33,7 +33,7 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Use the quadratic formula with {{a = 4}}, {{b = -7}}, and {{c = -3}}: {{x = (7 +- sqrt((-7)^2 - 4(4)(-3)))/(2 * 4)}}. Evaluating inside the square root gives {{49 + 48 = 97}}, so {{x = (7 +- sqrt(97))/8}}. Computing both branches gives {{(7 + 9.8489)/8 = 2.11}} and {{(7 - 9.8489)/8 = -0.356}} (to 3 s.f.).",
         markScheme: [
-          { point: "Shows the substitution into the quadratic formula with (−7)² and 2 × 4 (or completes the square correctly)", keywords: ["(-7)^2", "4(4)(-3)", "quadratic formula"] },
+          { point: "Shows the substitution into the quadratic formula, e.g. (7 ± √((−7)² − 4(4)(−3)))/(2 × 4) or (7 ± √(49 + 48))/8 (or completes the square correctly)", keywords: ["(-7)^2", "4(4)(-3)", "quadratic formula"] },
           { point: "Evaluates the discriminant accurately as 97 (49 + 48), or reaches (x − 7/8)² = 97/64", keywords: ["97", "49 + 48"] },
           { point: "Finds positive root x = 2.11 (3 s.f.)", keywords: ["2.11"] },
           { point: "Finds negative root x = −0.356 (3 s.f.)", keywords: ["-0.356"] },
@@ -143,10 +143,10 @@ export const morePapers: Paper[] = [
         modelAnswer:
           "Substitute {{y = 2x + 3}} into the circle equation: {{x^2 + (2x + 3)^2 = 26}}. Expanding using FOIL gives {{x^2 + 4x^2 + 12x + 9 = 26}}, which simplifies to {{5x^2 + 12x - 17 = 0}}. Factorising gives {{(5x + 17)(x - 1) = 0}}, so {{x = -3.4}} or {{x = 1}}. Substituting each root into the linear equation: when {{x = 1}}, {{y = 2(1) + 3 = 5}}; when {{x = -3.4}}, {{y = 2(-3.4) + 3 = -3.8}}. Paired solutions: {{(1, 5)}} and {{(-3.4, -3.8)}}.",
         markScheme: [
-          { point: "Substitutes y = 2x + 3 to form x² + (2x + 3)² = 26", keywords: ["(2x + 3)^2"] },
-          { point: "Expands (2x + 3)² accurately as 4x² + 12x + 9", keywords: ["4x^2 + 12x + 9", "12x"] },
-          { point: "Simplifies to 5x² + 12x − 17 = 0", keywords: ["5x^2 + 12x - 17"] },
-          { point: "Solves it to find x = 1 and x = −3.4, e.g. from (5x + 17)(x − 1) = 0 or the quadratic formula", keywords: ["(5x + 17)(x - 1)", "-3.4"] },
+          { point: "Substitutes the line into the circle, e.g. x² + (2x + 3)² = 26", keywords: ["(2x + 3)^2"] },
+          { point: "Expands the squared bracket accurately, e.g. (2x + 3)² = 4x² + 12x + 9", keywords: ["4x^2 + 12x + 9", "12x"] },
+          { point: "Simplifies to a correct quadratic, e.g. 5x² + 12x − 17 = 0 (in y: 5y² − 6y − 95 = 0)", keywords: ["5x^2 + 12x - 17"] },
+          { point: "Solves it to find x = 1 and x = −3.4 (or y = 5 and y = −3.8), e.g. from (5x + 17)(x − 1) = 0 or the quadratic formula", keywords: ["(5x + 17)(x - 1)", "-3.4"] },
           { point: "Pairs both coordinates correctly using the linear equation: (1, 5) and (−3.4, −3.8)", keywords: ["(1, 5)", "(-3.4, -3.8)"] },
         ],
         commonError: "Expanding (2x + 3)² as 4x² + 9 (dropping the 12x middle term), or substituting x into x² + y² = 26 and choosing the wrong sign for y.",
@@ -240,7 +240,7 @@ export const morePapers: Paper[] = [
           "Substitute {{u = x^2}} to rewrite the quartic as {{u^2 - 29u + 100 = 0}}. Factorising gives {{(u - 4)(u - 25) = 0}}, so {{u = 4}} or {{u = 25}}. Undoing the substitution yields {{x^2 = 4}} or {{x^2 = 25}}. Taking both positive and negative square roots gives all four real solutions: {{x = -5, -2, 2, 5}}.",
         markScheme: [
           { point: "Treats it as a quadratic in x²: u = x² gives u² − 29u + 100 = 0 (or factorises straight into brackets in x²)", keywords: ["u = x^2", "u^2 - 29u + 100"] },
-          { point: "Factorises into (u − 4)(u − 25) = 0 (or (x² − 4)(x² − 25) = 0)", keywords: ["(u - 4)(u - 25)", "(x^2 - 4)(x^2 - 25)"] },
+          { point: "Factorises into (u − 4)(u − 25) = 0 (or (x² − 4)(x² − 25) = 0), or uses the quadratic formula to get u = 4 and u = 25", keywords: ["(u - 4)(u - 25)", "(x^2 - 4)(x^2 - 25)"] },
           { point: "Undoes substitution to obtain x² = 4 and x² = 25", keywords: ["x^2 = 4", "x^2 = 25"] },
           { point: "Takes both ± roots to list all four real solutions −5, −2, 2, 5", keywords: ["-5, -2, 2, 5", "+-2", "+-5"] },
         ],
@@ -420,7 +420,7 @@ export const morePapers: Paper[] = [
           "Solve the linear inequality: {{5x > 10 => x > 2}}. For the quadratic inequality, multiply by {{-1}} and flip {{>=}} to {{<=}}: {{x^2 - 2x - 24 <= 0}}. Factorising gives {{(x - 6)(x + 4) <= 0}}, so the quadratic interval is {{-4 <= x <= 6}}. Overlapping {{x > 2}} and {{-4 <= x <= 6}} on a number line gives the combined set {{2 < x <= 6}}.",
         markScheme: [
           { point: "Solves linear inequality to obtain x > 2", keywords: ["x > 2"] },
-          { point: "Rearranges to x² − 2x − 24 ≤ 0, reversing ≥ to ≤ (or keeps 24 + 2x − x² ≥ 0 and uses an n-shaped parabola)", keywords: ["x^2 - 2x - 24 <= 0", "flip"] },
+          { point: "Rearranges to x² − 2x − 24 ≤ 0, reversing ≥ to ≤ (or works correctly with 24 + 2x − x² ≥ 0 as it stands, e.g. from an n-shaped sketch)", keywords: ["x^2 - 2x - 24 <= 0", "flip"] },
           { point: "Finds the critical values −4 and 6 (by factorising or the formula) and the interval −4 ≤ x ≤ 6", keywords: ["(x - 6)(x + 4)", "-4 <= x <= 6"] },
           { point: "Intersects both intervals accurately with strict < and inclusive ≤: 2 < x ≤ 6", keywords: ["2 < x <= 6"] },
         ],

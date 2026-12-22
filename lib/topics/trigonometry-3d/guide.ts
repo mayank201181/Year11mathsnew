@@ -152,7 +152,7 @@ export const guide: TopicGuide = {
       keyPoints: [
         "Draw arrows connecting each known angle to its opposite side — a complete arrow means Sine Rule!",
         "Put unknown on the numerator so rearrangement takes a single multiplication.",
-        "Always scan the question stem for the word **obtuse**: if the angle you found with {{sin^(-1)}} is the obtuse one, compute {{180° - theta}}. In the Cosine Rule, {{cos^(-1)}} already gives the obtuse angle.",
+        "Always scan the question stem for the word **obtuse**. If it describes the angle you are finding with the Sine Rule, {{sin^(-1)}} only gives the acute angle {{theta}}, so the answer is {{180° - theta}}. With the Cosine Rule, {{cos^(-1)}} gives the obtuse angle straight away.",
       ],
       whyItWorks:
         "Dropping perpendicular height {{h}} from {{C}} to {{AB}} gives {{h = b sin A}} in one right-angled piece and {{h = a sin B}} in the other. Equating {{b sin A = a sin B}} divides immediately into {{a/(sin A) = b/(sin B)}}.",
@@ -357,7 +357,7 @@ export const guide: TopicGuide = {
       { name: "3D Pythagoras (Cuboid)", formula: "{{d = sqrt(l^2 + w^2 + h^2)}}", note: "Space diagonal" },
       { name: "Sine Rule", formula: "{{a/(sin A) = b/(sin B) = c/(sin C)}}", note: "On the exam formula sheet. Check {{180° - theta}} if obtuse!" },
       { name: "Cosine Rule (Side)", formula: "{{a^2 = b^2 + c^2 - 2bc cos A}}", note: "On the exam formula sheet. SAS; watch {{-2bc cos A > 0}} if {{A > 90°}}" },
-      { name: "Cosine Rule (Angle)", formula: "{{cos A = (b^2 + c^2 - a^2)/(2bc)}}", note: "Not on the exam sheet in this form: rearrange the Cosine Rule that is. SSS; largest angle opposite longest side" },
+      { name: "Cosine Rule (Angle)", formula: "{{cos A = (b^2 + c^2 - a^2)/(2bc)}}", note: "Not on the exam formula sheet in this form: rearrange the {{a^2}} version, which is on it. SSS; largest angle opposite longest side" },
       { name: "Area of Any Triangle", formula: "{{\"Area\" = (1/2)ab sin C}}", note: "On the exam formula sheet. {{C}} must be included between {{a}} and {{b}}" },
       { name: "Wave Symmetry (0°–360°)", formula: "{{sin(180° - x) = sin x}},  {{cos(360° - x) = cos x}},  {{tan(x + 180°) = tan x}}", note: "Secondary solutions" },
     ],

@@ -6,19 +6,19 @@ export const practice: TopicPractice = {
       kind: "short",
       id: "vectors-sets-stats-quiz-q01",
       question:
-        "Given column vectors {{u = (3, -2)}} and {{v = (-1, 16)}}, find the exact magnitude {{|2u + v|}}.",
+        "Given column vectors {{u = col(3, -2)}} and {{v = col(-1, 16)}}, find the exact magnitude {{|2u + v|}}.",
       answer: { type: "number", value: 13 },
       traps: [
-        { spec: { type: "number", value: 17 }, feedback: "Check 2u + v first: (6 − 1, −4 + 16) = (5, 12), whose magnitude is √(25 + 144) = 13, not 5 + 12!" },
+        { spec: { type: "number", value: 17 }, feedback: "Check 2u + v first: {{col(6 - 1, -4 + 16) = col(5, 12)}}, whose magnitude is √(25 + 144) = 13, not 5 + 12!" },
       ],
       solution: [
-        "First find {{2u + v = (6, -4) + (-1, 16) = (5, 12)}}.",
+        "First find {{2u + v = col(6, -4) + col(-1, 16) = col(5, 12)}}.",
         "Magnitude = {{sqrt(5^2 + 12^2) = sqrt(25 + 144) = sqrt(169) = 13}}.",
       ],
       commonError: "Adding the components 5 + 12 = 17 instead of using Pythagoras' theorem.",
       difficulty: "warmup",
       guideRef: "vector-geometry-proofs",
-      hints: ["Work out the single column vector {{2u + v}} first.", "Apply {{sqrt(x^2 + y^2)}} to {{(5, 12)}}."],
+      hints: ["Work out the single column vector {{2u + v}} first.", "Apply {{sqrt(x^2 + y^2)}} to {{col(5, 12)}}."],
       strategy: "Combine components before taking magnitude",
     },
     {
@@ -207,13 +207,13 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "vectors-sets-stats-p1-q01",
           question:
-            "Given column vectors {{a = (6, -5)}} and {{b = (-2, 3)}}, calculate the exact magnitude of {{a + 3b}}.",
+            "Given column vectors {{a = col(6, -5)}} and {{b = col(-2, 3)}}, calculate the exact magnitude of {{a + 3b}}.",
           answer: { type: "number", value: 4 },
           traps: [
             { spec: { type: "number", value: 16 }, feedback: "Remember to take the square root at the end: √(0² + 4²) = 4!" },
           ],
           solution: [
-            "{{a + 3b = (6, -5) + (-6, 9) = (0, 4)}}.",
+            "{{a + 3b = col(6, -5) + col(-6, 9) = col(0, 4)}}.",
             "Magnitude = {{sqrt(0^2 + 4^2) = 4}}.",
           ],
           commonError: "Forgetting to square-root 16, or sign slips in 6 + 3(−2).",
@@ -255,7 +255,7 @@ export const practice: TopicPractice = {
             { point: "Finds AB = 3b − 2a (or BA = 2a − 3b)", keywords: ["3b - 2a", "-2a + 3b"] },
             { point: "Uses 2/5 of AB (or 3/5 of BA) to obtain OP = (6/5)a + (6/5)b", keywords: ["2/5", "(6/5)(a + b)", "6/5b - 4/5a"] },
             { point: "Shows one vector is a multiple of another, e.g. OK = 5 OP or PK = 4 OP, so they are parallel", keywords: ["5 * op", "5op", "scalar multiple", "parallel"] },
-            { point: "States that these vectors share a common point (O or P), so the three points are collinear", keywords: ["common", "share", "shared"] },
+            { point: "States that these vectors share a common point (O, P or K), so the three points are collinear", keywords: ["common", "share", "shared"] },
           ],
           commonError: "Showing OK = 5 OP and claiming collinearity without stating both vectors are parallel and share the common point O.",
           difficulty: "core",
@@ -518,13 +518,13 @@ export const practice: TopicPractice = {
           kind: "short",
           id: "vectors-sets-stats-p2-q01",
           question:
-            "Relative to origin {{O}}, points {{A}} and {{B}} have position vectors {{OA = (-3, 7)}} and {{OB = (9, 2)}}. Find the exact length of segment {{AB}}.",
+            "Relative to origin {{O}}, points {{A}} and {{B}} have position vectors {{OA = col(-3, 7)}} and {{OB = col(9, 2)}}. Find the exact length of segment {{AB}}.",
           answer: { type: "number", value: 13 },
           traps: [
-            { spec: { type: "number", value: 10.8, tolerance: 0.1 }, feedback: "Check AB = OB − OA = (9 − (−3), 2 − 7) = (12, −5), not (9 − 3, 2 + 7)!" },
+            { spec: { type: "number", value: 10.8, tolerance: 0.1 }, feedback: "Check {{AB = OB - OA = col(9 - (-3), 2 - 7) = col(12, -5)}}, not {{col(9 - 3, 2 + 7)}}!" },
           ],
           solution: [
-            "{{AB = OB - OA = (9 - (-3), 2 - 7) = (12, -5)}}.",
+            "{{AB = OB - OA = col(9 - (-3), 2 - 7) = col(12, -5)}}.",
             "Length {{|AB| = sqrt(12^2 + (-5)^2) = sqrt(144 + 25) = sqrt(169) = 13}}.",
           ],
           commonError: "Computing 9 − 3 = 6 instead of 9 − (−3) = 12.",
@@ -692,7 +692,7 @@ export const practice: TopicPractice = {
           id: "vectors-sets-stats-p2-q09",
           question:
             "A cumulative frequency graph of the heights, in cm, of 80 seedlings connects {{(10, 12)}}, {{(20, 32)}}, {{(30, 62)}}, and {{(50, 80)}} with straight line segments (linear interpolation). Estimate the **median** height in cm, giving your answer to 1 decimal place.",
-          answer: { type: "number", value: 22.7, tolerance: 0.1, display: "22.7 cm" },
+          answer: { type: "number", value: 22.7, tolerance: 0.05, display: "22.7 cm" },
           traps: [
             { spec: { type: "number", value: 25 }, feedback: "CF rises from 32 to 62 across 20 to 30; CF = 40 is 8/30 of the way across, not halfway!" },
           ],

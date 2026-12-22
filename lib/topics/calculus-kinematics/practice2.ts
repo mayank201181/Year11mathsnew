@@ -146,7 +146,7 @@ export const morePapers: Paper[] = [
           "A curve has equation {{y = 2x^3 - 3x^2 - 12x + 8}}. Find the coordinates of both stationary points on the curve, and determine the nature of each one, giving a reason.",
         marks: 5,
         modelAnswer:
-          "Differentiating gives {{dy/dx = 6x^2 - 6x - 12}}. At a stationary point, {{dy/dx = 0}}, so {{6(x^2 - x - 2) = 6(x - 2)(x + 1) = 0}}, yielding {{x = -1}} and {{x = 2}}. Substituting into the original curve: at {{x = -1}}, {{y = -2 - 3 + 12 + 8 = 15}} giving {{(-1, 15)}}; at {{x = 2}}, {{y = 16 - 12 - 24 + 8 = -12}} giving {{(2, -12)}}. Differentiating again gives {{(d^2 y)/(dx^2) = 12x - 6}}. At {{x = -1}}, {{(d^2 y)/(dx^2) = -18 < 0}}, proving {{(-1, 15)}} is a peak (max); at {{x = 2}}, {{(d^2 y)/(dx^2) = 18 > 0}}, proving {{(2, -12)}} is a trough (min).",
+          "Differentiating gives {{dy/dx = 6x^2 - 6x - 12}}. At a stationary point, {{dy/dx = 0}}, so {{6(x^2 - x - 2) = 6(x - 2)(x + 1) = 0}}, yielding {{x = -1}} and {{x = 2}}. Substituting into the original curve: at {{x = -1}}, {{y = -2 - 3 + 12 + 8 = 15}} giving {{(-1, 15)}}; at {{x = 2}}, {{y = 16 - 12 - 24 + 8 = -12}} giving {{(2, -12)}}. This is a positive cubic (its {{x^3}} term is positive), so its left-hand turning point {{(-1, 15)}} is the local maximum and its right-hand one {{(2, -12)}} is the local minimum. (Extension check: {{(d^2 y)/(dx^2) = 12x - 6}} is {{-18 < 0}} at {{x = -1}} and {{18 > 0}} at {{x = 2}}.)",
         markScheme: [
           {
             point: "Differentiates to 6x² − 6x − 12, equates to 0, and factorises to (x − 2)(x + 1) = 0",
@@ -170,12 +170,12 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Reversing the second-derivative test (calling d²y/dx² < 0 a minimum because it is negative) or forgetting to substitute stationary x-values back into y.",
+          "Swapping the two natures (on a positive cubic the left-hand turning point is the maximum), or forgetting to substitute stationary x-values back into y.",
         difficulty: "core",
         guideRef: "stationary-points-optimisation",
         hints: [
           "State {{dy/dx = 0}}, divide {{6x^2 - 6x - 12 = 0}} by {{6}}, and factorise.",
-          "Substitute each {{x}}-value into {{y}} for coordinates, and into {{(d^2 y)/(dx^2) = 12x - 6}} to classify max vs min.",
+          "Substitute each {{x}}-value into {{y}} for coordinates, then use the shape of a positive cubic to tell the maximum from the minimum (extension check: the sign of {{(d^2 y)/(dx^2) = 12x - 6}}).",
         ],
       },
       {
@@ -187,7 +187,7 @@ export const morePapers: Paper[] = [
           '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 180" role="img" aria-label="Closed rectangular storage box of base width x cm, base length 3x cm, and height h cm"><rect x="0" y="0" width="380" height="180" rx="12" fill="#f8fafc"/><polygon points="75,65 245,65 295,35 125,35" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><rect x="75" y="65" width="170" height="80" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/><polygon points="245,65 295,35 295,115 245,145" fill="#bfdbfe" stroke="#1e40af" stroke-width="2"/><text x="160" y="164" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">3x cm</text><text x="285" y="142" font-size="13" font-weight="bold" fill="#1e3a8a">x cm</text><text x="312" y="80" font-size="13" font-weight="bold" fill="#b91c1c">h cm</text></svg>',
         marks: 6,
         modelAnswer:
-          "(a) Summing all six faces gives {{2(3x^2) + 2(xh) + 2(3xh) = 6x^2 + 8xh = 648}}. Rearranging gives {{8xh = 648 - 6x^2}}, so {{h = (648 - 6x^2)/(8x) = (324 - 3x^2)/(4x)}}. Substituting into {{V = 3x^2 h}} gives {{V = 3x^2((324 - 3x^2)/(4x)) = (3x/4)(324 - 3x^2) = 243x - 9/4 x^3}}.\n(b) Differentiating gives {{dV/dx = 243 - 27/4 x^2}}. At a stationary point {{dV/dx = 0}}, so {{27/4 x^2 = 243 => x^2 = 36 => x = 6}} cm (rejecting {{-6}} since {{x > 0}}). Evaluating the peak capacity gives {{V = 243(6) - 9/4(216) = 1458 - 486 = 972}} cm³. Since {{(d^2 V)/(dx^2) = -27/2 x}}, at {{x = 6}} we have {{-81 < 0}}, proving it is a peak (max).",
+          "(a) Summing all six faces gives {{2(3x^2) + 2(xh) + 2(3xh) = 6x^2 + 8xh = 648}}. Rearranging gives {{8xh = 648 - 6x^2}}, so {{h = (648 - 6x^2)/(8x) = (324 - 3x^2)/(4x)}}. Substituting into {{V = 3x^2 h}} gives {{V = 3x^2((324 - 3x^2)/(4x)) = (3x/4)(324 - 3x^2) = 243x - 9/4 x^3}}.\n(b) Differentiating gives {{dV/dx = 243 - 27/4 x^2}}. At a stationary point {{dV/dx = 0}}, so {{27/4 x^2 = 243 => x^2 = 36 => x = 6}} cm (rejecting {{-6}} since {{x > 0}}). Evaluating the peak capacity gives {{V = 243(6) - 9/4(216) = 1458 - 486 = 972}} cm³. {{V = 243x - 9/4 x^3}} is a negative cubic (its {{x^3}} term is negative), so its right-hand turning point, {{x = 6}}, is the maximum (extension check: {{(d^2 V)/(dx^2) = -27/2 x = -81 < 0}}).",
         markScheme: [{"point":"Forms surface area equation 6x² + 8xh = 648 and makes h the subject","keywords":["6x^2 + 8xh","324 - 3x^2","(648 - 6x^2)/(8x)"]},{"point":"Substitutes h into V = 3x²h with visible algebraic simplification","keywords":["3x^2 h","(3x/4)(324 - 3x^2)","3x^2("]},{"point":"Differentiates to dV/dx = 243 − (27/4)x² and equates to 0","keywords":["243 - 27/4 x^2","243 - (27/4)x^2","27/4 x^2 = 243"]},{"point":"Solves x² = 36 to find x = 6 cm","keywords":["x = 6"]},{"point":"Calculates maximum volume 972 cm³","keywords":["972"]},{"point":"Justifies the maximum: d²V/dx² = −(27/2)x = −81 < 0, or dV/dx changes from + to − at x = 6, or V is a negative cubic so its right-hand turning point is the maximum","keywords":["-81","-27/2","negative","+ to -"]}],
         commonError:
           "Counting only 3 faces instead of 6 in the surface area constraint, stopping at x = 6 without finding V = 972, or giving no reason why it is a maximum.",
@@ -195,7 +195,7 @@ export const morePapers: Paper[] = [
         guideRef: "stationary-points-optimisation",
         hints: [
           "Count all 6 faces carefully: top and bottom ({{2 * 3x^2}}), two ends ({{2xh}}), and two long sides ({{6xh}}).",
-          "Solve {{dV/dx = 243 - (27/4)x^2 = 0}} for {{x > 0}}, compute {{V(6)}}, and evaluate {{(d^2 V)/(dx^2)}} at {{x = 6}}.",
+          "Solve {{dV/dx = 243 - (27/4)x^2 = 0}} for {{x > 0}}, compute {{V(6)}}, and use the shape of a negative cubic to say why it is a maximum (extension check: the sign of {{(d^2 V)/(dx^2)}} at {{x = 6}}).",
         ],
         strategy: "Use constraint to eliminate the second variable",
       },
@@ -317,7 +317,7 @@ export const morePapers: Paper[] = [
           "A curve has equation {{y = 4x + 16/x - 5}} for {{x != 0}}.\n\n(a) Find the coordinates of both stationary points on the curve.\n(b) Determine the nature of each stationary point, giving a reason, and explain why the local minimum has a **larger** {{y}}-coordinate than the local maximum.",
         marks: 5,
         modelAnswer:
-          "(a) Rewriting {{y = 4x + 16x^(-1) - 5}} and differentiating gives {{dy/dx = 4 - 16x^(-2) = 4 - 16/x^2}}. Setting {{dy/dx = 0}} gives {{4x^2 = 16 => x^2 = 4}}, so {{x = 2}} or {{x = -2}}. Substituting into {{y}}: at {{x = 2}}, {{y = 8 + 8 - 5 = 11}} giving {{(2, 11)}}; at {{x = -2}}, {{y = -8 - 8 - 5 = -21}} giving {{(-2, -21)}}.\n(b) Differentiating again yields {{(d^2 y)/(dx^2) = 32x^(-3) = 32/x^3}}. At {{x = 2}}, {{32/8 = 4 > 0}} so {{(2, 11)}} is a local minimum; at {{x = -2}}, {{32/(-8) = -4 < 0}} so {{(-2, -21)}} is a local maximum. The minimum lies above the maximum because the curve has a vertical asymptote at {{x = 0}} splitting the graph into two separate branches, and local extrema only compare nearby points on the same branch.",
+          "(a) Rewriting {{y = 4x + 16x^(-1) - 5}} and differentiating gives {{dy/dx = 4 - 16x^(-2) = 4 - 16/x^2}}. Setting {{dy/dx = 0}} gives {{4x^2 = 16 => x^2 = 4}}, so {{x = 2}} or {{x = -2}}. Substituting into {{y}}: at {{x = 2}}, {{y = 8 + 8 - 5 = 11}} giving {{(2, 11)}}; at {{x = -2}}, {{y = -8 - 8 - 5 = -21}} giving {{(-2, -21)}}.\n(b) For {{x > 0}}, {{y}} is very large both close to {{x = 0}} and when {{x}} is large, so that branch is ∪-shaped and {{(2, 11)}} is a local minimum. For {{x < 0}}, {{y}} is very negative at both ends, so that branch is ∩-shaped and {{(-2, -21)}} is a local maximum. (Extension check: {{(d^2 y)/(dx^2) = 32/x^3}} is {{4 > 0}} at {{x = 2}} and {{-4 < 0}} at {{x = -2}}.) The minimum lies above the maximum because the curve has a vertical asymptote at {{x = 0}} splitting the graph into two separate branches, and local extrema only compare nearby points on the same branch.",
         markScheme: [
           {
             point: "Rewrites 16x^(−1) and differentiates accurately to 4 − 16/x² (or 4 − 16x^(−2))",
@@ -346,7 +346,7 @@ export const morePapers: Paper[] = [
         guideRef: "stationary-points-optimisation",
         hints: [
           "Rewrite {{16/x = 16x^(-1)}} before differentiating, and remember {{x^2 = 4}} has BOTH positive and negative solutions.",
-          "Compute {{(d^2 y)/(dx^2) = 32/x^3}} and evaluate it separately at {{x = 2}} and {{x = -2}}.",
+          "Work out the shape of each branch separately ({{x > 0}}, then {{x < 0}}): what happens to {{y}} close to {{x = 0}}, and far away from it? (Extension check: the sign of {{(d^2 y)/(dx^2) = 32/x^3}} at {{x = 2}} and {{x = -2}}.)",
           "Think about what happens to {{16/x}} near {{x = 0}}: is the curve connected across the {{y}}-axis?",
         ],
       },
@@ -466,7 +466,7 @@ export const morePapers: Paper[] = [
           "Find the exact set of values of {{x}} for which the function {{f(x) = x^3 - 6x^2 - 15x + 11}} is **decreasing**, and state the coordinates of the local minimum of {{y = f(x)}}.",
         marks: 4,
         modelAnswer:
-          "Differentiating gives {{f'(x) = 3x^2 - 12x - 15 = 3(x^2 - 4x - 5) = 3(x - 5)(x + 1)}}. The function is decreasing where {{f'(x) < 0}}; because {{3(x - 5)(x + 1)}} is a positive ∪-shaped quadratic with roots {{-1}} and {{5}}, it is negative strictly between the roots, giving {{-1 < x < 5}}. Checking the second derivative {{f''(x) = 6x - 12}} at {{x = 5}} gives {{18 > 0}} (or gradient changes from {{-}} to {{+}}), confirming {{x = 5}} is the local minimum. Evaluating {{f(5) = 125 - 150 - 75 + 11 = -89}} gives coordinates {{(5, -89)}}.",
+          "Differentiating gives {{f'(x) = 3x^2 - 12x - 15 = 3(x^2 - 4x - 5) = 3(x - 5)(x + 1)}}. The function is decreasing where {{f'(x) < 0}}; because {{3(x - 5)(x + 1)}} is a positive ∪-shaped quadratic with roots {{-1}} and {{5}}, it is negative strictly between the roots, giving {{-1 < x < 5}}. The graph is a positive cubic, so its right-hand turning point, {{x = 5}}, is the local minimum: the gradient changes from {{-}} to {{+}} there (extension check: {{f''(5) = 6(5) - 12 = 18 > 0}}). Evaluating {{f(5) = 125 - 150 - 75 + 11 = -89}} gives coordinates {{(5, -89)}}.",
         markScheme: [
           {
             point: "Differentiates to 3x² − 12x − 15 and factorises to 3(x − 5)(x + 1)",
@@ -477,7 +477,7 @@ export const morePapers: Paper[] = [
             keywords: ["-1 < x < 5"],
           },
           {
-            point: "Identifies x = 5, not x = −1, as the local minimum (no reason is required; e.g. f''(5) = 18 > 0, gradient changes from − to +, or right-hand turning point of a positive cubic)",
+            point: "Identifies x = 5, not x = −1, as the local minimum (no reason is needed, but a correct one is fine, e.g. it is the right-hand turning point of a positive cubic, the gradient changes from − to +, or f''(5) = 18 > 0)",
             keywords: ["6x - 12", "18 > 0", "- to +", "x = 5"],
           },
           {
@@ -491,7 +491,7 @@ export const morePapers: Paper[] = [
         guideRef: "stationary-points-optimisation",
         hints: [
           "A function is decreasing where {{f'(x) < 0}}: factorise {{3x^2 - 12x - 15}} and sketch the quadratic.",
-          "Use {{f''(x) = 6x - 12}} to confirm which stationary point is the minimum, then compute {{f(5)}}.",
+          "Use the shape of a positive cubic to decide which stationary point is the minimum (extension check: {{f''(x) = 6x - 12}}), then substitute that {{x}} into {{f(x)}}.",
         ],
       },
       {
@@ -501,7 +501,7 @@ export const morePapers: Paper[] = [
           "A particle {{P}} moves along a straight line so that its velocity {{v}} m/s at time {{t}} seconds ({{t >= 0}}) is given by {{v = 24t - 3t^2 - 21}}.\n\n(a) Find the range of values of {{t}} for which {{P}} is moving in the positive direction.\n(b) Use calculus to find the **maximum velocity** reached by {{P}}, justifying why it is a maximum.",
         marks: 5,
         modelAnswer:
-          "(a) Moving in the positive direction requires {{v > 0}}, so {{-3t^2 + 24t - 21 > 0}}. Dividing by {{-3}} reverses the inequality to {{t^2 - 8t + 7 < 0}}, which factorises to {{(t - 1)(t - 7) < 0}}, giving {{1 < t < 7}}.\n(b) Stationary velocity occurs when {{a = dv/dt = 24 - 6t = 0}}, giving {{t = 4}} s. Substituting {{t = 4}} gives maximum velocity {{v(4) = 24(4) - 3(16) - 21 = 96 - 48 - 21 = 27}} m/s. Since {{(d^2 v)/(dt^2) = -6 < 0}}, this turning point is confirmed as a peak (max).",
+          "(a) Moving in the positive direction requires {{v > 0}}, so {{-3t^2 + 24t - 21 > 0}}. Dividing by {{-3}} reverses the inequality to {{t^2 - 8t + 7 < 0}}, which factorises to {{(t - 1)(t - 7) < 0}}, giving {{1 < t < 7}}.\n(b) Stationary velocity occurs when {{a = dv/dt = 24 - 6t = 0}}, giving {{t = 4}} s. Substituting {{t = 4}} gives maximum velocity {{v(4) = 24(4) - 3(16) - 21 = 96 - 48 - 21 = 27}} m/s. {{v = 24t - 3t^2 - 21}} is a quadratic with a negative {{t^2}} term, so its graph is ∩-shaped and this turning point is the maximum (extension check: {{(d^2 v)/(dt^2) = -6 < 0}}).",
         markScheme: [{"point":"Rearranges v > 0 to t² − 8t + 7 < 0 and factorises to (t − 1)(t − 7) < 0","keywords":["(t - 1)(t - 7)","t^2 - 8t + 7"]},{"point":"States correct positive-direction interval 1 < t < 7","keywords":["1 < t < 7"]},{"point":"Differentiates velocity to a = 24 − 6t and sets a = 0 to find t = 4 s","keywords":["24 - 6t","t = 4"]},{"point":"Evaluates the maximum velocity as 27 m/s","keywords":["27"]},{"point":"Gives a valid reason why it is a maximum: d²v/dt² = −6 < 0, or dv/dt changes from + to −, or v is a quadratic with a negative t² term (∩-shaped graph)","keywords":["-6 < 0","+ to -","negative quadratic","∩"]}],
         commonError:
           "Forgetting to flip the inequality sign when dividing by −3, or stopping at t = 4 without computing v(4) = 27 m/s.",
@@ -509,7 +509,7 @@ export const morePapers: Paper[] = [
         guideRef: "kinematics-calculus",
         hints: [
           "Positive direction means {{v > 0}} — watch the inequality direction when dividing by {{-3}}!",
-          "Maximum velocity occurs when {{dv/dt = 0}}; evaluate {{v(4)}} and check {{(d^2 v)/(dt^2)}}.",
+          "Maximum velocity occurs when {{dv/dt = 0}}; evaluate {{v(4)}}, then use the sign of the {{t^2}} term in {{v}} to say why it is a maximum (extension check: {{(d^2 v)/(dt^2)}}).",
         ],
       },
       {
@@ -521,7 +521,7 @@ export const morePapers: Paper[] = [
           '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 205" role="img" aria-label="Norman window formed by a rectangle of width 2x m and height h m topped by a semicircle of radius x m"><rect x="0" y="0" width="340" height="205" rx="12" fill="#f8fafc"/><path d="M 105 90 A 65 65 0 0 1 235 90 Z" fill="#dbeafe" stroke="#1e40af" stroke-width="2"/><rect x="105" y="90" width="130" height="82" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/><line x1="170" y1="90" x2="216" y2="44" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="4 3"/><text x="200" y="75" font-size="12" font-weight="bold" fill="#b91c1c">x m</text><text x="170" y="190" font-size="13" font-weight="bold" fill="#0f172a" text-anchor="middle">2x m</text><text x="248" y="135" font-size="13" font-weight="bold" fill="#0f172a">h m</text></svg>',
         marks: 5,
         modelAnswer:
-          "(a) The outer boundary consists of the base {{2x}}, two vertical edges {{2h}}, and the semicircular arc {{pi x}}, giving {{2x + 2h + pi x = 12}}. Solving for {{h}} gives {{2h = 12 - 2x - pi x => h = 6 - x - 1/2 pi x}}. The rectangular area is {{2xh = 2x(6 - x - 1/2 pi x) = 12x - 2x^2 - pi x^2}}, and adding the semicircular top {{0.5 pi x^2}} gives {{A = 12x - 2x^2 - 1/2 pi x^2}}.\n(b) Differentiating with respect to {{x}} (treating {{pi}} as a constant) gives {{dA/dx = 12 - 4x - pi x}}. Setting {{dA/dx = 0}} gives {{x(4 + pi) = 12}}, so {{x = 12/(4 + pi)}} m. Because {{(d^2 A)/(dx^2) = -4 - pi = -(4 + pi) < 0}}, this stationary point is confirmed as a peak (max).",
+          "(a) The outer boundary consists of the base {{2x}}, two vertical edges {{2h}}, and the semicircular arc {{pi x}}, giving {{2x + 2h + pi x = 12}}. Solving for {{h}} gives {{2h = 12 - 2x - pi x => h = 6 - x - 1/2 pi x}}. The rectangular area is {{2xh = 2x(6 - x - 1/2 pi x) = 12x - 2x^2 - pi x^2}}, and adding the semicircular top {{0.5 pi x^2}} gives {{A = 12x - 2x^2 - 1/2 pi x^2}}.\n(b) Differentiating with respect to {{x}} (treating {{pi}} as a constant) gives {{dA/dx = 12 - 4x - pi x}}. Setting {{dA/dx = 0}} gives {{x(4 + pi) = 12}}, so {{x = 12/(4 + pi)}} m. {{A}} is a quadratic in {{x}} and both of its {{x^2}} terms are negative, so its graph is ∩-shaped and this stationary point is the maximum (extension check: {{(d^2 A)/(dx^2) = -4 - pi = -(4 + pi) < 0}}).",
         markScheme: [
           {
             point: "Forms outer perimeter constraint 2x + 2h + πx = 12 and isolates h = 6 − x − (1/2)πx",
@@ -551,7 +551,7 @@ export const morePapers: Paper[] = [
         hints: [
           "The outer perimeter does NOT include the horizontal join between the rectangle and semicircle: it is {{2x + 2h + pi x = 12}}.",
           "Rearrange for {{h}}, substitute into {{A = 2xh + 1/2 pi x^2}}, and combine the two {{pi x^2}} terms.",
-          "Differentiate treating {{pi}} as a constant, factor out {{x}} from {{4x + pi x = 12}}, and check the sign of {{(d^2 A)/(dx^2)}}.",
+          "Differentiate treating {{pi}} as a constant, factor out {{x}} from {{4x + pi x = 12}}, and use the sign of the {{x^2}} terms in {{A}} to say why it is a maximum (extension check: the sign of {{(d^2 A)/(dx^2)}}).",
         ],
         strategy: "Use constraint to eliminate the second variable",
       },
@@ -642,7 +642,7 @@ export const morePapers: Paper[] = [
           "An open-topped cylindrical drinking cup of base radius {{r}} cm and height {{h}} cm is made from thin metal of total area {{48 pi}} cm².\n\n(a) Show that the capacity {{V}} cm³ of the cup is given by {{V = 24 pi r - 1/2 pi r^3}}.\n(b) Use calculus to find the **maximum** capacity of the cup in terms of {{pi}}, justifying that your answer is a maximum.",
         marks: 5,
         modelAnswer:
-          "(a) Because the cup has no lid, its outer surface area is one circular base plus the curved wall: {{pi r^2 + 2 pi r h = 48 pi}}. Dividing through by {{pi}} gives {{r^2 + 2rh = 48}}, so {{2rh = 48 - r^2 => h = (48 - r^2)/(2r)}}. Substituting into cylinder volume {{V = pi r^2 h}} gives {{V = pi r^2((48 - r^2)/(2r)) = 1/2 pi r(48 - r^2) = 24 pi r - 1/2 pi r^3}}.\n(b) Differentiating with respect to {{r}} gives {{dV/dr = 24 pi - 3/2 pi r^2}}. At a stationary point {{dV/dr = 0}}, so {{3/2 r^2 = 24 => r^2 = 16 => r = 4}} cm (since {{r > 0}}). Evaluating capacity gives {{V = 24 pi(4) - 1/2 pi(64) = 96 pi - 32 pi = 64 pi}} cm³. Since {{(d^2 V)/(dr^2) = -3 pi r}}, at {{r = 4}} we obtain {{-12 pi < 0}}, proving it is a peak (max).",
+          "(a) Because the cup has no lid, its outer surface area is one circular base plus the curved wall: {{pi r^2 + 2 pi r h = 48 pi}}. Dividing through by {{pi}} gives {{r^2 + 2rh = 48}}, so {{2rh = 48 - r^2 => h = (48 - r^2)/(2r)}}. Substituting into cylinder volume {{V = pi r^2 h}} gives {{V = pi r^2((48 - r^2)/(2r)) = 1/2 pi r(48 - r^2) = 24 pi r - 1/2 pi r^3}}.\n(b) Differentiating with respect to {{r}} gives {{dV/dr = 24 pi - 3/2 pi r^2}}. At a stationary point {{dV/dr = 0}}, so {{3/2 r^2 = 24 => r^2 = 16 => r = 4}} cm (since {{r > 0}}). Evaluating capacity gives {{V = 24 pi(4) - 1/2 pi(64) = 96 pi - 32 pi = 64 pi}} cm³. {{V = 24 pi r - 1/2 pi r^3}} is a negative cubic (its {{r^3}} term is negative), so its right-hand turning point, {{r = 4}}, is the maximum (extension check: {{(d^2 V)/(dr^2) = -3 pi r = -12 pi < 0}}).",
         markScheme: [
           {
             point: "Uses open-topped area πr² + 2πrh = 48π and rearranges to h = (48 − r²)/(2r)",
@@ -672,7 +672,7 @@ export const morePapers: Paper[] = [
         hints: [
           "An open-topped cylinder has only ONE circular base, so {{pi r^2 + 2 pi r h = 48 pi}}.",
           "Divide by {{pi}}, isolate {{h}}, and substitute into {{V = pi r^2 h}}.",
-          "Solve {{dV/dr = 0}} for {{r > 0}}, compute {{V(4)}} in terms of {{pi}}, and evaluate {{(d^2 V)/(dr^2)}} at {{r = 4}}.",
+          "Solve {{dV/dr = 0}} for {{r > 0}}, compute {{V(4)}} in terms of {{pi}}, and use the shape of a negative cubic to say why it is a maximum (extension check: the sign of {{(d^2 V)/(dr^2)}} at {{r = 4}}).",
         ],
         strategy: "Use constraint to eliminate the second variable",
       },

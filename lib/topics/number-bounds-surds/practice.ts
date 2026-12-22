@@ -114,7 +114,7 @@ export const practice: TopicPractice = {
       question: "Simplify {{sqrt(98) - sqrt(18)}}.",
       answer: { type: "expression", expr: "4*sqrt(2)", form: "simplified" },
       traps: [
-        { spec: { type: "expression", expr: "sqrt(80)" }, feedback: "Never subtract under square roots! Simplify each surd into a multiple of sqrt(2) first." },
+        { spec: { type: "expression", expr: "sqrt(80)" }, feedback: "Never subtract under square roots! Simplify each surd into a multiple of √2 first." },
       ],
       solution: [
         "{{sqrt(98) = sqrt(49 * 2) = 7*sqrt(2)}} and {{sqrt(18) = sqrt(9 * 2) = 3*sqrt(2)}}.",
@@ -130,7 +130,7 @@ export const practice: TopicPractice = {
       question: "Expand and simplify {{(3 + sqrt(6))^2}}.",
       answer: { type: "expression", expr: "15 + 6*sqrt(6)", form: "simplified" },
       traps: [
-        { spec: { type: "number", value: 15 }, feedback: "Don't just square both terms — (3 + sqrt(6))(3 + sqrt(6)) has two middle 3*sqrt(6) terms!" },
+        { spec: { type: "number", value: 15 }, feedback: "Don't just square both terms — (3 + √6)(3 + √6) has two middle 3√6 terms!" },
       ],
       solution: [
         "{{(3 + sqrt(6))(3 + sqrt(6)) = 9 + 3*sqrt(6) + 3*sqrt(6) + 6}}.",
@@ -149,7 +149,7 @@ export const practice: TopicPractice = {
       question: "Rationalise the denominator and simplify {{18 / sqrt(6)}}.",
       answer: { type: "expression", expr: "3*sqrt(6)", form: "simplified" },
       traps: [
-        { spec: { type: "expression", expr: "18*sqrt(6)" }, feedback: "Remember to divide 18 by (sqrt(6) × sqrt(6)) = 6." },
+        { spec: { type: "expression", expr: "18*sqrt(6)" }, feedback: "Remember to divide 18 by (√6 × √6) = 6." },
       ],
       solution: [
         "Multiply top and bottom by {{sqrt(6)}}: {{(18*sqrt(6)) / 6}}.",
@@ -165,7 +165,7 @@ export const practice: TopicPractice = {
       question: "Rationalise the denominator and simplify {{8 / (3 + sqrt(5))}}.",
       answer: { type: "expression", expr: "6 - 2*sqrt(5)", form: "simplified" },
       traps: [
-        { spec: { type: "expression", expr: "6 + 2*sqrt(5)" }, feedback: "Multiply by the conjugate (3 − sqrt(5)), with a MINUS sign!" },
+        { spec: { type: "expression", expr: "6 + 2*sqrt(5)" }, feedback: "Multiply by the conjugate (3 − √5), with a MINUS sign!" },
       ],
       solution: [
         "Multiply top and bottom by the conjugate {{(3 - sqrt(5))}}.",
@@ -205,7 +205,7 @@ export const practice: TopicPractice = {
         {
           kind: "short",
           id: "number-bounds-surds-p1-q02",
-          question: "A positive decimal {{n}} is **truncated** to 1 decimal place to give {{6.3}}. Write down the lower bound and upper bound of {{n}} (lower bound first, separated by a comma).",
+          question: "**Extension (not on the 4MA1 specification).** A positive decimal {{n}} is **truncated** to 1 decimal place to give {{6.3}}. Write down the lower bound and upper bound of {{n}} (lower bound first, separated by a comma).",
           answer: { type: "list", values: [6.3, 6.4], ordered: true, display: "6.3, 6.4" },
           traps: [
             { spec: { type: "list", values: [6.25, 6.35], ordered: true }, feedback: "6.25 and 6.35 are the bounds for ROUNDING; truncation starts at 6.3 and goes up to 6.4." },
@@ -380,7 +380,7 @@ export const practice: TopicPractice = {
           question: "Simplify fully {{2*sqrt(45) - sqrt(80) + 3*sqrt(20)}}.",
           answer: { type: "expression", expr: "8*sqrt(5)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "4*sqrt(5)" }, feedback: "Check the signs: 6*sqrt(5) − 4*sqrt(5) + 6*sqrt(5) = 8*sqrt(5)." },
+            { spec: { type: "expression", expr: "4*sqrt(5)" }, feedback: "Check the signs: 6√5 − 4√5 + 6√5 = 8√5." },
           ],
           solution: [
             "Simplify each surd: {{2*sqrt(45) = 2(3*sqrt(5)) = 6*sqrt(5)}}, {{sqrt(80) = 4*sqrt(5)}}, {{3*sqrt(20) = 3(2*sqrt(5)) = 6*sqrt(5)}}.",
@@ -399,8 +399,8 @@ export const practice: TopicPractice = {
           question: "Expand and simplify {{(5 + 2*sqrt(3))(2 - 3*sqrt(3))}}.",
           answer: { type: "expression", expr: "-8 - 11*sqrt(3)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "28 - 11*sqrt(3)" }, feedback: "Watch the sign on the last product: (+2*sqrt(3))(−3*sqrt(3)) = −6 × 3 = −18, so 10 − 18 = −8." },
-            { spec: { type: "expression", expr: "-2 - 11*sqrt(3)" }, feedback: "2*sqrt(3) × (−3*sqrt(3)) = −6 × 3 = −18 (not −2 × 6 = −12)." },
+            { spec: { type: "expression", expr: "28 - 11*sqrt(3)" }, feedback: "Watch the sign on the last product: (+2√3)(−3√3) = −6 × 3 = −18, so 10 − 18 = −8." },
+            { spec: { type: "expression", expr: "-2 - 11*sqrt(3)" }, feedback: "2√3 × (−3√3) = −6 × 3 = −18 (not −2 × 6 = −12)." },
           ],
           solution: [
             "Expand all four products: {{10 - 15*sqrt(3) + 4*sqrt(3) - 6(3)}}.",
@@ -420,7 +420,7 @@ export const practice: TopicPractice = {
           question: "Rationalise the denominator and simplify {{22 / (4 + sqrt(5))}}.",
           answer: { type: "expression", expr: "8 - 2*sqrt(5)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "8 + 2*sqrt(5)" }, feedback: "The conjugate of (4 + sqrt(5)) is (4 − sqrt(5)), with a minus sign." },
+            { spec: { type: "expression", expr: "8 + 2*sqrt(5)" }, feedback: "The conjugate of (4 + √5) is (4 − √5), with a minus sign." },
           ],
           solution: [
             "Multiply top and bottom by {{(4 - sqrt(5))}}.",
@@ -475,7 +475,7 @@ export const practice: TopicPractice = {
           question: "Express {{(15 + 6*sqrt(7)) / (4 + sqrt(7))}} in the form {{a + b*sqrt(7)}}, where {{a}} and {{b}} are integers.",
           answer: { type: "expression", expr: "2 + sqrt(7)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "18 + 9*sqrt(7)" }, feedback: "Don't forget to divide the expanded numerator (18 + 9*sqrt(7)) by the denominator (16 − 7) = 9!" },
+            { spec: { type: "expression", expr: "18 + 9*sqrt(7)" }, feedback: "Don't forget to divide the expanded numerator (18 + 9√7) by the denominator (16 − 7) = 9!" },
           ],
           solution: [
             "Multiply top and bottom by the conjugate {{(4 - sqrt(7))}}.",
@@ -514,7 +514,7 @@ export const practice: TopicPractice = {
           guideRef: "upper-lower-bounds",
           hints: [
             "Which column is the `8` in {{48,000}}?",
-            "Thousands -> rounding unit {{1000}} -> ±{{500}}.",
+            "Thousands → rounding unit {{1000}} → ±{{500}}.",
           ],
         },
         {
@@ -612,7 +612,7 @@ export const practice: TopicPractice = {
           difficulty: "core",
           guideRef: "fractional-negative-indices",
           hints: [
-            "Evaluate {{(64/125)^(-2/3)}} using Flip -> Cube root -> Square.",
+            "Evaluate {{(64/125)^(-2/3)}} using Flip → Cube root → Square.",
             "Evaluate {{16^(-1/2) = 1/4}} and add over denominator {{16}}.",
           ],
         },
@@ -626,23 +626,23 @@ export const practice: TopicPractice = {
             "Multiply the fraction top and bottom by the conjugate {{3 - sqrt(5)}}: denominator is {{3^2 - (sqrt(5))^2 = 9 - 5 = 4}}, and numerator is {{(3 - 3*sqrt(5))(3 - sqrt(5)) = 9 - 3*sqrt(5) - 9*sqrt(5) + 15 = 24 - 12*sqrt(5)}}, giving {{(24 - 12*sqrt(5)) / 4 = 6 - 3*sqrt(5)}}. Also {{sqrt(45) = sqrt(9 * 5) = 3*sqrt(5)}}. Adding gives {{(6 - 3*sqrt(5)) + 3*sqrt(5) = 6}}, so the value is 6.",
           markScheme: [
             {
-              point: "Multiplies numerator and denominator by conjugate 3 − sqrt(5) with denominator 9 − 5 = 4 (or puts everything over the common denominator 3 + √5)",
+              point: "Multiplies numerator and denominator by conjugate 3 − √5 with denominator 9 − 5 = 4 (or puts everything over the common denominator 3 + √5)",
               keywords: ["3 - sqrt(5)", "3 − sqrt(5)", "conjugate", "9 - 5"],
             },
             {
-              point: "Expands numerator to 24 − 12*sqrt(5) and simplifies fraction to 6 − 3*sqrt(5) (or reaches (18 + 6√5)/(3 + √5))",
+              point: "Expands numerator to 24 − 12√5 and simplifies fraction to 6 − 3√5 (or reaches (18 + 6√5)/(3 + √5))",
               keywords: ["24 - 12", "24 − 12", "6 - 3", "6 − 3"],
             },
             {
-              point: "Simplifies sqrt(45) = 3*sqrt(5)",
+              point: "Simplifies √45 = 3√5",
               keywords: ["3*sqrt(5)", "3 sqrt(5)", "3√5", "9 * 5", "9 × 5"],
             },
             {
-              point: "Cancels −3*sqrt(5) + 3*sqrt(5) (or the common factor 3 + √5) to conclude the integer value is 6",
+              point: "Cancels −3√5 + 3√5 (or the common factor 3 + √5) to conclude the integer value is 6",
               keywords: ["= 6", "is 6", "equals 6", "value 6"],
             },
           ],
-          commonError: "Typing the expression into a calculator for '6' with no conjugate or surd-simplification lines (0/4 marks on Edexcel 4MA1!).",
+          commonError: "Typing the expression into a calculator for '6' with no conjugate or surd-simplification lines (1 mark at most, often 0, out of 4 on Edexcel 4MA1!).",
           difficulty: "challenge",
           guideRef: "rationalising-denominators",
           hints: [
@@ -677,7 +677,7 @@ export const practice: TopicPractice = {
           question: "A rectangle has length {{(6 + 2*sqrt(3))}} cm and width {{(4 - sqrt(3))}} cm. Find its exact area in cm² in the form {{a + b*sqrt(3)}}.",
           answer: { type: "expression", expr: "18 + 2*sqrt(3)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "30 + 2*sqrt(3)" }, feedback: "Watch the sign: (+2*sqrt(3))(−sqrt(3)) = −2 × 3 = −6, so 24 − 6 = 18." },
+            { spec: { type: "expression", expr: "30 + 2*sqrt(3)" }, feedback: "Watch the sign: (+2√3)(−√3) = −2 × 3 = −6, so 24 − 6 = 18." },
           ],
           solution: [
             "Area = {{(6 + 2*sqrt(3))(4 - sqrt(3)) = 24 - 6*sqrt(3) + 8*sqrt(3) - 2(3)}}.",
@@ -696,8 +696,8 @@ export const practice: TopicPractice = {
           question: "Given that {{sqrt(128) + sqrt(50) = sqrt(k)}}, find the value of the integer {{k}}.",
           answer: { type: "number", value: 338, display: "k = 338" },
           traps: [
-            { spec: { type: "number", value: 178 }, feedback: "Never add under square roots! Simplify to 8*sqrt(2) + 5*sqrt(2) = 13*sqrt(2), then push 13 back inside the root as 13^2 = 169." },
-            { spec: { type: "number", value: 26 }, feedback: "To bring 13 inside sqrt(2), square 13: sqrt(13^2 × 2) = sqrt(169 × 2) = sqrt(338)." },
+            { spec: { type: "number", value: 178 }, feedback: "Never add under square roots! Simplify to 8√2 + 5√2 = 13√2, then push 13 back inside the root as 13^2 = 169." },
+            { spec: { type: "number", value: 26 }, feedback: "To bring 13 inside √2, square 13: √(13^2 × 2) = √(169 × 2) = √338." },
           ],
           solution: [
             "{{sqrt(128) = 8*sqrt(2)}} and {{sqrt(50) = 5*sqrt(2)}}.",
@@ -717,7 +717,7 @@ export const practice: TopicPractice = {
           question: "Rationalise the denominator and simplify {{15 / (2*sqrt(6) - 3)}}.",
           answer: { type: "expression", expr: "3 + 2*sqrt(6)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "15 + 10*sqrt(6)" }, feedback: "(2*sqrt(6))^2 = 4 × 6 = 24 (not 2 × 6 = 12!), so the denominator is 24 − 9 = 15." },
+            { spec: { type: "expression", expr: "15 + 10*sqrt(6)" }, feedback: "(2√6)^2 = 4 × 6 = 24 (not 2 × 6 = 12!), so the denominator is 24 − 9 = 15." },
           ],
           solution: [
             "Multiply top and bottom by {{(2*sqrt(6) + 3)}}.",
@@ -738,7 +738,7 @@ export const practice: TopicPractice = {
           question: "Solve {{(sqrt(7) - 2)x = 9}}, giving {{x}} in the form {{a + b*sqrt(7)}}.",
           answer: { type: "expression", expr: "6 + 3*sqrt(7)", form: "simplified" },
           traps: [
-            { spec: { type: "expression", expr: "6 - 3*sqrt(7)" }, feedback: "Multiply by the conjugate (sqrt(7) + 2), with a PLUS sign." },
+            { spec: { type: "expression", expr: "6 - 3*sqrt(7)" }, feedback: "Multiply by the conjugate (√7 + 2), with a PLUS sign." },
           ],
           solution: [
             "Divide: {{x = 9 / (sqrt(7) - 2)}}.",
@@ -815,8 +815,8 @@ export const practice: TopicPractice = {
         "Work out the exact value of the telescoping surd sum {{1 / (1 + sqrt(2)) + 1 / (sqrt(2) + sqrt(3)) + 1 / (sqrt(3) + sqrt(4)) + ... + 1 / (sqrt(63) + sqrt(64))}}.",
       answer: { type: "number", value: 7 },
       traps: [
-        { spec: { type: "number", value: 8 }, feedback: "Almost! Every interior root cancels, leaving sqrt(64) − 1 = 8 − 1 = 7 (don't forget the −1 from the first term!)." },
-        { spec: { type: "number", value: 9 }, feedback: "Check the sign after rationalising: 1 / (sqrt(k) + sqrt(k+1)) = sqrt(k+1) − sqrt(k), so you get 8 − 1 = 7." },
+        { spec: { type: "number", value: 8 }, feedback: "Almost! Every interior root cancels, leaving √64 − 1 = 8 − 1 = 7 (don't forget the −1 from the first term!)." },
+        { spec: { type: "number", value: 9 }, feedback: "Check the sign after rationalising: 1 / (√k + √(k+1)) = √(k+1) − √k, so you get 8 − 1 = 7." },
       ],
       solution: [
         "Rationalise a general term: {{1 / (sqrt(k) + sqrt(k+1)) = (sqrt(k+1) - sqrt(k)) / ((k+1) - k) = sqrt(k+1) - sqrt(k)}}.",
@@ -909,7 +909,7 @@ export const practice: TopicPractice = {
         "For any integer {{k}}, let {{p = 6.4 * 10^(2k + 1)}} and {{q = 1.6 * 10^(k - 3)}}. Find the exact numerical value of {{sqrt(p) / q}}, giving your answer in standard form.",
       answer: { type: "number", value: 5000, standardForm: true, display: "{{5 * 10^3}}" },
       traps: [
-        { spec: { type: "number", value: 500, standardForm: true, display: "{{5 * 10^2}}" }, feedback: "Check your exponent: 6.4 × 10^(2k + 1) = 64 × 10^(2k), so sqrt(p) = 8 × 10^k, and k − (k − 3) = 3!" },
+        { spec: { type: "number", value: 500, standardForm: true, display: "{{5 * 10^2}}" }, feedback: "Check your exponent: 6.4 × 10^(2k + 1) = 64 × 10^(2k), so √p = 8 × 10^k, and k − (k − 3) = 3!" },
       ],
       solution: [
         "Rewrite {{p}} with an even power of 10: {{p = 6.4 * 10 * 10^(2k) = 64 * 10^(2k)}}.",

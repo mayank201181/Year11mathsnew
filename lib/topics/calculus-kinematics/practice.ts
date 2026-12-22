@@ -333,7 +333,7 @@ export const practice: TopicPractice = {
             "A cubic curve has equation {{y = x^3 - 3x^2 - 9x + 10}}. Find the coordinates of both stationary points on the curve, and justify which is a local maximum and which is a local minimum.",
           marks: 4,
           modelAnswer:
-            "Differentiating gives {{dy/dx = 3x^2 - 6x - 9}}. At a turning point {{dy/dx = 0}}, so {{3(x - 3)(x + 1) = 0}}, giving {{x = -1}} and {{x = 3}}. Substituting back into the cubic gives {{(-1, 15)}} and {{(3, -17)}}. Differentiating again gives {{(d^2 y)/(dx^2) = 6x - 6}}: at {{x = -1}}, {{6(-1) - 6 = -12 < 0}} so {{(-1, 15)}} is a peak (max); at {{x = 3}}, {{6(3) - 6 = 12 > 0}} so {{(3, -17)}} is a trough (min).",
+            "Differentiating gives {{dy/dx = 3x^2 - 6x - 9}}. At a turning point {{dy/dx = 0}}, so {{3(x - 3)(x + 1) = 0}}, giving {{x = -1}} and {{x = 3}}. Substituting back into the cubic gives {{(-1, 15)}} and {{(3, -17)}}. This is a positive cubic (its {{x^3}} term is positive), so its left-hand turning point {{(-1, 15)}} is the local maximum and its right-hand one {{(3, -17)}} is the local minimum. (Extension check: {{(d^2 y)/(dx^2) = 6x - 6}} is {{-12 < 0}} at {{x = -1}} and {{12 > 0}} at {{x = 3}}.)",
           markScheme: [
             { point: "Differentiates correctly to 3x² − 6x − 9 and equates to 0", keywords: ["3x^2 - 6x - 9", "x^2 - 2x - 3", "(x - 3)(x + 1)"] },
             { point: "Finds stationary point (−1, 15)", keywords: ["(-1, 15)", "-1, 15", "y = 15"] },
@@ -345,7 +345,7 @@ export const practice: TopicPractice = {
           guideRef: "stationary-points-optimisation",
           hints: [
             "Solve {{dy/dx = 3x^2 - 6x - 9 = 0}} to find both {{x}}-values.",
-            "Find {{y}} at each {{x}}, then evaluate {{(d^2 y)/(dx^2) = 6x - 6}} at each {{x}}.",
+            "Find {{y}} at each {{x}}, then use the shape of a positive cubic to decide which point is the maximum (extension check: the sign of {{(d^2 y)/(dx^2) = 6x - 6}}).",
           ],
         },
         {
@@ -596,7 +596,7 @@ export const practice: TopicPractice = {
             '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 165" role="img" aria-label="Rectangular pen of length y m and width x m split in two by a middle fence of length x m"><rect x="0" y="0" width="380" height="165" rx="12" fill="#f8fafc"/><rect x="65" y="34" width="250" height="92" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/><line x1="190" y1="34" x2="190" y2="126" stroke="#15803d" stroke-width="2.5"/><text x="190" y="23" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">y m</text><text x="48" y="84" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">x m</text><text x="204" y="84" font-size="12" font-weight="bold" fill="#15803d">x m</text><text x="332" y="84" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">x m</text><text x="190" y="148" font-size="11" fill="#334155" text-anchor="middle">Total length of fencing = 120 m</text></svg>',
           marks: 4,
           modelAnswer:
-            "(a) Counting all five fence segments gives {{3x + 2y = 120}}, so {{y = 60 - 1.5x}}. Multiplying width by length gives {{A = x y = x(60 - 3/2 x) = 60x - 3/2 x^2}}.\n(b) Differentiating gives {{dA/dx = 60 - 3x = 0 => x = 20}} m. Substituting {{x = 20}} yields {{A = 60(20) - 1.5(400) = 600}} m². Because {{(d^2 A)/(dx^2) = -3 < 0}}, this turning point is a peak (max).",
+            "(a) Counting all five fence segments gives {{3x + 2y = 120}}, so {{y = 60 - 1.5x}}. Multiplying width by length gives {{A = x y = x(60 - 3/2 x) = 60x - 3/2 x^2}}.\n(b) Differentiating gives {{dA/dx = 60 - 3x = 0 => x = 20}} m. Substituting {{x = 20}} yields {{A = 60(20) - 1.5(400) = 600}} m². {{A = 60x - 3/2 x^2}} is a quadratic with a negative {{x^2}} term, so its graph is ∩-shaped and this turning point is the maximum (extension check: {{(d^2 A)/(dx^2) = -3 < 0}}).",
           markScheme: [
             { point: "Forms perimeter constraint 3x + 2y = 120 and rearranges for y = 60 − 1.5x", keywords: ["3x + 2y = 120", "2y = 120 - 3x", "60 - 1.5x", "60 - 3/2"] },
             { point: "Differentiates to dA/dx = 60 − 3x and equates to 0", keywords: ["60 - 3x"] },
@@ -608,7 +608,7 @@ export const practice: TopicPractice = {
           guideRef: "stationary-points-optimisation",
           hints: [
             "There are THREE fences of length {{x}} m (left, middle, right) and TWO of length {{y}} m.",
-            "Set {{dA/dx = 60 - 3x = 0}}, evaluate {{A}}, and state {{(d^2 A)/(dx^2) = -3 < 0}}.",
+            "Set {{dA/dx = 60 - 3x = 0}}, evaluate {{A}}, and use the sign of the {{x^2}} term to say why it is a maximum (extension check: {{(d^2 A)/(dx^2) = -3 < 0}}).",
           ],
         },
         {
@@ -889,7 +889,7 @@ export const practice: TopicPractice = {
         "A wire of total length {{56}} cm is cut into two pieces. One piece is bent to make a rectangle of width {{x}} cm and length {{5x}} cm; the other piece is bent to make a square of side {{y}} cm.\n\n(a) Show that the combined enclosed area {{A}} cm² of the two shapes is {{A = 14x^2 - 84x + 196}}.\n(b) Use calculus to find the minimum combined area {{A}}, and explain why it is a minimum.",
       marks: 4,
       modelAnswer:
-        "(a) Perimeter of the {{x}} by {{5x}} rectangle is {{12x}} cm and perimeter of the square is {{4y}} cm, so {{12x + 4y = 56}}, giving {{y = 14 - 3x}}. Combined area is {{A = 5x^2 + y^2 = 5x^2 + (14 - 3x)^2 = 5x^2 + 196 - 84x + 9x^2 = 14x^2 - 84x + 196}}.\n(b) Setting {{dA/dx = 28x - 84 = 0}} gives {{x = 3}} cm. Substituting {{x = 3}} gives {{A = 14(9) - 84(3) + 196 = 70}} cm². Differentiating again gives {{(d^2 A)/(dx^2) = 28 > 0}}, which is positive so {{70}} cm² is a trough (min).",
+        "(a) Perimeter of the {{x}} by {{5x}} rectangle is {{12x}} cm and perimeter of the square is {{4y}} cm, so {{12x + 4y = 56}}, giving {{y = 14 - 3x}}. Combined area is {{A = 5x^2 + y^2 = 5x^2 + (14 - 3x)^2 = 5x^2 + 196 - 84x + 9x^2 = 14x^2 - 84x + 196}}.\n(b) Setting {{dA/dx = 28x - 84 = 0}} gives {{x = 3}} cm. Substituting {{x = 3}} gives {{A = 14(9) - 84(3) + 196 = 70}} cm². {{A}} is a quadratic with a positive {{x^2}} term, {{14x^2}}, so its graph is ∪-shaped and {{70}} cm² is the minimum (extension check: {{(d^2 A)/(dx^2) = 28 > 0}}).",
       markScheme: [
         { point: "Forms wire-length equation 12x + 4y = 56 and isolates y = 14 − 3x", keywords: ["12x + 4y = 56", "14 - 3x"] },
         { point: "Differentiates A to get dA/dx = 28x − 84 = 0", keywords: ["28x - 84"] },
@@ -902,7 +902,7 @@ export const practice: TopicPractice = {
       hints: [
         "Rectangle perimeter is {{2(x + 5x) = 12x}} and square perimeter is {{4y}}, so {{12x + 4y = 56}}.",
         "Substitute {{y = 14 - 3x}} into {{A = 5x^2 + y^2}} and expand.",
-        "Solve {{dA/dx = 28x - 84 = 0}}, calculate {{A(3)}}, and use {{(d^2 A)/(dx^2) = 28 > 0}}.",
+        "Solve {{dA/dx = 28x - 84 = 0}}, calculate {{A(3)}}, and use the sign of the {{x^2}} term to say why it is a minimum (extension check: {{(d^2 A)/(dx^2) = 28 > 0}}).",
       ],
     },
     {

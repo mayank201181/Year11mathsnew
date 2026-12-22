@@ -723,13 +723,13 @@ export const mcqPapers: Paper[] = [
         options: ["{{(-9, -10)}} local maximum and {{(9, 10)}} local minimum", "{{(3, 6)}} only, a local minimum", "{{(3, 6)}} local maximum and {{(-3, -6)}} local minimum", "{{(-3, -6)}} local maximum and {{(3, 6)}} local minimum"],
         answerIndex: 3,
         explanation:
-          "{{dy/dx = 1 - 9/x^2 = 0 => x^2 = 9 => x = 3}} or {{-3}}, giving {{(3, 6)}} and {{(-3, -6)}}. Now {{(d^2 y)/(dx^2) = 18/x^3}}: at {{x = 3}} this is {{+2/3 > 0}} (**local minimum**), and at {{x = -3}} it is {{-2/3 < 0}} (**local maximum**) — don't judge max/min just by which {{y}} looks larger across an asymptote!",
+          "{{dy/dx = 1 - 9/x^2 = 0 => x^2 = 9 => x = 3}} or {{-3}}, giving {{(3, 6)}} and {{(-3, -6)}}. The branch with {{x > 0}} is ∪-shaped, so {{(3, 6)}} is a **local minimum**; the branch with {{x < 0}} is ∩-shaped, so {{(-3, -6)}} is a **local maximum** (extension check: {{(d^2 y)/(dx^2) = 18/x^3}} is {{2/3 > 0}} at {{x = 3}} and {{-2/3 < 0}} at {{x = -3}}). Don't judge max/min just by which {{y}} looks larger across an asymptote!",
         difficulty: "challenge",
         guideRef: "stationary-points-optimisation",
         hints: [
           "Solve {{1 - 9/x^2 = 0}} remembering both {{x = 3}} and {{x = -3}}.",
-          "Compute {{(d^2 y)/(dx^2) = 18/x^3}} at each {{x}} rather than guessing from {{y}}-values!",
-          "Positive {{(d^2 y)/(dx^2)}} means minimum; negative means maximum.",
+          "Sketch each branch rather than guessing from {{y}}-values: for {{x > 0}}, {{y}} is very large both close to {{x = 0}} and when {{x}} is large, so is that branch ∪-shaped or ∩-shaped?",
+          "Do the same for {{x < 0}}. (Extension check: {{(d^2 y)/(dx^2) = 18/x^3}} is positive at a minimum and negative at a maximum.)",
         ],
       },
       {
@@ -1419,12 +1419,12 @@ export const mcqPapers: Paper[] = [
         options: ["{{(4, -17)}}", "{{(0, 15)}}", "{{(4, 0)}}", "{{(2, -1)}}"],
         answerIndex: 0,
         explanation:
-          "{{dy/dx = 3x^2 - 12x = 3x(x - 4) = 0}}, giving {{x = 0}} and {{x = 4}}. Now {{(d^2 y)/(dx^2) = 6x - 12}}: at {{x = 4}} this is {{+12 > 0}} (local minimum), and {{y(4) = 64 - 96 + 15 = -17}}, giving {{(4, -17)}}. {{(0, 15)}} is the local maximum, and {{(4, 0)}} plugs {{x = 4}} into {{dy/dx}}.",
+          "{{dy/dx = 3x^2 - 12x = 3x(x - 4) = 0}}, giving {{x = 0}} and {{x = 4}}. On a positive cubic the right-hand turning point is the local minimum, so {{x = 4}} (extension check: {{(d^2 y)/(dx^2) = 6x - 12 = 12 > 0}} there), and {{y(4) = 64 - 96 + 15 = -17}}, giving {{(4, -17)}}. {{(0, 15)}} is the local maximum, and {{(4, 0)}} plugs {{x = 4}} into {{dy/dx}}.",
         difficulty: "core",
         guideRef: "stationary-points-optimisation",
         hints: [
           "Factorise {{dy/dx = 3x^2 - 12x = 0}} to find both stationary {{x}}-values.",
-          "Check which {{x}} gives {{(d^2 y)/(dx^2) = 6x - 12 > 0}}, then substitute into {{y = x^3 - 6x^2 + 15}}.",
+          "On a positive cubic, is the minimum the left-hand or the right-hand turning point? Substitute that {{x}} into {{y = x^3 - 6x^2 + 15}}. (Extension check: {{(d^2 y)/(dx^2) = 6x - 12 > 0}} at a minimum.)",
         ],
       },
       {

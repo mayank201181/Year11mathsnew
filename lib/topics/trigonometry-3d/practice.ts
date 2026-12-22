@@ -389,7 +389,7 @@ export const practice: TopicPractice = {
           question: "A right square-based pyramid {{VABCD}} has a horizontal square base of side {{14}} cm and each sloping edge {{VA = VB = VC = VD = 13}} cm. Show full working to find (a) the exact surd vertical height {{VO}} above the centre {{O}}, and (b) the angle between sloping triangular face {{VBC}} and the base {{ABCD}}, correct to 1 decimal place.",
           marks: 4,
           modelAnswer:
-            "Base diagonal AC = sqrt(14^2 + 14^2) = sqrt(392) = 14 sqrt(2) cm, so half-diagonal OC = 7 sqrt(2) cm (with OC^2 = 98). In right triangle VOC, vertical height VO = sqrt(13^2 - 98) = sqrt(71) cm. Let M be the midpoint of BC so OM = 7 cm; in right triangle VOM, tan(angle VMO) = sqrt(71) / 7, giving angle VMO = 50.3° (1 d.p.).",
+            "Base diagonal AC = √(14^2 + 14^2) = √392 = 14 √2 cm, so half-diagonal OC = 7 √2 cm (with OC^2 = 98). In right triangle VOC, vertical height VO = √(13^2 - 98) = √71 cm. Let M be the midpoint of BC so OM = 7 cm; in right triangle VOM, tan(angle VMO) = √71 / 7, giving angle VMO = 50.3° (1 d.p.).",
           markScheme: [
             { point: "Finds base diagonal √392 or half-diagonal OC = 7√2 cm (OC² = 98), or slant height VM = √(13² − 7²) = √120 cm", keywords: ["392", "7 sqrt(2)", "7√2", "98"] },
             { point: "Applies Pythagoras VO = √(169 − 98), or √(120 − 49), = √71 cm (≈ 8.43 cm)", keywords: ["sqrt(71)", "√71", "8.43", "8.426"] },
@@ -411,7 +411,7 @@ export const practice: TopicPractice = {
           question: "Quadrilateral {{ABCD}} is made by joining right-angled triangle {{ABC}} ({{AB = 8}} cm, {{BC = 6}} cm, {{angle ABC = 90°}}) to triangle {{ACD}} ({{AD = 9}} cm, {{CD = 12}} cm). Calculate the total area of quadrilateral {{ABCD}} correct to 1 decimal place, showing every step.",
           marks: 4,
           modelAnswer:
-            "Area of right triangle ABC = 0.5 × 8 × 6 = 24 cm², and hypotenuse AC = sqrt(8^2 + 6^2) = 10 cm. By the Cosine Rule in triangle ACD, cos D = (9^2 + 12^2 - 10^2) / (2 × 9 × 12) = 125 / 216, giving angle ADC = 54.64°. Area of triangle ACD = 0.5 × 9 × 12 × sin(54.64°) = 44.04 cm², so total area = 24 + 44.04 = 68.0 cm² (1 d.p.).",
+            "Area of right triangle ABC = 0.5 × 8 × 6 = 24 cm², and hypotenuse AC = √(8^2 + 6^2) = 10 cm. By the Cosine Rule in triangle ACD, cos D = (9^2 + 12^2 - 10^2) / (2 × 9 × 12) = 125 / 216, giving angle ADC = 54.64°. Area of triangle ACD = 0.5 × 9 × 12 × sin(54.64°) = 44.04 cm², so total area = 24 + 44.04 = 68.0 cm² (1 d.p.).",
           markScheme: [
             { point: "Finds shared diagonal AC = 10 cm and area of △ABC = 24 cm²", keywords: ["ac = 10", "24"] },
             { point: "Applies Cosine Rule in △ACD: cos D = 125/216 (or cos A / cos C equivalent)", keywords: ["125/216", "125 / 216", "0.5787", "54.6"] },

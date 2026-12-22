@@ -119,17 +119,17 @@ export const paper: ExamPaper = {
       topicId: "vectors-sets-stats",
       guideRef: "vector-geometry-proofs",
       difficulty: "core",
-      question: "Given column vectors {{p = (4, -1)}} and {{q = (-3, 14)}}, work out the exact magnitude {{|2p + q|}}.",
+      question: "Given column vectors {{p = col(4, -1)}} and {{q = col(-3, 14)}}, work out the exact magnitude {{|2p + q|}}.",
       answer: { type: "number", value: 13 },
       solution: [
-        "First find the resultant column vector: {{2p + q = (8 - 3, -2 + 14) = (5, 12)}}.",
+        "First find the resultant column vector: {{2p + q = col(8 - 3, -2 + 14) = col(5, 12)}}.",
         "Use Pythagoras for magnitude: {{|2p + q| = sqrt(5^2 + 12^2) = sqrt(25 + 144) = sqrt(169) = 13}}.",
       ],
       traps: [
         { spec: { type: "number", value: 17 }, feedback: "Magnitude is √(x² + y²) = √(5² + 12²) = 13, not x + y = 17!" },
       ],
       commonError: "Calculating 2|p| + |q| separately instead of combining 2p + q first (triangle inequality: |2p + q| ≠ 2|p| + |q|!).",
-      hints: ["Combine the components first to get {{2p + q = (5, 12)}}.", "Apply {{sqrt(x^2 + y^2)}}."],
+      hints: ["Combine the components first to get {{2p + q = col(5, 12)}}.", "Apply {{sqrt(x^2 + y^2)}}."],
     },
     {
       kind: "short",
@@ -291,7 +291,7 @@ export const paper: ExamPaper = {
       answerIndex: 2,
       explanation:
         "{{dy/dx = 12 - 3x^2 = 0 => x^2 = 4}}, so {{x = 2}} for {{x > 0}}. At {{x = 2}}, {{y = 12(2) - 8 = 16}}. Since {{(d^2y)/(dx^2) = -6x = -12 < 0}} at {{x = 2}} (gradient goes from {{+}} to {{0}} to {{-}}), {{(2, 16)}} is a local maximum.",
-      hints: ["Solve {{dy/dx = 12 - 3x^2 = 0}} for {{x > 0}}.", "Substitute {{x = 2}} into {{y}} and check the sign of {{(d^2y)/(dx^2) = -6x}}."],
+      hints: ["Solve {{dy/dx = 12 - 3x^2 = 0}} for {{x > 0}}.", "Substitute {{x = 2}} into {{y}}. For its nature, look at {{dy/dx}} just before and just after {{x = 2}}: {{+}} then {{-}} means a maximum. (Or check the sign of {{(d^2y)/(dx^2) = -6x}}.)"],
     },
     {
       kind: "short",
@@ -450,7 +450,7 @@ export const paper: ExamPaper = {
       marks: 4,
       question: "A curve {{C}} has equation {{y = x^3 - 9x^2 + 24x - 10}}. Find the coordinates of both stationary points on {{C}}, and determine, giving a reason, which stationary point is a local maximum and which is a local minimum.",
       modelAnswer:
-        "Differentiate: dy/dx = 3x² − 18x + 24. At stationary points dy/dx = 0: 3(x² − 6x + 8) = 3(x − 2)(x − 4) = 0, giving x = 2 and x = 4. Substituting into y gives y(2) = 8 − 36 + 48 − 10 = 10 and y(4) = 64 − 144 + 96 − 10 = 6, so the stationary points are (2, 10) and (4, 6). Using the second derivative d²y/dx² = 6x − 18: at x = 2, d²y/dx² = −6 < 0 so (2, 10) is a local maximum; at x = 4, d²y/dx² = +6 > 0 so (4, 6) is a local minimum.",
+        "Differentiate: dy/dx = 3x² − 18x + 24. At stationary points dy/dx = 0: 3(x² − 6x + 8) = 3(x − 2)(x − 4) = 0, giving x = 2 and x = 4. Substituting into y gives y(2) = 8 − 36 + 48 − 10 = 10 and y(4) = 64 − 144 + 96 − 10 = 6, so the stationary points are (2, 10) and (4, 6). The curve is a positive cubic, so it rises, falls and then rises again: the left-hand point (2, 10) is the local maximum and the right-hand point (4, 6) is the local minimum. (Extension check: d²y/dx² = 6x − 18 is −6 < 0 at x = 2 and +6 > 0 at x = 4.)",
       markScheme: [
         { point: "Differentiates accurately to get dy/dx = 3x² − 18x + 24", keywords: ["3x^2 - 18x + 24", "3x² − 18x + 24", "3x² - 18x + 24"] },
         { point: "Sets dy/dx = 0 and solves to find x = 2 and x = 4", keywords: ["= 0", "x = 2", "x = 4"] },
@@ -461,7 +461,7 @@ export const paper: ExamPaper = {
       hints: [
         "Differentiate to find {{dy/dx}} and solve {{dy/dx = 0}}.",
         "Substitute both {{x}}-values into {{y = x^3 - 9x^2 + 24x - 10}} to get full coordinates.",
-        "Evaluate {{(d^2y)/(dx^2) = 6x - 18}} at both {{x}}-values (negative = max, positive = min).",
+        "This is a positive cubic, so its left-hand stationary point is the maximum and its right-hand one is the minimum. (Or check the sign of {{(d^2y)/(dx^2) = 6x - 18}} at each: negative = max, positive = min.)",
       ],
     },
   ],

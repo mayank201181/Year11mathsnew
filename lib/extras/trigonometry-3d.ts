@@ -16,11 +16,11 @@ export const extras: TopicExtras = {
       materials: ["Any rectangular shoebox or cereal box", "A 30 cm ruler", "A piece of string"],
       steps: [
         "Measure the length l, width w and height h of your box in cm.",
-        "Before putting the string inside, predict the exact space diagonal sqrt(l² + w² + h²) and the angle it makes with the bottom of the box.",
+        "Before putting the string inside, predict the exact space diagonal √(l² + w² + h²) and the angle it makes with the bottom of the box.",
         "Tape the string from bottom-front-left to top-back-right and measure it taut to test your 3D Pythagoras prediction within 2 mm!",
       ],
       maths:
-        "The floor diagonal sqrt(l² + w²) acts as the horizontal leg of an invisible vertical right-angled triangle standing diagonally across the box.",
+        "The floor diagonal √(l² + w²) acts as the horizontal leg of an invisible vertical right-angled triangle standing diagonally across the box.",
     },
     {
       title: "Two-Triangle Compass Swing (Ambiguous SSA)",

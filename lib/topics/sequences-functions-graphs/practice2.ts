@@ -334,7 +334,7 @@ export const morePapers: Paper[] = [
           "The graph of {{y = cos x}} is transformed to give the curve {{y = 4 cos(2x) - 1}} for {{0° <= x <= 360°}}. Describe fully the three single transformations in a valid order, state the maximum and minimum values of {{y}}, and find the coordinates of all maximum points of {{y = 4 cos(2x) - 1}} in the interval {{0° <= x <= 360°}}.",
         marks: 5,
         modelAnswer:
-          "A valid sequence of single transformations is: first, a stretch parallel to the {{x}}-axis with scale factor {{1/2}} (giving {{y = cos(2x)}}); second, a stretch parallel to the {{y}}-axis with scale factor {{4}} (giving {{y = 4 cos(2x)}}); third, a translation by column vector {{(0, -1)}} ({{1}} unit down). Since {{-1 <= cos(2x) <= 1}}, the maximum value is {{4(1) - 1 = 3}} and the minimum value is {{4(-1) - 1 = -5}}. Maxima occur when {{cos(2x) = 1}}, i.e. {{2x = 0°, 360°, 720°}}, giving {{x = 0°, 180°, 360°}}, so all three maximum points are {{(0°, 3)}}, {{(180°, 3)}} and {{(360°, 3)}}.",
+          "A valid sequence of single transformations is: first, a stretch parallel to the {{x}}-axis with scale factor {{1/2}} (giving {{y = cos(2x)}}); second, a stretch parallel to the {{y}}-axis with scale factor {{4}} (giving {{y = 4 cos(2x)}}); third, a translation by column vector {{col(0, -1)}} ({{1}} unit down). Since {{-1 <= cos(2x) <= 1}}, the maximum value is {{4(1) - 1 = 3}} and the minimum value is {{4(-1) - 1 = -5}}. Maxima occur when {{cos(2x) = 1}}, i.e. {{2x = 0°, 360°, 720°}}, giving {{x = 0°, 180°, 360°}}, so all three maximum points are {{(0°, 3)}}, {{(180°, 3)}} and {{(360°, 3)}}.",
         markScheme: [
           {
             point: "States stretch parallel to the x-axis with scale factor 1/2",
@@ -672,10 +672,10 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "sequences-functions-graphs-p4-q09",
         question:
-          "The curve {{y = x^2 - 4x + 3}} undergoes a reflection in the {{x}}-axis followed by a translation by column vector {{(3, 5)}}. Find the expanded equation of the final curve and the coordinates of its turning point, and show that reversing the order of these two transformations produces a different curve.",
+          "The curve {{y = x^2 - 4x + 3}} undergoes a reflection in the {{x}}-axis followed by a translation by column vector {{col(3, 5)}}. Find the expanded equation of the final curve and the coordinates of its turning point, and show that reversing the order of these two transformations produces a different curve.",
         marks: 4,
         modelAnswer:
-          "First complete the square on the original curve: {{y = (x - 2)^2 - 1}}, minimum at {{(2, -1)}}. Reflecting in the {{x}}-axis gives {{y = -(x - 2)^2 + 1 = -x^2 + 4x - 3}} (maximum at {{(2, 1)}}). Translating by {{(3, 5)}} replaces {{x}} with {{(x - 3)}} and adds {{5}}: {{y = -(x - 5)^2 + 6 = -x^2 + 10x - 19}}, with maximum turning point {{(5, 6)}}. Reversing the order translates {{(2, -1)}} first to {{(5, 4)}} ({{y = (x - 5)^2 + 4}}) and then reflects in the {{x}}-axis to {{y = -(x - 5)^2 - 4 = -x^2 + 10x - 29}}, with vertex {{(5, -4)}}. Because {{(5, -4) != (5, 6)}}, the two orders produce different curves.",
+          "First complete the square on the original curve: {{y = (x - 2)^2 - 1}}, minimum at {{(2, -1)}}. Reflecting in the {{x}}-axis gives {{y = -(x - 2)^2 + 1 = -x^2 + 4x - 3}} (maximum at {{(2, 1)}}). Translating by {{col(3, 5)}} replaces {{x}} with {{(x - 3)}} and adds {{5}}: {{y = -(x - 5)^2 + 6 = -x^2 + 10x - 19}}, with maximum turning point {{(5, 6)}}. Reversing the order translates {{(2, -1)}} first to {{(5, 4)}} ({{y = (x - 5)^2 + 4}}) and then reflects in the {{x}}-axis to {{y = -(x - 5)^2 - 4 = -x^2 + 10x - 29}}, with vertex {{(5, -4)}}. Because {{(5, -4) != (5, 6)}}, the two orders produce different curves.",
         markScheme: [
           {
             point: "Reflects original parabola in x-axis to y = −x² + 4x − 3 or y = −(x − 2)² + 1",
@@ -699,7 +699,7 @@ export const morePapers: Paper[] = [
         guideRef: "graph-transformations",
         hints: [
           "Complete the square on {{x^2 - 4x + 3 = (x - 2)^2 - 1}} so you can track both the vertex and the equation cleanly.",
-          "Carry out the reversed order (translate by {{(3, 5)}} first, then negate the whole expression) and compare the two vertices or constant terms.",
+          "Carry out the reversed order (translate by {{col(3, 5)}} first, then negate the whole expression) and compare the two vertices or constant terms.",
         ],
       },
       {
@@ -709,7 +709,7 @@ export const morePapers: Paper[] = [
           "The curve {{y = f(x)}} has a minimum turning point at {{(-6, -2)}}, crosses the {{y}}-axis at {{(0, 4)}}, and has a horizontal asymptote {{y = 6}}. After applying the transformation {{y = a f(bx) + c}} (with {{a > 0, b > 0}}), the minimum moves to {{(-2, -1)}}, the {{y}}-intercept moves to {{(0, 17)}}, and the horizontal asymptote moves to {{y = k}}. Find the constants {{a}}, {{b}}, {{c}} and {{k}}, and describe the three transformations that map {{y = f(x)}} onto {{y = a f(bx) + c}}.",
         marks: 5,
         modelAnswer:
-          "Tracking the horizontal change from {{x = -6}} to {{x = -2}} via {{bx_{new} = x_{orig}}} gives {{b(-2) = -6 => b = 3}}. Applying {{y_{new} = a y_{orig} + c}} to both known points gives {{-2a + c = -1}} and {{4a + c = 17}}. Subtracting the first from the second gives {{6a = 18 => a = 3}}, and substituting back gives {{-6 + c = -1}}, so {{c = 5}}. The horizontal asymptote {{y = 6}} therefore transforms to {{k = 3(6) + 5 = 23}} ({{y = 23}}). The three single transformations are: a stretch parallel to the {{x}}-axis with scale factor {{1/3}}, a stretch parallel to the {{y}}-axis with scale factor {{3}}, and a translation by column vector {{(0, 5)}} (applied after the vertical stretch).",
+          "Tracking the horizontal change from {{x = -6}} to {{x = -2}} via {{bx_{new} = x_{orig}}} gives {{b(-2) = -6 => b = 3}}. Applying {{y_{new} = a y_{orig} + c}} to both known points gives {{-2a + c = -1}} and {{4a + c = 17}}. Subtracting the first from the second gives {{6a = 18 => a = 3}}, and substituting back gives {{-6 + c = -1}}, so {{c = 5}}. The horizontal asymptote {{y = 6}} therefore transforms to {{k = 3(6) + 5 = 23}} ({{y = 23}}). The three single transformations are: a stretch parallel to the {{x}}-axis with scale factor {{1/3}}, a stretch parallel to the {{y}}-axis with scale factor {{3}}, and a translation by column vector {{col(0, 5)}} (applied after the vertical stretch).",
         markScheme: [
           {
             point: "Uses bx = −6 with x = −2 to determine b = 3",

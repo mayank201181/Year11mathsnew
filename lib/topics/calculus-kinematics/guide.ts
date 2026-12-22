@@ -234,7 +234,7 @@ export const guide: TopicGuide = {
     flashcards: [
       { front: "What is the derivative {{dy/dx}} of {{y = a x^n}}?", back: "{{dy/dx = n a x^(n - 1)}} (multiply by the power, reduce the power by 1)." },
       { front: "What does any constant {{c}} differentiate to?", back: "{{0}} — because {{y = c}} is a horizontal line with gradient zero." },
-      { front: "How do you prepare {{y = k/x^n}} and {{y = sqrt(x)}} for differentiation?", back: "Rewrite in index form FIRST: {{k x^(-n)}} and {{x^(1/2)}}." },
+      { front: "How do you prepare {{y = k/x^n}} (and, as extension, {{y = sqrt(x)}}) for differentiation?", back: "Rewrite in index form FIRST: {{k x^(-n)}} and {{x^(1/2)}}." },
       { front: "How do you differentiate {{y = (x^3 - 5)/x^2}}?", back: "Split over the denominator first: {{y = x - 5x^(-2)}}, then {{dy/dx = 1 + 10x^(-3)}}." },
       { front: "How is the normal gradient {{m_N}} related to the tangent gradient {{m_T}}?", back: "Perpendicular: {{m_T * m_N = -1}}, so {{m_N = -1/m_T}} (negative reciprocal)." },
       { front: "What is the condition for a stationary (turning) point?", back: "{{dy/dx = 0}} (gradient of the curve is zero)." },
@@ -274,7 +274,7 @@ export const guide: TopicGuide = {
         right: "Write the equation {{dy/dx = 3x^2 - 12 = 0}} and solve it fully: {{x^2 = 4}}, so {{x = 2}} or {{x = -2}} ✅",
       },
       {
-        wrong: "Assuming {{(d^2 y)/(dx^2) < 0}} means a minimum because it is negative ❌",
+        wrong: "Extension (beyond 4MA1): assuming {{(d^2 y)/(dx^2) < 0}} means a minimum because it is negative ❌",
         right: "{{(d^2 y)/(dx^2) < 0}} means gradient is decreasing ({{+ -> 0 -> -}}), so it is a **local maximum** ✅",
       },
       {

@@ -917,7 +917,7 @@ export const practice: TopicPractice = {
               keywords: ["4mn + 2m + 2n + 1", "4mn+2m+2n+1", "4ab + 2a + 2b + 1", "4pq + 2p + 2q + 1"],
             },
             {
-              point: "R1: Writes it as 2 × an integer + 1, e.g. 2(2mn + m + n) + 1 (even + 1), and concludes it is odd",
+              point: "R1: Writes it as 2 × an integer + 1 (or − 1), e.g. 2(2mn + m + n) + 1 (even + 1), and concludes it is odd",
               keywords: ["2(2mn + m + n) + 1", "2(2ab + a + b) + 1", "2(2pq + p + q) + 1", "twice"],
             },
           ],

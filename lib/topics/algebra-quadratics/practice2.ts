@@ -52,7 +52,7 @@ export const morePapers: Paper[] = [
             keywords: ["x^2 - 4x + 4", "x^2-4x+4", "8x^2 + 24x"],
           },
           {
-            point: "A1: Subtracts accurately with every sign shown, e.g. − x² + 4x − 4 − 8x² − 24x (or 8x² + 28x + 12 − 8x² − 24x), to reach 4x + 12",
+            point: "A1: Subtracts with every sign correct to reach 4x + 12, e.g. 9x² + 24x + 16 − x² + 4x − 4 − 8x² − 24x (or 8x² + 28x + 12 − 8x² − 24x)",
             keywords: ["- x^2 + 4x - 4", "-x^2 + 4x - 4", "9x^2 + 24x + 16 - x^2 + 4x - 4"],
           },
           {
@@ -527,7 +527,7 @@ export const morePapers: Paper[] = [
           "With leading coefficient {{2}} and vertex {{(-3, -7)}}, write the curve directly in completed-square form: {{y = 2(x + 3)^2 - 7}}. Expand the square first: {{y = 2(x^2 + 6x + 9) - 7 = 2x^2 + 12x + 18 - 7 = 2x^2 + 12x + 11}}. Comparing coefficients gives {{b = 12}} and {{c = 11}}. Setting {{x = 0}} shows the {{y}}-intercept is {{(0, 11)}}.",
         markScheme: [
           {
-            point: "M1: Writes vertex form with a = 2 and flipped inner sign: y = 2(x + 3)² − 7 (or solves 4x + b = 0 at x = −3, by differentiating or from x = −b/(2a))",
+            point: "M1: Writes vertex form with a = 2 and flipped inner sign: y = 2(x + 3)² − 7 (or uses x = −3 to find b, from dy/dx = 4x + b = 0 or from x = −b/(2a))",
             keywords: ["2(x + 3)^2 - 7", "2(x+3)^2-7"],
           },
           {

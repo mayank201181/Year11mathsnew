@@ -9,10 +9,10 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "vectors-sets-stats-p3-q01",
         question:
-          "Given column vectors {{u = (5, -1)}} and {{v = (-1, 3)}}, show full working to: (a) find the column vector {{w = 2u + 3v}}, and (b) calculate the exact magnitude {{|w|}} as a simplified surd.",
+          "Given column vectors {{u = col(5, -1)}} and {{v = col(-1, 3)}}, show full working to: (a) find the column vector {{w = 2u + 3v}}, and (b) calculate the exact magnitude {{|w|}} as a simplified surd.",
         marks: 3,
         modelAnswer:
-          "(a) Multiply each vector by its scalar first: {{2u = (10, -2)}} and {{3v = (-3, 9)}}. Adding component-by-component gives {{w = (10 + (-3), -2 + 9) = (7, 7)}}. (b) By Pythagoras, {{|w| = sqrt(7^2 + 7^2) = sqrt(49 + 49) = sqrt(98) = sqrt(49 * 2) = 7*sqrt(2)}}.",
+          "(a) Multiply each vector by its scalar first: {{2u = col(10, -2)}} and {{3v = col(-3, 9)}}. Adding component-by-component gives {{w = col(10 + (-3), -2 + 9) = col(7, 7)}}. (b) By Pythagoras, {{|w| = sqrt(7^2 + 7^2) = sqrt(49 + 49) = sqrt(98) = sqrt(49 * 2) = 7*sqrt(2)}}.",
         markScheme: [
           {
             point: "M1: Scales both column vectors accurately to 2u = (10, −2) and 3v = (−3, 9)",
@@ -33,7 +33,7 @@ export const morePapers: Paper[] = [
         guideRef: "vector-geometry-proofs",
         hints: [
           "Compute {{2u}} and {{3v}} separately before adding horizontal and vertical entries.",
-          "Apply {{|w| = sqrt(x^2 + y^2)}} to {{(7, 7)}} and extract the square factor {{49}}.",
+          "Apply {{|w| = sqrt(x^2 + y^2)}} to {{col(7, 7)}} and extract the square factor {{49}}.",
         ],
         strategy: "Combine components before applying Pythagoras",
       },
@@ -407,7 +407,7 @@ export const morePapers: Paper[] = [
             keywords: ["4a + 4c", "4a + 10c"],
           },
           {
-            point: "M1: Uses 1/4 of OA and 1/4 of CB to obtain OP = a and CQ = a + c (or OQ = a + 7c)",
+            point: "M1: Uses the 1 : 3 ratios to obtain OP = a and CQ = a + c (or OQ = a + 7c), or PA = 3a and QB = 3a + 3c",
             keywords: ["a + 7c", "a + c"],
           },
           {

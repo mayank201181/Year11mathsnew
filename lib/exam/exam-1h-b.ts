@@ -301,7 +301,7 @@ export const paper: ExamPaper = {
       guideRef: "tangents-alternate-chords",
       difficulty: "core",
       marks: 3,
-      question: "{{A}}, {{B}} and {{C}} are points on a circle. {{PAQ}} is the tangent to the circle at {{A}}, with {{B}} on the same side of chord {{AC}} as {{P}}, and {{C}} on the same side of chord {{AB}} as {{Q}}. Given that {{AB = AC}} and acute angle {{PAB = 64°}}, find the size of angle {{BAC}}. Give clear geometric reasons for each stage of your working.",
+      question: "{{A}}, {{B}} and {{C}} are points on a circle. {{PAQ}} is the tangent to the circle at {{A}}, with {{B}} on the {{P}} side of the circle and {{C}} on the {{Q}} side. Given that {{AB = AC}} and acute angle {{PAB = 64°}}, find the size of angle {{BAC}}. Give clear geometric reasons for each stage of your working.",
       modelAnswer:
         "Angle ACB = 64° by the alternate segment theorem (angle between tangent PA and chord AB equals angle in the alternate segment). Since AB = AC, triangle ABC is isosceles, so base angles are equal: angle ABC = angle ACB = 64°. Angles in triangle ABC sum to 180°, so angle BAC = 180° − 64° − 64° = 52°.",
       markScheme: [
@@ -445,8 +445,8 @@ export const paper: ExamPaper = {
       markScheme: [
         { point: "Starts a valid method: factors out 3 to complete the square, 3(x − 2)² ..., or differentiates to 6x − 12 and solves 6x − 12 = 0 to get x = 2", keywords: ["3(x - 2)", "3(x − 2)", "3(x^2 - 4x)", "3(x² − 4x)"] },
         { point: "Completes the square accurately to obtain 3(x − 2)² + 5 (or shows 3x² − 12x + 17 − 5 = 3(x − 2)², or finds the turning-point value 5 at x = 2)", keywords: ["+ 5", "+5"] },
-        { point: "States that a squared real expression is never negative: (x − 2)² ≥ 0 (or that the turning point is a minimum because the coefficient of x² is positive)", keywords: [">= 0", "≥ 0", "non-negative", "never negative", "at least 0"] },
-        { point: "Concludes that the expression, 3x² − 12x + 17 = 3(x − 2)² + 5, is ≥ 5 for all real x", keywords: [">= 5", "≥ 5", "at least 5"] },
+        { point: "States that a squared real expression is never negative: (x − 2)² ≥ 0 (or explains why the turning point is a minimum, e.g. the coefficient of x² is positive, or the second derivative, 6, is positive)", keywords: [">= 0", "≥ 0", "non-negative", "never negative", "at least 0"] },
+        { point: "Concludes that 3x² − 12x + 17 ≥ 5 for all real x (writing 3(x − 2)² + 5 ≥ 5 is enough)", keywords: [">= 5", "≥ 5", "at least 5"] },
       ],
       commonError: "Testing a table of x-values instead of completing the square and invoking (x − 2)² ≥ 0.",
       hints: [

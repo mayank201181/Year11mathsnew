@@ -730,11 +730,11 @@ export const practice: TopicPractice = {
             "Let the removed top cone have height {{h}}, so the full cone has height {{h + 12}}. Equating radius and height ratios gives {{4 / 12 = h / (h + 12)}}, so {{3h = h + 12}}, giving {{h = 6 cm}} and full height {{H = 18 cm}}. Large cone volume is {{(1/3) * pi * 12^2 * 18 = 864 * pi cm^3}}, and small cone volume is {{(1/3) * pi * 4^2 * 6 = 32 * pi cm^3}}. Subtracting gives {{864 * pi - 32 * pi = 832 * pi cm^3}}.",
           markScheme: [
             {
-              point: "Sets up similar-triangle proportion 4/12 = h/(h + 12) (or 3h = h + 12)",
+              point: "Uses similar triangles correctly, e.g. 4/12 = h/(h + 12), 3h = h + 12, or the frustum's height 12 is 2/3 of the full height H",
               keywords: ["h + 12", "3h", "1/3"],
             },
             {
-              point: "Finds small cone height h = 6 cm and full cone height H = 18 cm",
+              point: "Finds the full cone height H = 18 cm (and the small cone height h = 6 cm, unless the volume ratio 1 : 27 is used)",
               keywords: ["= 6", "6 cm", "18"],
             },
             {

@@ -416,7 +416,7 @@ export const practice: TopicPractice = {
           question: "How many terms of the arithmetic series {{9 + 13 + 17 + 21 + ...}} must be added to give a sum of {{555}}?",
           answer: { type: "number", value: 15 },
           traps: [
-            { spec: { type: "number", value: 30 }, feedback: "30 is 2n, not n, so halve it. Check: S₁₅ = (15/2)(18 + 56) = 555." },
+            { spec: { type: "number", value: 30 }, feedback: "30 terms is too many: S₃₀ = 15 × (18 + 116) = 2010. Half as many works: S₁₅ = (15/2)(18 + 56) = 555." },
           ],
           solution: [
             "Substitute {{a = 9}}, {{d = 4}} and {{S_n = 555}}: {{(n/2)(18 + 4(n - 1)) = 555}}.",
@@ -687,7 +687,7 @@ export const practice: TopicPractice = {
             "Describe fully the two single transformations that together map the graph of {{y = f(x)}} onto the graph of {{y = -f(x + 4)}}, and state the image of the maximum point {{P(2, 7)}}.",
           marks: 3,
           modelAnswer:
-            "First, apply a translation by column vector {{(-4, 0)}} ({{4}} units to the left), moving {{(2, 7)}} to {{(-2, 7)}}. Second, apply a reflection in the {{x}}-axis ({{y = 0}}), mapping {{(-2, 7)}} to the minimum turning point {{(-2, -7)}}.",
+            "First, apply a translation by column vector {{col(-4, 0)}} ({{4}} units to the left), moving {{(2, 7)}} to {{(-2, 7)}}. Second, apply a reflection in the {{x}}-axis ({{y = 0}}), mapping {{(-2, 7)}} to the minimum turning point {{(-2, -7)}}.",
           markScheme: [
             {
               point: "Translation by vector (−4, 0) / 4 units to the left",

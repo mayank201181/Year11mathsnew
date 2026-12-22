@@ -405,7 +405,7 @@ export const mcqPapers: Paper[] = [
         options: ["Translation {{4}} units right and {{1}} unit down", "Translation {{4}} units left and {{1}} unit down", "Translation {{4}} units right and {{1}} unit up", "Translation {{4}} units left and {{1}} unit up"],
         answerIndex: 2,
         explanation:
-          "{{(x - 4)}} inside shifts **right** by {{4}} and {{+ 1}} outside shifts **up** by {{1}} (vector {{(4, 1)}}). Shifting {{4}} units left misreads {{- 4}} inside the bracket.",
+          "{{(x - 4)}} inside shifts **right** by {{4}} and {{+ 1}} outside shifts **up** by {{1}} (vector {{col(4, 1)}}). Shifting {{4}} units left misreads {{- 4}} inside the bracket.",
         difficulty: "warmup",
         guideRef: "graph-transformations",
         hints: ["Inside {{- 4}} moves {{x}} in the opposite direction; outside {{+ 1}} moves {{y}} directly."],
@@ -952,11 +952,11 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "sequences-functions-graphs-m4-q15",
-        question: "The curve {{C}} has equation {{y = x^3 - 2x + 5}}. After translating {{C}} by column vector {{(2, -3)}}, where does the new curve cross the {{y}}-axis?",
+        question: "The curve {{C}} has equation {{y = x^3 - 2x + 5}}. After translating {{C}} by column vector {{col(2, -3)}}, where does the new curve cross the {{y}}-axis?",
         options: ["{{(0, 2)}}", "{{(0, 6)}}", "{{(0, -2)}}", "{{(0, -10)}}"],
         answerIndex: 2,
         explanation:
-          "Translating by {{(2, -3)}} replaces {{x}} by {{(x - 2)}} and subtracts {{3}}: {{y = (x - 2)^3 - 2(x - 2) + 5 - 3}}. At {{x = 0}}, {{y = (-2)^3 - 2(-2) + 2 = -8 + 4 + 2 = -2}}, giving {{(0, -2)}}. {{(0, 2)}} shifts the old {{y}}-intercept {{(0, 5)}} down {{3}} while ignoring the horizontal shift, and {{(0, 6)}} uses {{(x + 2)}} instead of {{(x - 2)}}.",
+          "Translating by {{col(2, -3)}} replaces {{x}} by {{(x - 2)}} and subtracts {{3}}: {{y = (x - 2)^3 - 2(x - 2) + 5 - 3}}. At {{x = 0}}, {{y = (-2)^3 - 2(-2) + 2 = -8 + 4 + 2 = -2}}, giving {{(0, -2)}}. {{(0, 2)}} shifts the old {{y}}-intercept {{(0, 5)}} down {{3}} while ignoring the horizontal shift, and {{(0, 6)}} uses {{(x + 2)}} instead of {{(x - 2)}}.",
         difficulty: "core",
         guideRef: "graph-transformations",
         hints: ["Write the transformed equation {{y = (x - 2)^3 - 2(x - 2) + 5 - 3}}.", "Substitute {{x = 0}} carefully, watching the signs of {{(-2)^3}} and {{-2(-2)}}."],
@@ -1416,14 +1416,14 @@ export const mcqPapers: Paper[] = [
         id: "sequences-functions-graphs-m6-q10",
         question: "Which single transformation maps the curve {{y = x^2 - 4x + 7}} onto the curve {{y = x^2 + 6x + 8}}?",
         options: [
-          "Translation by column vector {{(5, -4)}}",
-          "Translation by column vector {{(-5, 1)}}",
-          "Translation by column vector {{(-5, -4)}}",
-          "Translation by column vector {{(10, 1)}}",
+          "Translation by column vector {{col(5, -4)}}",
+          "Translation by column vector {{col(-5, 1)}}",
+          "Translation by column vector {{col(-5, -4)}}",
+          "Translation by column vector {{col(10, 1)}}",
         ],
         answerIndex: 2,
         explanation:
-          "Complete the square on both curves: {{y = (x - 2)^2 + 3}} has vertex {{(2, 3)}}, and {{y = (x + 3)^2 - 1}} has vertex {{(-3, -1)}}. Moving from {{(2, 3)}} to {{(-3, -1)}} is a translation by vector {{(-5, -4)}}. Saying {{(-5, 1)}} subtracts the constant terms {{8 - 7 = 1}} instead of comparing the vertices.",
+          "Complete the square on both curves: {{y = (x - 2)^2 + 3}} has vertex {{(2, 3)}}, and {{y = (x + 3)^2 - 1}} has vertex {{(-3, -1)}}. Moving from {{(2, 3)}} to {{(-3, -1)}} is a translation by vector {{col(-5, -4)}}. Saying {{col(-5, 1)}} subtracts the constant terms {{8 - 7 = 1}} instead of comparing the vertices.",
         difficulty: "challenge",
         guideRef: "graph-transformations",
         hints: ["Complete the square on {{x^2 - 4x + 7}} to find its vertex {{(2, 3)}}.", "Complete the square on {{x^2 + 6x + 8}} to find its vertex {{(-3, -1)}}.", "Find the vector from {{(2, 3)}} to {{(-3, -1)}}."],

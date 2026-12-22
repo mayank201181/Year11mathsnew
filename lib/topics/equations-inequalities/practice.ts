@@ -372,7 +372,7 @@ export const practice: TopicPractice = {
           modelAnswer:
             "Multiply both sides by {{-1}} and reverse the inequality sign: {{x^2 + x - 12 > 0}}. Factorising gives {{(x + 4)(x - 3) > 0}}, so the critical values are {{-4}} and {{3}}. Sketching a U-shaped parabola above the axis gives two separate tails: {{x < -4}} or {{x > 3}}.",
           markScheme: [
-            { point: "Rearranges to x² + x − 12 > 0, reversing < to > (or keeps 12 − x − x² < 0 and uses an n-shaped parabola)", keywords: ["x^2 + x - 12 > 0", "reverse", "flip"] },
+            { point: "Rearranges to x² + x − 12 > 0, reversing < to > (or works correctly with 12 − x − x² < 0 as it stands, e.g. from an n-shaped sketch)", keywords: ["x^2 + x - 12 > 0", "reverse", "flip"] },
             { point: "Factorises into (x + 4)(x − 3) or an equivalent such as (4 + x)(3 − x), or uses the quadratic formula", keywords: ["(x + 4)(x - 3)", "(x - 3)(x + 4)"] },
             { point: "Identifies critical values −4 and 3", keywords: ["-4", "critical"] },
             { point: "Writes two separate outer tails: x < −4 or x > 3", keywords: ["x < -4", "x > 3"] },
@@ -713,7 +713,7 @@ export const practice: TopicPractice = {
       id: "equations-inequalities-ch-q02",
       question: "A motorboat travels {{30}} km upstream against a steady river current of {{3}} km/h and immediately returns {{30}} km downstream. The entire round trip takes {{4}} hours {{10}} minutes. Find the speed of the boat in still water (in km/h).",
       answer: { type: "number", value: 15, display: "15 km/h" },
-      traps: [{"spec":{"type":"number","value":14.4},"feedback":"14.4 km/h is 60 km ÷ 25/6 hours, the average speed for the whole trip. That ignores the current: add the two separate times, 30/(v − 3) and 30/(v + 3)."},{"spec":{"type":"number","value":15.2,"tolerance":0.05},"feedback":"Convert 4 hours 10 minutes carefully: 10 minutes is 1/6 of an hour, so total time is 25/6 hours (not 4.1 hours!)."}],
+      traps: [{"spec":{"type":"number","value":14.4},"feedback":"14.4 km/h is 60 km ÷ 4 h 10 min, the average speed for the whole trip. That ignores the current: add the two separate times, 30/(v − 3) and 30/(v + 3)."},{"spec":{"type":"number","value":15.2,"tolerance":0.05},"feedback":"Convert 4 hours 10 minutes carefully: 10 minutes is 1/6 of an hour, so total time is 25/6 hours (not 4.1 hours!)."}],
       solution: [
         "Convert {{4}} h {{10}} min to hours: {{4 + 10/60 = 25/6}} hours.",
         "Let still-water speed be {{v}}: {{30/(v - 3) + 30/(v + 3) = 25/6}}.",

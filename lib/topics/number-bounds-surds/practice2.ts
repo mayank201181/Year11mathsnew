@@ -9,22 +9,13 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "number-bounds-surds-p3-q01",
         question:
-          "A digital scale displays a parcel's mass {{m}} as {{4.60}} kg, **rounded** to 2 decimal places. A second scale **truncates** a parcel's mass {{n}} to 1 decimal place and displays {{4.6}} kg. Write down the error interval for {{m}} and the error interval for {{n}}, and explain why their upper boundaries are different.",
-        marks: 2,
+          "**Extension (not on the 4MA1 specification).** A digital scale displays a parcel's mass {{m}} as {{4.60}} kg, **rounded** to 2 decimal places. A second scale **truncates** a parcel's mass {{n}} to 1 decimal place and displays {{4.6}} kg. Write down the error interval for {{m}} and the error interval for {{n}}, and explain why their upper boundaries are different.",
+        marks: 3,
         modelAnswer:
           "For {{m}} rounded to 2 d.p. (unit {{0.01}} kg, half-unit {{0.005}} kg), the error interval is {{4.595 <= m < 4.605}}. For {{n}} truncated to 1 d.p., every digit after the tenths place is chopped off rather than rounded, so any value from {{4.6}} up to (but not including) {{4.7}} truncates to {{4.6}}, giving {{4.6 <= n < 4.7}}. The upper boundaries differ because rounding only allows values up to half a unit ({{0.005}} kg) above the displayed value, whereas truncation allows values up to a whole unit of the last kept place ({{0.1}} kg) above it.",
-        markScheme: [
-          {
-            point: "States correct rounding error interval 4.595 <= m < 4.605 with strict < at upper boundary",
-            keywords: ["4.595", "4.605"],
-          },
-          {
-            point: "States correct truncation error interval 4.6 <= n < 4.7 and gives a correct reason for the difference, e.g. truncation just deletes later digits, so n can be almost a whole 0.1 above 4.6, while rounding allows only half a unit above",
-            keywords: ["4.7", "chop", "delete"],
-          },
-        ],
+        markScheme: [{"point":"States correct rounding error interval 4.595 ≤ m < 4.605 with strict < at upper boundary","keywords":["4.595","4.605"]},{"point":"States correct truncation error interval 4.6 ≤ n < 4.7","keywords":["4.7"]},{"point":"Gives a correct reason for the difference, e.g. truncation just deletes later digits, so n can be almost a whole 0.1 above 4.6, while rounding lets m be only half a unit (0.005) above 4.60","keywords":["chop","delet","half a unit","whole unit"]}],
         commonError:
-          "Writing 4.55 <= n < 4.65 for truncation instead of 4.6 <= n < 4.7, or using <= at the upper boundary.",
+          "Writing 4.55 ≤ n < 4.65 for truncation instead of 4.6 ≤ n < 4.7, or using ≤ at the upper boundary.",
         difficulty: "warmup",
         guideRef: "upper-lower-bounds",
         hints: [
@@ -108,11 +99,11 @@ export const morePapers: Paper[] = [
           "(a) Match powers of 10 by rewriting Mars's mass as {{0.642 * 10^(24)}} kg. Subtracting gives {{(5.97 - 0.642) * 10^(24) = 5.328 * 10^(24)}} kg. (b) Divide the masses: {{(5.97 * 10^(24)) / (6.42 * 10^(23)) = (5.97 / 6.42) * 10^1 = 59.7 / 6.42 = 9.29906...}}, which rounds to {{9.30}} times heavier (to 3 s.f.).",
         markScheme: [
           {
-            point: "Uses a correct method for the subtraction, e.g. the same power of 10 (0.642 * 10^(24) or 59.7 * 10^(23)), ordinary numbers, or 5.97 * 10^(24) − 6.42 * 10^(23) written out and evaluated on a calculator",
+            point: "Uses a correct method for the subtraction, e.g. the same power of 10 (0.642 × 10^(24) or 59.7 × 10^(23)), ordinary numbers, or 5.97 × 10^(24) − 6.42 × 10^(23) written out and evaluated on a calculator",
             keywords: ["0.642", "59.7"],
           },
           {
-            point: "Subtracts accurately and leaves difference in standard form 5.328 * 10^(24) kg",
+            point: "Subtracts accurately and leaves difference in standard form 5.328 × 10^(24) kg",
             keywords: ["5.328"],
           },
           {
@@ -143,7 +134,7 @@ export const morePapers: Paper[] = [
             keywords: ["1/3", "1 / 3"],
           },
           {
-            point: "Evaluates (81/16)^(-3/4) = 8/27 with working shown, e.g. Flip -> 4th Root -> Cube to get (2/3)^3 = 8/27",
+            point: "Evaluates (81/16)^(-3/4) = 8/27 with working shown, e.g. Flip → 4th Root → Cube to get (2/3)^3 = 8/27",
             keywords: ["8/27", "8 / 27", "16 / 81", "16/81"],
           },
           {
@@ -187,7 +178,7 @@ export const morePapers: Paper[] = [
           },
         ],
         commonError:
-          "Forgetting brackets in (2^3)^(x + 2) = 2^(3x + 2) instead of 2^(3x + 6), or adding 1/2 instead of subtracting when dividing by sqrt(2).",
+          "Forgetting brackets in (2^3)^(x + 2) = 2^(3x + 2) instead of 2^(3x + 6), or adding 1/2 instead of subtracting when dividing by √2.",
         difficulty: "core",
         guideRef: "fractional-negative-indices",
         hints: [
@@ -205,15 +196,15 @@ export const morePapers: Paper[] = [
           "First simplify the surds: {{sqrt(18) = sqrt(9 * 2) = 3*sqrt(2)}} and {{sqrt(8) = sqrt(4 * 2) = 2*sqrt(2)}}. Expanding {{(5 + 3*sqrt(2))(3 - 2*sqrt(2))}} gives {{15 - 10*sqrt(2) + 9*sqrt(2) - 6(2) = 15 - 12 - sqrt(2) = 3 - sqrt(2)}}. Therefore {{a = 3}} and {{b = -1}}.",
         markScheme: [
           {
-            point: "Simplifies sqrt(18) = 3*sqrt(2) and sqrt(8) = 2*sqrt(2) (or multiplies sqrt(18)*sqrt(8) = sqrt(144) = 12)",
+            point: "Simplifies √18 = 3√2 and √8 = 2√2 (or multiplies √18√8 = √144 = 12)",
             keywords: ["3*sqrt(2)", "3 sqrt(2)", "2*sqrt(2)", "sqrt(144)"],
           },
           {
-            point: "Expands all four products cleanly including −12 from (+3*sqrt(2))(−2*sqrt(2))",
+            point: "Expands all four products cleanly including −12 from (+3√2)(−2√2)",
             keywords: ["15 - 10", "15 - 12", "- 12"],
           },
           {
-            point: "Simplifies to 3 − sqrt(2) and states a = 3, b = −1",
+            point: "Simplifies to 3 − √2 and states a = 3, b = −1",
             keywords: ["a = 3", "b = -1", "3 - sqrt(2)"],
           },
         ],
@@ -236,19 +227,19 @@ export const morePapers: Paper[] = [
           "(a) Half the base is {{(6 + 2*sqrt(3)) / 2 = 3 + sqrt(3)}} cm. Multiplying by the height gives {{Area = (3 + sqrt(3))(2*sqrt(3) - 1) = 6*sqrt(3) - 3 + 6 - sqrt(3) = 3 + 5*sqrt(3)}} cm². (b) By Pythagoras, {{c^2 = (6 + 2*sqrt(3))^2 + (2*sqrt(3) - 1)^2}}. Expanding each square gives {{(36 + 24*sqrt(3) + 12) + (12 - 4*sqrt(3) + 1) = (48 + 24*sqrt(3)) + (13 - 4*sqrt(3)) = 61 + 20*sqrt(3)}} cm².",
         markScheme: [
           {
-            point: "Uses Area = 1/2 * base * height and simplifies half-base to 3 + sqrt(3) (or expands full product to 6 + 10*sqrt(3))",
+            point: "Uses Area = 1/2 × base × height and simplifies half-base to 3 + √3 (or expands full product to 6 + 10√3)",
             keywords: ["3 + sqrt(3)", "6 + 10"],
           },
           {
-            point: "Obtains exact area 3 + 5*sqrt(3) cm²",
+            point: "Obtains exact area 3 + 5√3 cm²",
             keywords: ["3 + 5*sqrt(3)", "3 + 5 sqrt(3)", "3 + 5√3"],
           },
           {
-            point: "Applies Pythagoras and expands both squares correctly: 48 + 24*sqrt(3) and 13 − 4*sqrt(3)",
+            point: "Applies Pythagoras and expands both squares correctly: 48 + 24√3 and 13 − 4√3",
             keywords: ["48 + 24", "13 - 4"],
           },
           {
-            point: "Collects terms accurately to obtain c^2 = 61 + 20*sqrt(3)",
+            point: "Collects terms accurately to obtain c^2 = 61 + 20√3",
             keywords: ["61 + 20"],
           },
         ],
@@ -272,15 +263,15 @@ export const morePapers: Paper[] = [
           "Multiply numerator and denominator by the conjugate {{(3 + sqrt(5))}}. The denominator becomes {{3^2 - (sqrt(5))^2 = 9 - 5 = 4}}. The numerator expands to {{(14 - 2*sqrt(5))(3 + sqrt(5)) = 42 + 14*sqrt(5) - 6*sqrt(5) - 2(5) = 32 + 8*sqrt(5)}}. Dividing both terms in the numerator by {{4}} gives {{8 + 2*sqrt(5)}}.",
         markScheme: [
           {
-            point: "Multiplies top and bottom by conjugate (3 + sqrt(5)) and evaluates denominator 9 − 5 = 4 (or writes 14 − 2√5 = (a + b√5)(3 − √5) and expands)",
+            point: "Multiplies top and bottom by conjugate (3 + √5) and evaluates denominator 9 − 5 = 4 (or writes 14 − 2√5 = (a + b√5)(3 − √5) and expands)",
             keywords: ["3 + sqrt(5)", "9 - 5", "conjugate"],
           },
           {
-            point: "Expands numerator accurately to 32 + 8*sqrt(5) (or compares parts to get 3a − 5b = 14 and 3b − a = −2)",
+            point: "Expands numerator accurately to 32 + 8√5 (or compares parts to get 3a − 5b = 14 and 3b − a = −2)",
             keywords: ["32 + 8", "42 + 14"],
           },
           {
-            point: "Divides BOTH numerator terms by 4 to obtain 8 + 2*sqrt(5) (or solves to get a = 8, b = 2)",
+            point: "Divides BOTH numerator terms by 4 to obtain 8 + 2√5 (or solves to get a = 8, b = 2)",
             keywords: ["8 + 2*sqrt(5)", "8 + 2 sqrt(5)", "8 + 2√5"],
           },
         ],
@@ -303,19 +294,19 @@ export const morePapers: Paper[] = [
           "Rationalise the fraction by multiplying top and bottom by the conjugate {{(2*sqrt(3) + 3)}}. The denominator is {{(2*sqrt(3))^2 - 3^2 = 12 - 9 = 3}}. The numerator is {{(3 + sqrt(3))(2*sqrt(3) + 3) = 6*sqrt(3) + 9 + 6 + 3*sqrt(3) = 15 + 9*sqrt(3)}}. Dividing by {{3}} gives {{5 + 3*sqrt(3)}}. Next simplify {{sqrt(27) = sqrt(9 * 3) = 3*sqrt(3)}}. Subtracting gives {{(5 + 3*sqrt(3)) - 3*sqrt(3) = 5}}, so the exact integer value is 5.",
         markScheme: [
           {
-            point: "Multiplies top and bottom by conjugate (2*sqrt(3) + 3) with denominator (2*sqrt(3))^2 − 9 = 12 − 9 = 3 (or puts everything over the common denominator 2√3 − 3)",
+            point: "Multiplies top and bottom by conjugate (2√3 + 3) with denominator (2√3)^2 − 9 = 12 − 9 = 3 (or puts everything over the common denominator 2√3 − 3)",
             keywords: ["2*sqrt(3) + 3", "2 sqrt(3) + 3", "12 - 9"],
           },
           {
-            point: "Expands numerator to 15 + 9*sqrt(3) and simplifies fraction to 5 + 3*sqrt(3) (or reaches (10√3 − 15)/(2√3 − 3))",
+            point: "Expands numerator to 15 + 9√3 and simplifies fraction to 5 + 3√3 (or reaches (10√3 − 15)/(2√3 − 3))",
             keywords: ["15 + 9", "5 + 3"],
           },
           {
-            point: "Simplifies sqrt(27) = 3*sqrt(3)",
+            point: "Simplifies √27 = 3√3",
             keywords: ["3*sqrt(3)", "3 sqrt(3)", "3√3", "9 * 3"],
           },
           {
-            point: "Cancels +3*sqrt(3) − 3*sqrt(3) (or the common factor 2√3 − 3) to conclude the integer value is 5",
+            point: "Cancels +3√3 − 3√3 (or the common factor 2√3 − 3) to conclude the integer value is 5",
             keywords: ["= 5", "is 5", "value 5", "equals 5"],
           },
         ],
@@ -451,11 +442,11 @@ export const morePapers: Paper[] = [
           "Rewrite {{A}} so the power of 10 is even: {{A = 3.6 * 10 * 10^(2n - 2) = 36 * 10^(2n - 2)}}. Take the square root: {{sqrt(A) = sqrt(36) * 10^((2n - 2) / 2) = 6 * 10^(n - 1)}}. Divide by {{B}}: {{(6 * 10^(n - 1)) / (4 * 10^(n - 3)) = (6 / 4) * 10^((n - 1) - (n - 3)) = 1.5 * 10^2}}. Since {{(n - 1) - (n - 3) = 2}}, the variable {{n}} cancels completely, giving the constant standard-form value {{1.5 * 10^2}}.",
         markScheme: [
           {
-            point: "Rewrites A with an even power of 10: A = 36 * 10^(2n - 2)",
+            point: "Rewrites A with an even power of 10: A = 36 × 10^(2n - 2)",
             keywords: ["36", "2n - 2"],
           },
           {
-            point: "Evaluates sqrt(A) = 6 * 10^(n - 1)",
+            point: "Evaluates √A = 6 × 10^(n - 1)",
             keywords: ["6 * 10^(n - 1)", "6*10^(n-1)", "n - 1"],
           },
           {
@@ -463,7 +454,7 @@ export const morePapers: Paper[] = [
             keywords: ["6 / 4", "6/4", "1.5"],
           },
           {
-            point: "Concludes 1.5 * 10^2 in standard form and explains that n cancels completely",
+            point: "Concludes 1.5 × 10^2 in standard form and explains that n cancels completely",
             keywords: ["1.5 * 10^2", "1.5*10^2", "cancel"],
           },
         ],
@@ -495,7 +486,7 @@ export const morePapers: Paper[] = [
             keywords: ["2x^2", "y^3", "/ 3"],
           },
           {
-            point: "Cubes every factor accurately to obtain (8x^6 y^9) / 27 with positive indices only",
+            point: "Obtains (8x^6 y^9) / 27 with positive indices only (by cubing every factor, or by combining the parts worked out directly)",
             keywords: ["8x^6", "y^9", "27"],
           },
         ],
@@ -558,7 +549,7 @@ export const morePapers: Paper[] = [
           "Expand the left-hand side: {{(p + 3*sqrt(5))(2 - sqrt(5)) = 2p - p*sqrt(5) + 6*sqrt(5) - 3(5) = (2p - 15) + (6 - p)*sqrt(5)}}. Equating the rational (integer) parts on both sides gives {{2p - 15 = -1}}, so {{2p = 14}} and {{p = 7}}. Equating the coefficients of {{sqrt(5)}} gives {{q = 6 - p = 6 - 7 = -1}}.",
         markScheme: [
           {
-            point: "Expands all four products cleanly including −15 from (+3*sqrt(5))(−sqrt(5))",
+            point: "Expands all four products cleanly including −15 from (+3√5)(−√5)",
             keywords: ["2p - 15", "- 15", "6 - p"],
           },
           {
@@ -593,15 +584,15 @@ export const morePapers: Paper[] = [
           "Simplify each surd into multiples of {{sqrt(5)}}: {{sqrt(20) = 2*sqrt(5)}}, {{sqrt(80) = 4*sqrt(5)}}, and {{sqrt(45) = 3*sqrt(5)}}. Sum of parallel sides: {{(2*sqrt(5) + 3) + (4*sqrt(5) - 3) = 6*sqrt(5)}} cm. Perpendicular height: {{3*sqrt(5) - sqrt(5) = 2*sqrt(5)}} cm. Substitute into trapezium area {{(1/2)(a + b)h}}: {{Area = (1/2)(6*sqrt(5))(2*sqrt(5)) = 3*sqrt(5) * 2*sqrt(5) = 6 * 5 = 30}} cm², which is an exact integer.",
         markScheme: [
           {
-            point: "Simplifies sqrt(20) = 2*sqrt(5), sqrt(80) = 4*sqrt(5), and sqrt(45) = 3*sqrt(5)",
+            point: "Simplifies √20 = 2√5, √80 = 4√5, and √45 = 3√5",
             keywords: ["2*sqrt(5)", "4*sqrt(5)", "3*sqrt(5)"],
           },
           {
-            point: "Finds sum of parallel sides 6*sqrt(5) and height 2*sqrt(5)",
+            point: "Finds sum of parallel sides 6√5 and height 2√5",
             keywords: ["6*sqrt(5)", "6 sqrt(5)", "6√5"],
           },
           {
-            point: "Substitutes into trapezium area formula 1/2 * (6*sqrt(5)) * (2*sqrt(5)) = 6 * 5",
+            point: "Substitutes into trapezium area formula 1/2 × (6√5) × (2√5) = 6 × 5",
             keywords: ["6 * 5", "1/2", "3*sqrt(5) * 2*sqrt(5)"],
           },
           {
@@ -629,7 +620,7 @@ export const morePapers: Paper[] = [
           "Rearrange for {{x}}: {{x = (18 - 2*sqrt(6)) / (4 - sqrt(6))}}. Multiply numerator and denominator by the conjugate {{(4 + sqrt(6))}}. The denominator is {{4^2 - (sqrt(6))^2 = 16 - 6 = 10}}. The numerator expands to {{(18 - 2*sqrt(6))(4 + sqrt(6)) = 72 + 18*sqrt(6) - 8*sqrt(6) - 2(6) = 60 + 10*sqrt(6)}}. Dividing both terms by {{10}} gives {{x = 6 + sqrt(6)}}.",
         markScheme: [
           {
-            point: "Isolates x as a fraction and multiplies numerator and denominator by conjugate (4 + sqrt(6)) (or substitutes x = a + b√6 and expands (4 − √6)(a + b√6))",
+            point: "Isolates x as a fraction and multiplies numerator and denominator by conjugate (4 + √6) (or substitutes x = a + b√6 and expands (4 − √6)(a + b√6))",
             keywords: ["4 + sqrt(6)", "4 + √6", "conjugate"],
           },
           {
@@ -637,11 +628,11 @@ export const morePapers: Paper[] = [
             keywords: ["16 - 6", "= 10", "/ 10"],
           },
           {
-            point: "Expands numerator accurately to 60 + 10*sqrt(6) (or compares surd parts: 4b − a = −2)",
+            point: "Expands numerator accurately to 60 + 10√6 (or compares surd parts: 4b − a = −2)",
             keywords: ["60 + 10", "72 + 18"],
           },
           {
-            point: "Divides both numerator terms by 10 to obtain x = 6 + sqrt(6) (or solves to get a = 6, b = 1)",
+            point: "Divides both numerator terms by 10 to obtain x = 6 + √6 (or solves to get a = 6, b = 1)",
             keywords: ["6 + sqrt(6)", "6 + √6"],
           },
         ],
@@ -664,23 +655,23 @@ export const morePapers: Paper[] = [
           "(a) Rationalise {{1 / u = 1 / (4 + sqrt(15))}} by multiplying top and bottom by the conjugate {{(4 - sqrt(15))}}: the denominator is {{4^2 - (sqrt(15))^2 = 16 - 15 = 1}}, so {{1 / u = 4 - sqrt(15)}}. (b) Using difference of two squares, {{u + 1 / u = (4 + sqrt(15)) + (4 - sqrt(15)) = 8}} and {{u - 1 / u = (4 + sqrt(15)) - (4 - sqrt(15)) = 2*sqrt(15)}}. Therefore {{u^2 - 1 / u^2 = (u + 1 / u)(u - 1 / u) = 8 * 2*sqrt(15) = 16*sqrt(15)}}.",
         markScheme: [
           {
-            point: "Multiplies 1 / (4 + sqrt(15)) top and bottom by conjugate (4 − sqrt(15)) with denominator 16 − 15 = 1",
+            point: "Multiplies 1 / (4 + √15) top and bottom by conjugate (4 − √15) with denominator 16 − 15 = 1",
             keywords: ["16 - 15", "conjugate"],
           },
           {
-            point: "States exact simplified reciprocal 1 / u = 4 − sqrt(15)",
+            point: "States exact simplified reciprocal 1 / u = 4 − √15",
             keywords: ["4 - sqrt(15)", "4 - √15"],
           },
           {
-            point: "Finds u + 1/u = 8 and u − 1/u = 2*sqrt(15) (or expands u^2 = 31 + 8*sqrt(15))",
+            point: "Finds u + 1/u = 8 and u − 1/u = 2√15 (or expands u^2 = 31 + 8√15)",
             keywords: ["= 8", "31 + 8"],
           },
           {
-            point: "Applies (u + 1/u)(u − 1/u) = 8 * 2*sqrt(15) (or subtracts (31 + 8*sqrt(15)) − (31 − 8*sqrt(15)))",
+            point: "Applies (u + 1/u)(u − 1/u) = 8 × 2√15 (or subtracts (31 + 8√15) − (31 − 8√15))",
             keywords: ["2*sqrt(15)", "2 sqrt(15)", "31 - 8"],
           },
           {
-            point: "Concludes exact simplified value 16*sqrt(15)",
+            point: "Concludes exact simplified value 16√15",
             keywords: ["16*sqrt(15)", "16 sqrt(15)", "16√15"],
           },
         ],

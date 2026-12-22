@@ -2,6 +2,7 @@
 // See the format notes at the top of lib/types.ts.
 import { Fragment, type ReactNode } from "react";
 import { findMathClose, toMathML } from "@/lib/mathml";
+import { splitScripts, svgScripts, type Piece } from "@/lib/scripts";
 
 /**
  * Recurring decimals are typed with a combining dot (0.27 with U+0307 after the 7). The app's font has no such mark, so
@@ -32,6 +33,29 @@ function dotted(text: string): ReactNode {
 // Keys are positions within one render call, so re-rendering the same text keeps
 // the same DOM (no remounts: text selection and aria-live regions survive).
 
+/** Ordinary words, with E_k and 10^(−3) set as small lowered and raised letters (lib/scripts.ts). */
+function words(text: string, code = false, joined = false): ReactNode {
+  const pieces = splitScripts(text, code, joined);
+  return pieces.length === 1 ? dotted(text) : pieces.map(piece);
+}
+
+function piece(p: Piece, i: number): ReactNode {
+  if (typeof p === "string") return <Fragment key={i}>{dotted(p)}</Fragment>;
+  return p.kind === "sub" ? <sub key={i}>{p.body.map(piece)}</sub> : <sup key={i}>{p.body.map(piece)}</sup>;
+}
+
+/** What stands between two backticks. Maths in it is typeset; the rest keeps its asterisks. */
+function codeText(text: string): ReactNode {
+  if (!text.includes("{{")) return words(text, true);
+  return text.split(/(\{\{[\s\S]+?\}\}(?!\}))/g).map((part, i) =>
+    part.startsWith("{{") && part.endsWith("}}") ? (
+      <span key={i} className="math" dangerouslySetInnerHTML={{ __html: toMathML(part.slice(2, -2)) }} />
+    ) : (
+      <Fragment key={i}>{words(part, true)}</Fragment>
+    ),
+  );
+}
+
 /** Find a closing inline markdown delimiter (`**`, `*`, or `` ` ``), skipping over `{{...}}` math spans. */
 function findDelimClose(s: string, start: number, delim: "**" | "*" | "`"): number {
   let i = start;
@@ -61,11 +85,13 @@ export function renderInline(text: string): ReactNode[] {
   const out: ReactNode[] = [];
   const k = () => out.length;
   let buf = "";
+  let styled = false; // the last piece was bold or italic
   const flush = () => {
     if (buf) {
-      out.push(<Fragment key={k()}>{dotted(buf)}</Fragment>);
+      out.push(<Fragment key={k()}>{words(buf, false, styled)}</Fragment>);
       buf = "";
     }
+    styled = false;
   };
 
   let i = 0;
@@ -92,6 +118,7 @@ export function renderInline(text: string): ReactNode[] {
       if (end > i + 2) {
         flush();
         out.push(<strong key={k()}>{renderInline(s.slice(i + 2, end))}</strong>);
+        styled = true;
         i = end + 2;
         continue;
       }
@@ -100,7 +127,7 @@ export function renderInline(text: string): ReactNode[] {
       const end = findDelimClose(s, i + 1, "`");
       if (end > i + 1) {
         flush();
-        out.push(<code key={k()}>{dotted(s.slice(i + 1, end))}</code>);
+        out.push(<code key={k()}>{codeText(s.slice(i + 1, end))}</code>);
         i = end + 1;
         continue;
       }
@@ -110,6 +137,7 @@ export function renderInline(text: string): ReactNode[] {
       if (end > i + 1) {
         flush();
         out.push(<em key={k()}>{renderInline(s.slice(i + 1, end))}</em>);
+        styled = true;
         i = end + 1;
         continue;
       }
@@ -121,10 +149,10 @@ export function renderInline(text: string): ReactNode[] {
   return out;
 }
 
-/** Cells of one table row. A | inside {{maths}}, as in {{|v|}} or {{P(A | B)}}, is not a cell wall. (splitRowKeepMaths) */
+/** Cells of one table row. A | inside {{maths}}, as in {{|v|}} or {{P(A | B)}}, is not a cell wall, and neither is one inside `code`. (splitRowKeepMaths) */
 function splitRow(l: string): string[] {
   const bars: string[] = [];
-  const kept = l.replace(/\{\{[\s\S]*?\}\}(?!\})/g, (m) => (bars.push(m), `\u0001${bars.length - 1}\u0001`));
+  const kept = l.replace(/\{\{[\s\S]*?\}\}(?!\})|`[^`\n]*`/g, (m) => (bars.push(m), `\u0001${bars.length - 1}\u0001`));
   return kept
     .trim()
     .replace(/^\||\|$/g, "")
@@ -219,7 +247,7 @@ export function RichInline({ text, className }: { text: string; className?: stri
 export function Diagram({ svg, caption }: { svg: string; caption?: string }) {
   return (
     <figure className="diagram">
-      <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: svg }} />
+      <div className="diagram-svg" dangerouslySetInnerHTML={{ __html: svgScripts(svg) }} />
       {caption ? <figcaption>{renderInline(caption)}</figcaption> : null}
     </figure>
   );
