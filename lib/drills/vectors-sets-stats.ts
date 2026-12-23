@@ -30,11 +30,11 @@ export const drills: Drill[] = [
         const wrongSign = askX ? k * ux + m * vx : k * uy + m * vy;
         const compName = askX ? "horizontal (top)" : "vertical (bottom)";
         return {
-          prompt: `Given column vectors {{u = (${ux}, ${uy})}} and {{v = (${vx}, ${vy})}}, find the **${compName}** component of {{${k}u - ${m}v}}.`,
+          prompt: `Given column vectors {{u = col(${ux}, ${uy})}} and {{v = col(${vx}, ${vy})}}, find the **${compName}** component of {{${k}u - ${m}v}}.`,
           answer: { type: "number", value: ans },
           solution: [
-            `{{${k}u = (${k * ux}, ${k * uy})}} and {{${m}v = (${m * vx}, ${m * vy})}}.`,
-            `Subtracting gives {{(${k * ux - m * vx}, ${k * uy - m * vy})}}, so the ${compName} component is {{${ans}}}.`,
+            `{{${k}u = col(${k * ux}, ${k * uy})}} and {{${m}v = col(${m * vx}, ${m * vy})}}.`,
+            `Subtracting gives {{col(${k * ux - m * vx}, ${k * uy - m * vy})}}, so the ${compName} component is {{${ans}}}.`,
           ],
           hint: `Compute ${num(k)} × (${askX ? num(ux) : num(uy)}) − ${num(m)} × (${askX ? num(vx) : num(vy)}), watching negative signs.`,
           traps:
@@ -54,7 +54,7 @@ export const drills: Drill[] = [
         const mag = c0 * scale;
         const sumTrap = Math.abs(x) + Math.abs(y);
         return {
-          prompt: `Calculate the exact magnitude {{|v|}} of the column vector {{v = (${x}, ${y})}}.`,
+          prompt: `Calculate the exact magnitude {{|v|}} of the column vector {{v = col(${x}, ${y})}}.`,
           answer: { type: "number", value: mag },
           solution: [
             `Use Pythagoras' theorem: {{|v| = sqrt((${x})^2 + (${y})^2)}}.`,

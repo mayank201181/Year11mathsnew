@@ -11,7 +11,7 @@ scene('nonlinear', S => {
   d.who('ananya'); d.who('dr_tan'); d.who('surd'); d.who('grad');
 
   /* 1. Always Substitution + GPS/Radar context */
-  const cSub = ym11Card(d.fg, '**Linear + Non-linear (x², xy, y²):**\nElimination fails — **ALWAYS use substitution!** (5-mark Grade 8–9)\n**Real world:** GPS radar finds where flight path **y = mx + c** enters and exits circular zone **x² + y² = r²**!', {
+  const cSub = ym11Card(d.fg, '**Linear + Non-linear (x², xy, y²):**\nElimination fails — **ALWAYS use substitution!** (5-mark Grade 8–9)\n**Real world:** Air-traffic radar finds where flight path **y = mx + c** enters and exits circular zone **x² + y² = r²**!', {
     w: 710, size: 26, stroke: YM11.sky, boldFill: '#FFE45C', tab: 'GRADE 8–9 STAPLE', tabCol: '#0284C7',
   });
 

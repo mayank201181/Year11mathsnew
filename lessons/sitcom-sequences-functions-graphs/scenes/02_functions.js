@@ -103,11 +103,11 @@ scene('functions', S => {
   const invLbl = T(axG, 48, 34, 'y = f⁻¹(x)', { size: 22, weight: 800, anchor: 'end', fill: '#F06A8A' });
 
   // Sample point reflection (a, b) -> (b, a): dx=52, dy=118 => (-203, 17) to (-137, 83)
-  const refLine = E('line', { x1: -203, y1: 17, x2: -137, y2: 83, stroke: '#56D69B', 'stroke-width': 2.5, 'stroke-dasharray': '5 4' }, axG);
-  const ptA = E('circle', { cx: -203, cy: 17, r: 7, fill: '#38BDF8', stroke: '#FFFFFF', 'stroke-width': 2 }, axG);
-  const ptB = E('circle', { cx: -137, cy: 83, r: 7, fill: '#F06A8A', stroke: '#FFFFFF', 'stroke-width': 2 }, axG);
-  const lblA = T(axG, -214, 12, '(a, b)', { size: 19, weight: 800, anchor: 'end', fill: '#38BDF8' });
-  const lblB = T(axG, -126, 95, '(b, a)', { size: 19, weight: 800, anchor: 'start', fill: '#F06A8A' });
+  const refLine = E('line', { x1: -187.5, y1: 30, x2: -150, y2: 67.5, stroke: '#56D69B', 'stroke-width': 2.5, 'stroke-dasharray': '5 4' }, axG);
+  const ptA = E('circle', { cx: -187.5, cy: 30, r: 7, fill: '#38BDF8', stroke: '#FFFFFF', 'stroke-width': 2 }, axG);
+  const ptB = E('circle', { cx: -150, cy: 67.5, r: 7, fill: '#F06A8A', stroke: '#FFFFFF', 'stroke-width': 2 }, axG);
+  const lblA = T(axG, -199, 26, '(a, b)', { size: 19, weight: 800, anchor: 'end', fill: '#38BDF8' });
+  const lblB = T(axG, -139, 82, '(b, a)', { size: 19, weight: 800, anchor: 'start', fill: '#F06A8A' });
 
   // Right-side summary notes inside mirPanel
   const mirNotes = G(mirPanel);

@@ -74,13 +74,13 @@ scene('bounds', S => {
   T(tbl, 0, 192, 'Opposite Bounds for Minus & Divide!', { size: 23, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   /* Jet Turbine Tolerance */
-  const cJet = ym11Card(d.fg, '**Aerospace tolerance:** blade **65.00 ± 0.02 mm**\nError interval: **64.98 mm ≤ L < 65.02 mm**\nGuarantees **UB(blade)** never touches **LB(casing)**!', {
+  const cJet = ym11Card(d.fg, '**Aerospace tolerance:** blade **65.00 ± 0.02 mm**\nAllowed sizes: **64.98 mm ≤ L ≤ 65.02 mm**\nGuarantees **UB(blade)** never touches **LB(casing)**!', {
     w: 690, size: 28, stroke: YM11.teal, boldFill: '#56D69B', tab: 'REAL WORLD', tabCol: '#0F766E',
   });
 
   /* Worked example: w = p / q + suitable accuracy */
   const workSteps = ym11Steps(d.fg, 'WORKED EXAMPLE:  w = p ÷ q  (p = 84.6, q = 12.4)', [
-    ['1. BOUNDS', '**84.55 ≤ p < 84.65**, **12.35 ≤ q < 12.45** (M1)'],
+    ['1. BOUNDS', '**84.55 ≤ p < 84.65**, **12.35 ≤ q < 12.45** (B1)'],
     ['2. UB(w)', '84.65 ÷ 12.35 = **6.85425…**'],
     ['3. LB(w)', '84.55 ÷ 12.45 = **6.79116…**'],
     ['4. COMPARE', '2 s.f.: 6.9 vs 6.8 (no) · **1 s.f.: both → 7**'],

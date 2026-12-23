@@ -24,8 +24,8 @@ scene('recap', S => {
     ['t2', 'TRAP 2', '✗  −5² = −25   ·   (2x − 3)² = 4x² + 9\n✓  **(−5)² = +25**  ·  **(2x − 3)² = 4x² − 12x + 9**'],
     ['t3', 'TRAP 3', '✗  Leave RHS = 1 unmultiplied   ·   −3(x − 4) = −3x − 12\n✓  **Multiply EVERY term by LCM**, **−3x + 12**, reject **÷ 0**!'],
     ['t4', 'TRAP 4', '✗  Plug back into circle   ·   unsorted pile of x and y\n✓  **Sub into LINEAR equation** & pair **(x₁, y₁)**, **(x₂, y₂)**!'],
-    ['t5', 'TRAP 5', '✗  −3 > x > 5   ·   x < −2 and x > 5   ·   forget sign flip\n✓  **x < −3 or x > 5**  ·  **× (−1) FLIPS < and >**!'],
-    ['t6', 'TRAP 6', '✗  x² > 9 ⇒ x > ±3   ·   solid line for y < 2x + 1\n✓  **Sketch parabola: x < −3 or x > 3**  ·  **dashed** for **<, >**!'],
+    ['t5', 'TRAP 5', '✗  −3 > x > 5   ·   x < −3 and x > 5   ·   forget sign flip\n✓  **x < −3 or x > 5**  ·  **× (−1) FLIPS < and >**!'],
+    ['t6', 'TRAP 6', '✗  x² > 9 ⇒ x > ±3   ·   solid line for y < 2x + 1\n✓  **Sketch parabola: x < −3 or x > 3**  ·  **dashed** for **<, >** (good style, not insisted on in 4MA1)!'],
   ].map(([id, tab, text]) => [id, ym11Card(d.fg, text, {
     w: 700, size: 26, tab, tabCol: '#C62828', stroke: YM11.gold, boldFill: '#56D69B',
   })]);

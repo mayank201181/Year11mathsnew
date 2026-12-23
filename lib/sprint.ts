@@ -467,7 +467,7 @@ function stats(rng: Rng): SprintItem {
     [9, 12, 15],
   ] as const);
   return itemWithSpec({
-    prompt: `Magnitude of vector {{(${vx}, ${vy})}}`,
+    prompt: `Magnitude of vector {{col(${vx}, ${vy})}}`,
     answer: mag,
     allowFraction: false,
     fact: `{{sqrt((${vx})^2 + (${vy})^2) = sqrt(${vx * vx + vy * vy}) = ${mag}}}`,

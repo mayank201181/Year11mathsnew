@@ -142,7 +142,7 @@ scene('tangents', S => {
   /* SHOWPIECE 2: Tangent-Secant Worked Example (PT = 6, PA = 4 -> PB = 9 -> AB = 5 cm) */
   const tsB = ep6Board(d.fg, 740, 495, 'TANGENT-SECANT WORKED EXAMPLE:  FIND CHORD AB', { stroke: YM11.gold, tab: 'PT² = PA × PB', tabCol: '#B45309' });
   // Place circle cleanly left so B has 35+ px clearance from the right step column
-  const sOx = -124, sOy = -34, sR = 88, sPx = -322, sPy = 62;
+  const sOx = -149, sOy = -16, sR = 88, sPx = -322, sPy = 62;
   const baseAng = Math.atan2(sOy - sPy, sOx - sPx); // angle from P to O (~ -24.5 deg)
   const dOP = Math.hypot(sOx - sPx, sOy - sPy);
   const alphaT = Math.asin(sR / dOP); // angle between PO and PT

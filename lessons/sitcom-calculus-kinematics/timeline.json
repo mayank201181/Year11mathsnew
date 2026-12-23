@@ -94,7 +94,7 @@
      "id": "esi",
      "start": 95.988,
      "end": 104.713,
-     "cap": "**Gradient:** Golden Rule on 4MA1: **E–S–I Before dy/dx**! **E**xpand brackets, **S**plit single-denominator fractions, and write roots or reciprocals in **I**ndex form **axⁿ** first!",
+     "cap": "**Gradient:** Golden Rule on 4MA1: **E–S–I Before dy/dx**! **E**xpand brackets, **S**plit single-denominator fractions, and write reciprocals (extension: roots) in **I**ndex form **axⁿ** first!",
      "who": "grad"
     },
     {
@@ -160,7 +160,7 @@
      "id": "whyperp",
      "start": 199.241,
      "end": 207.647,
-     "cap": "**Gradient:** Why **m_T × m_N = −1**? Rotating a gradient triangle — run **1**, rise **m_T** — by **90°** gives fall **−1** over run **m_T**, slope **−1/m_T**.",
+     "cap": "**Gradient:** Why **m_T × m_N = −1**? Rotating a gradient triangle — run **1**, rise **m_T** — by **90°** gives rise **−1** over run **m_T**, slope **−1/m_T**.",
      "who": "grad"
     },
     {
@@ -199,61 +199,61 @@
    "short": "Stationary pts",
    "card": true,
    "start": 260.413,
-   "end": 346.579,
+   "end": 348.03,
    "lines": [
     {
      "id": "def",
      "start": 262.213,
-     "end": 270.427,
-     "cap": "**Gradient:** Watch my tangent beam ride this cubic! A **stationary point** — or **turning point** — is where the tangent lies flat, so **dy/dx = 0**!",
+     "end": 270.96,
+     "cap": "**Gradient:** Watch my tangent beam ride this cubic! A **stationary point** — such as a **turning point** — is where the tangent lies flat, so **dy/dx = 0**!",
      "who": "grad"
     },
     {
      "id": "mark",
-     "start": 270.727,
-     "end": 278.94,
-     "cap": "**Dr Tan:** Always write **At a stationary point, dy/dx = 0** before solving — that single statement secures your first method mark!",
+     "start": 271.26,
+     "end": 279.9,
+     "cap": "**Dr Tan:** Always write **At a stationary point, dy/dx = 0** before solving — after the mark for differentiating, this step earns the next one!",
      "who": "dr_tan"
     },
     {
      "id": "cub1",
-     "start": 279.24,
-     "end": 293.341,
+     "start": 280.2,
+     "end": 294.301,
      "cap": "**Ananya:** Example: **y = x³ − 6x² + 9x + 2**. Set **dy/dx = 3x² − 12x + 9 = 0**. Factorise **3(x − 1)(x − 3) = 0**, so **x = 1** or **x = 3**!",
      "who": "ananya"
     },
     {
      "id": "cub2",
-     "start": 293.641,
-     "end": 300.703,
+     "start": 294.601,
+     "end": 301.663,
      "cap": "**Gradient:** Plug into ORIGINAL **y** — plugging into **dy/dx** just gives **0**! At **x = 1**, **y = 6 → (1, 6)**; at **x = 3**, **y = 2 → (3, 2)**!",
      "who": "grad"
     },
     {
      "id": "sign",
-     "start": 301.003,
-     "end": 311.371,
-     "cap": "**Dr Tan:** Edexcel awards a mark for **nature**! Gradient sign test: **local maximum** goes **+ → 0 → −** (up, flat, down); **local minimum** goes **− → 0 → +** (down, flat, up).",
+     "start": 301.963,
+     "end": 312.822,
+     "cap": "**Dr Tan:** Max or min? The graph's **shape** is reason enough! Gradient sign test: **local maximum** goes **+ → 0 → −** (up, flat, down); **local minimum** goes **− → 0 → +** (down, flat, up).",
      "who": "dr_tan"
     },
     {
      "id": "secdef",
-     "start": 311.671,
-     "end": 319.457,
+     "start": 313.122,
+     "end": 320.908,
      "cap": "**Gradient:** Or differentiate again for the **second derivative**, **d²y/dx²** — how fast gradient changes! Over a peak, gradient drops, so **d²y/dx² < 0** proves **MAXIMUM**!",
      "who": "grad"
     },
     {
      "id": "secwork",
-     "start": 319.757,
-     "end": 330.68,
+     "start": 321.208,
+     "end": 332.131,
      "cap": "**Bound:** Negative is NOT minimum! **d²y/dx² < 0** = **Sad ∩ (Max)**; **d²y/dx² > 0** = **Smiley ∪ (Min)**. Here **6x − 12**: at **1**, **−6 < 0** (max); at **3**, **+6 > 0** (min)!",
      "who": "bound"
     },
     {
      "id": "coaster",
-     "start": 330.98,
-     "end": 345.679,
+     "start": 332.431,
+     "end": 347.13,
      "cap": "**Surd:** Rollercoaster engineers locate crests and troughs with **dy/dx = 0** and tune curvature via **d²y/dx²**! And on **y = x³** at **(0, 0)**, slope stays **+ → 0 → +** — neither max nor min!",
      "who": "surd"
     }
@@ -264,63 +264,63 @@
    "title": "Calculus optimisation (\"Show that\")",
    "short": "Optimisation",
    "card": true,
-   "start": 346.579,
-   "end": 451.389,
+   "start": 348.03,
+   "end": 452.542,
    "lines": [
     {
      "id": "def",
-     "start": 348.379,
-     "end": 361.883,
+     "start": 349.83,
+     "end": 363.334,
      "cap": "**Dr Tan:** **Optimisation** uses calculus to maximise or minimise a real quantity under a constraint. Take **40 m** of fencing against a brick wall: two widths **x** and length **40 − 2x**.",
      "who": "dr_tan"
     },
     {
      "id": "fence",
-     "start": 362.183,
-     "end": 374.108,
+     "start": 363.634,
+     "end": 375.559,
      "cap": "**Ananya:** Area **A = x(40 − 2x) = 40x − 2x²**. Set **dA/dx = 40 − 4x = 0**, giving **x = 10 m** — and maximum area **10 × 20 = 200 m²**!",
      "who": "ananya"
     },
     {
      "id": "recipe",
-     "start": 374.408,
-     "end": 384.563,
+     "start": 375.859,
+     "end": 386.014,
      "cap": "**Gradient:** Four-step recipe: **1.** Eliminate the second variable; **2.** Differentiate; **3.** Solve derivative **= 0** (reject **x ≤ 0**); **4.** Answer **x** OR max **V**, and justify!",
      "who": "grad"
     },
     {
      "id": "tank1",
-     "start": 384.863,
-     "end": 399.753,
+     "start": 386.314,
+     "end": 401.204,
      "cap": "**Dr Tan:** Exam \"Show that\": open-topped cuboid tank, square base **x** cm, height **h** cm, surface area **108 cm²**. Show **V = 27x − (1/4)x³** and find maximum volume.",
      "who": "dr_tan"
     },
     {
      "id": "tank2",
-     "start": 400.053,
-     "end": 413.003,
+     "start": 401.504,
+     "end": 414.454,
      "cap": "**Ananya:** Open top means **1** base plus **4** walls: **x² + 4xh = 108**, so **h = (108 − x²)/(4x)**. Show EVERY step — Edexcel withholds marks if algebra is skipped!",
      "who": "ananya"
     },
     {
      "id": "tank3",
-     "start": 413.303,
-     "end": 425.292,
+     "start": 414.754,
+     "end": 426.743,
      "cap": "**Surd:** Sub into **V = x²h**: **V = x(108 − x²)/4 = 27x − (1/4)x³** — shown! **dV/dx = 27 − (3/4)x² = 0 → x² = 36**, so **x = 6 cm** since **x > 0**!",
      "who": "surd"
     },
     {
      "id": "tank4",
-     "start": 425.592,
-     "end": 437.411,
+     "start": 427.043,
+     "end": 438.862,
      "cap": "**Bound:** Don't stop at **x = 6**! Max volume is **V = 27(6) − (1/4)(216) = 162 − 54 = 108 cm³**. And **d²V/dx² = −(3/2)x = −9 < 0** proves maximum!",
      "who": "bound"
     },
     {
      "id": "realopt",
-     "start": 437.711,
-     "end": 450.489,
-     "cap": "**Gradient:** Packaging engineers solve **dA/dr = 0** to minimise metal on a **330 ml** drinks can; economists maximise profit at **dP/dx = 0** with **d²P/dx² < 0**!",
+     "start": 439.162,
+     "end": 451.642,
+     "cap": "**Gradient:** Solving **dA/dr = 0** finds the **330 ml** cylinder that uses least metal; economists maximise profit at **dP/dx = 0** with **d²P/dx² < 0**!",
      "who": "grad"
     }
    ]
@@ -330,70 +330,70 @@
    "title": "Kinematics: s → v → a & reversals",
    "short": "Kinematics",
    "card": true,
-   "start": 451.389,
-   "end": 564.863,
+   "start": 452.542,
+   "end": 566.208,
    "lines": [
     {
      "id": "ladder",
-     "start": 453.189,
-     "end": 466.416,
+     "start": 454.342,
+     "end": 467.569,
      "cap": "**Gradient:** Step down my **S → V → A escalator**! Differentiating with respect to **t** takes **displacement s(t)** (m) → **velocity v = ds/dt** (m/s) → **acceleration a = dv/dt** (m/s²)!",
      "who": "grad"
     },
     {
      "id": "suvat",
-     "start": 466.716,
-     "end": 478.663,
+     "start": 467.869,
+     "end": 479.816,
      "cap": "**Dr Tan:** Never use **SUVAT** unless acceleration **a** is constant! On **s = t³ − 6t² + 9t**, **a = 6t − 12** varies with **t** — you MUST differentiate!",
      "who": "dr_tan"
     },
     {
      "id": "vocab",
-     "start": 478.963,
-     "end": 490.504,
+     "start": 480.116,
+     "end": 491.657,
      "cap": "**Bound:** Edexcel code: **Initially** means **t = 0**; **at O** means **s = 0**; **instantaneous rest** or **changes direction** ALWAYS means **v = 0** — NOT **s = 0** and NOT **a = 0**!",
      "who": "bound"
     },
     {
      "id": "maxv",
-     "start": 490.804,
-     "end": 504.799,
+     "start": 491.957,
+     "end": 505.952,
      "cap": "**Ananya:** **Speed** is **|v|** (always non-negative!). Negative **v** moves backwards, negative **a** means velocity is decreasing, max displacement is at **v = 0**, max velocity at **a = 0**!",
      "who": "ananya"
     },
     {
      "id": "turn1",
-     "start": 505.099,
-     "end": 513.376,
+     "start": 506.252,
+     "end": 514.529,
      "cap": "**Gradient:** Watch the **Reversal Trap** on **s = 8t − t²** m (**0 ≤ t ≤ 6**)! Velocity **v = 8 − 2t = 0** hits instantaneous rest at **t = 4 s**!",
      "who": "grad"
     },
     {
      "id": "turn2",
-     "start": 513.676,
-     "end": 525.004,
+     "start": 514.829,
+     "end": 526.157,
      "cap": "**Ananya:** Forward from **s(0) = 0** to **s(4) = 16 m** (**16 m**), then reverse back to **s(6) = 12 m** (**4 m**). **Net displacement = 12 m**, **total distance = 16 + 4 = 20 m**!",
      "who": "ananya"
     },
     {
      "id": "ex1",
-     "start": 525.304,
-     "end": 543.48,
+     "start": 526.457,
+     "end": 544.633,
      "cap": "**Dr Tan:** Example: **s = t³ − 9t² + 24t** m. **v = 3(t − 2)(t − 4) = 0** gives rest at **2 s** and **4 s**. **a = 6t − 18** gives **−6 m/s²** and **6 m/s²**.",
      "who": "dr_tan"
     },
     {
      "id": "ex2",
-     "start": 543.78,
-     "end": 554.468,
+     "start": 544.933,
+     "end": 555.621,
      "cap": "**Surd:** Total distance in **0 ≤ t ≤ 5**? **s(0) = 0**, **s(2) = 20**, **s(4) = 16**, **s(5) = 20**. Add legs: **|20 − 0| + |16 − 20| + |20 − 16| = 20 + 4 + 4 = 28 m**!",
      "who": "surd"
     },
     {
      "id": "rocket",
-     "start": 554.768,
-     "end": 563.963,
-     "cap": "**Gradient:** Rocket radar tracks position **s(t)** while flight computers differentiate for velocity **ds/dt** and peak g-force deceleration **dv/dt**!",
+     "start": 555.921,
+     "end": 565.308,
+     "cap": "**Gradient:** Rocket radar tracks position **s(t)** while ground computers differentiate for velocity **ds/dt** and peak g-force deceleration **dv/dt**!",
      "who": "grad"
     }
    ]
@@ -403,62 +403,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 564.863,
-   "end": 651.412,
+   "start": 566.208,
+   "end": 652.757,
    "lines": [
     {
      "id": "intro",
-     "start": 566.663,
-     "end": 573.425,
+     "start": 568.008,
+     "end": 574.77,
      "cap": "**Dr Tan:** Final bell in Room M9 — three memory hooks and six Edexcel 4MA1 calculus traps.",
      "who": "dr_tan"
     },
     {
      "id": "hooks",
-     "start": 573.725,
-     "end": 587.229,
+     "start": 575.07,
+     "end": 588.574,
      "cap": "**Ananya:** **1.** **E–S–I Before dy/dx** (Expand, Split, Index). **2.** **Negative d²y/dx² = Sad ∩ (Max); Positive = Smiley ∪ (Min)**. **3.** **S → V → A: Differentiate Down**!",
      "who": "ananya"
     },
     {
      "id": "t1",
-     "start": 587.529,
-     "end": 600.223,
+     "start": 588.874,
+     "end": 601.568,
      "cap": "**Gradient:** Trap 1: differentiating top and bottom separately, or adding 1 to a negative index! Switch **y =** to **dy/dx =**, drop constants to **0**, and **d/dx(4x⁻²) = −8x⁻³**!",
      "who": "grad"
     },
     {
      "id": "t2",
-     "start": 600.523,
-     "end": 610.827,
+     "start": 601.868,
+     "end": 612.172,
      "cap": "**Bound:** Trap 2: leaving algebra **2x − 6** inside **y − y₁ = m(x − x₁)**! Plug **x₁** into **dy/dx** for constant **m_T** — flip to **−1/m_T** for a normal!",
      "who": "bound"
     },
     {
      "id": "t3",
-     "start": 611.127,
-     "end": 621.644,
+     "start": 612.472,
+     "end": 622.989,
      "cap": "**Dr Tan:** Trap 3: skipping **At a stationary point, dy/dx = 0**, or plugging stationary **x** into **dy/dx** (giving **0**) instead of original **y = f(x)**!",
      "who": "dr_tan"
     },
     {
      "id": "t4",
-     "start": 621.944,
-     "end": 631.459,
+     "start": 623.289,
+     "end": 632.804,
      "cap": "**Surd:** Trap 4: calling **d²y/dx² < 0** a minimum, or skipping the nature test! Negative **d²y/dx²** means gradient falls (**+ → 0 → −**) — a **local maximum**!",
      "who": "surd"
     },
     {
      "id": "t5",
-     "start": 631.759,
-     "end": 639.908,
+     "start": 633.104,
+     "end": 641.253,
      "cap": "**Ananya:** Trap 5: skipping algebra in \"Show that V = …\" optimisation questions, or stopping at optimal **x** when asked for **maximum volume**!",
      "who": "ananya"
     },
     {
      "id": "t6",
-     "start": 640.208,
-     "end": 650.512,
+     "start": 641.553,
+     "end": 651.857,
      "cap": "**Gradient:** Trap 6: setting **s = 0** for rest (use **v = 0**!), using **SUVAT** when **a** varies, skipping **v = 0** turns in total distance, or giving negative speed or distance!",
      "who": "grad"
     }
@@ -469,109 +469,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 651.412,
-   "end": 789.885,
+   "start": 652.757,
+   "end": 791.23,
    "lines": [
     {
      "id": "intro",
-     "start": 653.212,
-     "end": 660.359,
+     "start": 654.557,
+     "end": 661.704,
      "cap": "**Ananya:** Five rapid-fire IGCSE calculus questions! Say each answer out loud before the timer finishes.",
      "who": "ananya"
     },
     {
      "id": "q1",
-     "start": 660.659,
-     "end": 666.269,
+     "start": 662.004,
+     "end": 667.614,
      "cap": "**Gradient:** Given **y = (x⁴ − 6)/x²**, find **dy/dx** in terms of **x**.",
      "who": "grad"
     },
     {
      "id": "a1",
-     "start": 670.569,
-     "end": 677.353,
+     "start": 671.914,
+     "end": 678.698,
      "cap": "**Ananya:** **2x + 12/x³**! Split to **y = x² − 6x⁻²**, then differentiate to **2x + 12x⁻³**!",
      "who": "ananya"
     },
     {
      "id": "q2",
-     "start": 677.653,
-     "end": 683.84,
+     "start": 678.998,
+     "end": 685.185,
      "cap": "**Dr Tan:** Find the equation of the tangent to **y = x² − 4x + 7** at **x = 3**.",
      "who": "dr_tan"
     },
     {
      "id": "a2",
-     "start": 688.14,
-     "end": 696.993,
+     "start": 689.485,
+     "end": 698.338,
      "cap": "**Dr Tan:** **y = 2x − 2**! At **x = 3**, **y = 4** and **m_T = 2(3) − 4 = 2**, so **y − 4 = 2(x − 3)**.",
      "who": "dr_tan"
     },
     {
      "id": "q3",
-     "start": 697.293,
-     "end": 706.787,
+     "start": 698.638,
+     "end": 708.132,
      "cap": "**Bound:** At **x = 1**, **dy/dx = 0** and **d²y/dx² = 6x − 12**. Maximum or minimum, and why?",
      "who": "bound"
     },
     {
      "id": "a3",
-     "start": 711.087,
-     "end": 716.719,
+     "start": 712.432,
+     "end": 718.064,
      "cap": "**Bound:** **Local maximum**! At **x = 1**, **d²y/dx² = −6 < 0** — sad face **∩**, peak!",
      "who": "bound"
     },
     {
      "id": "q4",
-     "start": 717.019,
-     "end": 723.867,
+     "start": 718.364,
+     "end": 725.212,
      "cap": "**Surd:** Volume **V = 48x − x³** (**x > 0**). Find the **maximum value of V**.",
      "who": "surd"
     },
     {
      "id": "a4",
-     "start": 728.167,
-     "end": 737.447,
+     "start": 729.512,
+     "end": 738.792,
      "cap": "**Ananya:** **128**! **dV/dx = 48 − 3x² = 0 → x = 4**, so **V = 48(4) − 4³ = 192 − 64 = 128**!",
      "who": "ananya"
     },
     {
      "id": "q5",
-     "start": 737.747,
-     "end": 747.048,
+     "start": 739.092,
+     "end": 748.393,
      "cap": "**Gradient:** Displacement **s = 12t − t³** m (**t ≥ 0**). Find **total distance** from **t = 0** to **3 s**.",
      "who": "grad"
     },
     {
      "id": "a5",
-     "start": 751.348,
-     "end": 760.82,
+     "start": 752.693,
+     "end": 762.165,
      "cap": "**Gradient:** **23 m**! **v = 12 − 3t² = 0 → t = 2 s**. **s(0) = 0**, **s(2) = 16**, **s(3) = 9** → **16 + 7 = 23 m**!",
      "who": "grad"
     },
     {
      "id": "outro",
-     "start": 761.12,
-     "end": 766.987,
+     "start": 762.465,
+     "end": 768.332,
      "cap": "**Ananya:** How many did you nail? Head to **Practise** now for skill drills and IGCSE exam questions!",
      "who": "ananya"
     },
     {
      "id": "sting1",
-     "start": 767.287,
-     "end": 778.593,
+     "start": 768.632,
+     "end": 779.938,
      "cap": "**Ananya:** Peace offering, Gradient — **(x³ − 4)/x²** split into index form, **v = 0** checked before distance, and SUVAT locked in the constant-acceleration drawer.",
      "who": "ananya"
     },
     {
      "id": "sting2",
-     "start": 778.893,
-     "end": 788.685,
+     "start": 780.238,
+     "end": 790.03,
      "cap": "**Gradient:** My pulse is soaring! Wait — if **d²y/dx² > 0**, is my joy at a minimum? Forget that — keep my gradient strictly positive forever — **Q.E.D.!**",
      "who": "grad"
     }
    ]
   }
  ],
- "total": 789.885
+ "total": 791.23
 }

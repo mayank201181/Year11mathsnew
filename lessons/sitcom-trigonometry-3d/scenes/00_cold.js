@@ -14,7 +14,7 @@ scene('cold', S => {
   const loc = ep7Pill(d.fg, 'Room M9 · Edexcel 4MA1 Higher · Singapore', { size: 24, stroke: YM11.sky });
   const badCalc = ep7Eq(d.fg, 'sin⁻¹(0.8243…)  =  55.5°', {
     w: 560, size: 42, color: '#FCA5A5', stroke: '#EF4444',
-    sub: 'Calculator only ever gives the acute angle!', tab: 'EXHIBIT A', tabCol: '#DC2626',
+    sub: 'sin⁻¹ only ever gives the acute angle!', tab: 'EXHIBIT A', tabCol: '#DC2626',
   });
   const boundCard = ym11Card(d.fg, '**Paper states: angle PRQ is OBTUSE (> 90°)**\n✗ Wrote **55.5°** (acute!)  ·  ✓ Need **180° − 55.5° = 124.5°**', {
     w: 640, size: 28, stroke: YM11.rose, boldFill: '#FFE45C', tab: 'OBJECTION', tabCol: '#BE123C',

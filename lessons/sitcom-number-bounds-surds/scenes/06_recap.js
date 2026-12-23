@@ -17,7 +17,7 @@ scene('recap', S => {
   });
 
   const TRAPS = [
-    ['t1', 'TRAP 1', '✗  4.65 ≤ x ≤ 4.75   or   UB = 4.749\n✓  **4.65 ≤ x < 4.75**  (strict < on UB; list bounds for M1!)'],
+    ['t1', 'TRAP 1', '✗  4.65 ≤ x ≤ 4.75   or   UB = 4.749\n✓  **4.65 ≤ x < 4.75**  (strict < on UB; list bounds for the B mark!)'],
     ['t2', 'TRAP 2', '✗  Calculator button on “Prove algebraically”\n✓  **Write 10x, 1000x, and subtract**  (or 0 marks!)'],
     ['t3', 'TRAP 3', '✗  24 × 10⁵   or   0.4 × 10⁻³\n✓  **2.4 × 10⁶**  ·  **4 × 10⁻⁴**   (always 1 ≤ A < 10!)'],
     ['t4', 'TRAP 4', '✗  (16x⁸)^(1/2) = 16x⁴   ·   (2³)^(2x−1) = 2^(6x−1)   ·   8^(−2/3) = −4\n✓  **4x⁴**  ·  **2^(6x − 3)**  ·  **1/4**'],

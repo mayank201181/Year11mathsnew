@@ -78,7 +78,7 @@ scene('series', S => {
   /* SHOWPIECE 2: Quadratic Sequence Second-Difference Cascade */
   const qPanel = G(d.fg);
   E('rect', { x: -375, y: -235, width: 750, height: 470, rx: 22, fill: 'rgba(13,21,40,0.96)', stroke: YM11.sky, 'stroke-width': 4 }, qPanel);
-  T(qPanel, 0, -192, 'QUADRATIC SEQUENCE:  uₙ = an² + bn + c', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(qPanel, 0, -192, 'EXTENSION: QUADRATIC SEQUENCE  uₙ = an² + bn + c', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const xs = [-240, -120, 0, 120, 240];
   const orig = ['5', '12', '23', '38', '57'];

@@ -65,7 +65,7 @@ CHAPTERS = [
         "short": "Series & APs",
         "lines": [
             {"id": "gauss", "who": "dr_tan",
-             "cap": "**Dr Tan:** Young Gauss summed **1 to 100** forwards and backwards. Every pair adds to **101**; **100** pairs make **10,100**, so half is **5,050**!",
+             "cap": "**Dr Tan:** Legend says young Gauss summed **1 to 100** forwards and backwards. Every pair adds to **101**; **100** pairs make **10,100**, so half is **5,050**!",
              "say": "Young Gauss summed one to one hundred forwards and backwards. Every pair adds to one hundred and one; one hundred pairs make ten thousand one hundred, so half is five thousand and fifty!"},
             {"id": "stair", "who": "surd",
              "cap": "**Surd:** Stack a reversed copy onto any **arithmetic series** (sum of an AP) for an **n × (a + l)** rectangle! Halving gives **Sₙ = (n/2)(a + l) = (n/2)(2a + (n − 1)d)**.",
@@ -167,7 +167,7 @@ CHAPTERS = [
         "short": "Curve families",
         "lines": [
             {"id": "asymp", "who": "dr_tan",
-             "cap": "**Dr Tan:** Four curves and their **asymptotes** — lines approached without touching: **cubic** S-waves, **k/x** hyperbolas, **k/x²** volcanoes, and **exponential a · bˣ** growth or decay.",
+             "cap": "**Dr Tan:** Four curves and their **asymptotes** — lines approached without touching: **cubic** S-waves (no asymptotes), **k/x** hyperbolas, **k/x²** volcanoes, and **exponential a · bˣ** growth or decay.",
              "say": "Four curves and their asymptotes, lines approached without touching: cubic S waves, K over X hyperbolas, K over X squared volcanoes, and exponential eh times B to the X."},
             {"id": "cubicnote", "who": "grad",
              "cap": "**Gradient:** Positive cubics rise left to right with up to 3 roots and 2 turning points. A repeated factor **(x + 2)(x − 1)²** **bounces** at **x = 1**. Draw smooth curves — NEVER ruler lines!",
@@ -281,8 +281,8 @@ CHAPTERS = [
              "cap": "**Surd:** **y = 3x + 4**! Add **3x + 4** to both sides of **x³ − 8x − 3 = 0** to get **x³ − 5x + 1 = 3x + 4**!",
              "say": "Y equals three X plus four! Add three X plus four to both sides to match X cubed minus five X plus one!"},
             {"id": "q5", "who": "bound",
-             "cap": "**Bound:** **P(−3, 8)** lies on **y = f(x)** — find its image on **y = 2f(x − 5) + 1**, and the maximum of **y = 3 sin(2x)**.",
-             "say": "Question five: minus three comma eight lies on F of X. Find its image on two F of X minus five, plus one, and the maximum of three sine two X.", "pause": 4.0},
+             "cap": "**Bound:** **P(−3, 8)** lies on **y = f(x)** — find its image on **y = 2f(x − 5) + 1**, and the first maximum (x > 0) of **y = 3 sin(2x)**.",
+             "say": "Question five: minus three comma eight lies on F of X. Find its image on two F of X minus five, plus one, and the first maximum of three sine two X.", "pause": 4.0},
             {"id": "a5", "who": "ananya",
              "cap": "**Ananya:** **(2, 17)** and **(45°, 3)**! **x − 5 = −3 → x = 2**, **2(8) + 1 = 17**; and for **3 sin(2x)**, halve **90°** and triple **1**!",
              "say": "Two comma seventeen, and forty five degrees comma three! X minus five equals minus three gives two, two times eight plus one is seventeen; divide ninety degrees by two and triple one!"},

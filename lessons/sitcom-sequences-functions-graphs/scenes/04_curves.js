@@ -49,11 +49,11 @@ scene('curves', S => {
   // 4. Exponential a * b^x (x-axis at y=50 is horizontal asymptote y=0; crosses (0, a) above axis)
   const bExp = makeBox(180, 114, 'Exponential:  y = a · bˣ  (b > 1)', '#F5B731', 50);
   E('line', { x1: -140, y1: 50, x2: 140, y2: 50, stroke: '#EF4444', 'stroke-width': 2.2, 'stroke-dasharray': '5 4' }, bExp);
-  const pExp = E('path', { d: 'M-128,46 Q-24,42 0,24 Q34,-2 88,-34', fill: 'none', stroke: '#F5B731', 'stroke-width': 4.5, 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': '1 1' }, bExp);
+  const pExp = E('path', { d: 'M-128,45.3 C-106.7,43.9 -85.3,42.1 -64,38.9 C-42.7,35.8 -21.3,31.4 0,24 C14.7,18.9 29.3,12.4 44,3.3 C58.7,-5.9 73.3,-17.6 88,-34', fill: 'none', stroke: '#F5B731', 'stroke-width': 4.5, 'stroke-linecap': 'round', pathLength: 1, 'stroke-dasharray': '1 1' }, bExp);
   E('circle', { cx: 0, cy: 24, r: 5.5, fill: '#FFE45C', stroke: '#0D1528', 'stroke-width': 2 }, bExp);
   T(bExp, 12, 34, '(0, a)', { size: 19, weight: 800, fill: '#FFE45C' });
 
-  T(gal, 0, 222, 'Red dashed lines = asymptotes (approached forever, never touched)', { size: 19, weight: 700, anchor: 'middle', fill: '#FDA4AF', font: FB });
+  T(gal, 0, 222, 'Red dashed lines = asymptotes (never touched). A cubic has none!', { size: 19, weight: 700, anchor: 'middle', fill: '#FDA4AF', font: FB });
 
   /* Cubic note card */
   const cCubic = ym11Card(d.fg, '**Cubic  y = ax³ + bx² + cx + d:**\n• **a > 0**: rises bottom-left → top-right (up to 3 roots, 2 turning pts)\n• Repeated factor **(x + 2)(x − 1)²**: **bounces** off x-axis at **x = 1**\n• Always draw a **smooth curve** — NEVER ruler segments!', {
@@ -66,7 +66,7 @@ scene('curves', S => {
   });
 
   /* Exponential worked example card */
-  const expSteps = ym11Steps(d.fg, 'EXPONENTIAL  y = a · bˣ  THROUGH (0, 6) & (3, 48)', [
+  const expSteps = ym11Steps(d.fg, 'EXTENSION:  y = a · bˣ  THROUGH (0, 6) & (3, 48)', [
     ['1. Y-INT', 'At (0, 6):  6 = a · b⁰ = a  →  **a = 6**'],
     ['2. SUB PT 2', 'At (3, 48):  48 = **6 · b³**'],
     ['3. SOLVE b', 'b³ = 48 ÷ 6 = **8**  →  **b = ∛8 = 2**'],

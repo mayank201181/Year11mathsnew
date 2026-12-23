@@ -73,7 +73,7 @@
      "id": "gauss",
      "start": 67.44,
      "end": 78.896,
-     "cap": "**Dr Tan:** Young Gauss summed **1 to 100** forwards and backwards. Every pair adds to **101**; **100** pairs make **10,100**, so half is **5,050**!",
+     "cap": "**Dr Tan:** Legend says young Gauss summed **1 to 100** forwards and backwards. Every pair adds to **101**; **100** pairs make **10,100**, so half is **5,050**!",
      "who": "dr_tan"
     },
     {
@@ -278,7 +278,7 @@
      "id": "asymp",
      "start": 386.716,
      "end": 399.196,
-     "cap": "**Dr Tan:** Four curves and their **asymptotes** — lines approached without touching: **cubic** S-waves, **k/x** hyperbolas, **k/x²** volcanoes, and **exponential a · bˣ** growth or decay.",
+     "cap": "**Dr Tan:** Four curves and their **asymptotes** — lines approached without touching: **cubic** S-waves (no asymptotes), **k/x** hyperbolas, **k/x²** volcanoes, and **exponential a · bˣ** growth or decay.",
      "who": "dr_tan"
     },
     {
@@ -442,7 +442,7 @@
    "short": "?",
    "card": true,
    "start": 626.489,
-   "end": 776.355,
+   "end": 776.654,
    "lines": [
     {
      "id": "intro",
@@ -510,40 +510,40 @@
     {
      "id": "q5",
      "start": 725.091,
-     "end": 734.605,
-     "cap": "**Bound:** **P(−3, 8)** lies on **y = f(x)** — find its image on **y = 2f(x − 5) + 1**, and the maximum of **y = 3 sin(2x)**.",
+     "end": 734.904,
+     "cap": "**Bound:** **P(−3, 8)** lies on **y = f(x)** — find its image on **y = 2f(x − 5) + 1**, and the first maximum (x > 0) of **y = 3 sin(2x)**.",
      "who": "bound"
     },
     {
      "id": "a5",
-     "start": 738.905,
-     "end": 751.087,
+     "start": 739.204,
+     "end": 751.386,
      "cap": "**Ananya:** **(2, 17)** and **(45°, 3)**! **x − 5 = −3 → x = 2**, **2(8) + 1 = 17**; and for **3 sin(2x)**, halve **90°** and triple **1**!",
      "who": "ananya"
     },
     {
      "id": "outro",
-     "start": 751.387,
-     "end": 757.253,
+     "start": 751.686,
+     "end": 757.552,
      "cap": "**Ananya:** How many did you nail? Head to **Practise** now for skill drills and IGCSE exam questions!",
      "who": "ananya"
     },
     {
      "id": "sting1",
-     "start": 757.553,
-     "end": 769.692,
+     "start": 757.852,
+     "end": 769.991,
      "cap": "**Ananya:** Peace offering, Gradient — **(2, 5)** translated cleanly by column vector **(−3, 0)** to **(−1, 5)**, and **f⁻¹(x)** reflected across **y = x**!",
      "who": "ananya"
     },
     {
      "id": "sting2",
-     "start": 769.992,
-     "end": 775.155,
+     "start": 770.291,
+     "end": 775.454,
      "cap": "**Bound:** With **x = 2** safely excluded from the domain?! Zero illegal shifts — **Q.E.D.!**",
      "who": "bound"
     }
    ]
   }
  ],
- "total": 776.355
+ "total": 776.654
 }

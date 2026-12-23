@@ -67,7 +67,7 @@
    "short": "Bounds",
    "card": true,
    "start": 51.24,
-   "end": 175.508,
+   "end": 175.614,
    "lines": [
     {
      "id": "sprint",
@@ -114,21 +114,21 @@
     {
      "id": "work1",
      "start": 124.749,
-     "end": 142.392,
-     "cap": "**Ananya:** Worked example: **p = 84.6**, **q = 12.4** (1 d.p.), **w = p ÷ q**. Write all four bounds first for M1: **84.55 ≤ p < 84.65** and **12.35 ≤ q < 12.45**.",
+     "end": 142.498,
+     "cap": "**Ananya:** Worked example: **p = 84.6**, **q = 12.4** (1 d.p.), **w = p ÷ q**. Write all four bounds first for the B mark: **84.55 ≤ p < 84.65** and **12.35 ≤ q < 12.45**.",
      "who": "ananya"
     },
     {
      "id": "work2",
-     "start": 142.692,
-     "end": 163.812,
+     "start": 142.798,
+     "end": 163.918,
      "cap": "**Dr Tan:** **UB(w) = 84.65 ÷ 12.35 = 6.854…** and **LB(w) = 84.55 ÷ 12.45 = 6.791…**. At **2 s.f.**, **6.9** and **6.8** disagree. At **1 s.f.**, both round to **7**!",
      "who": "dr_tan"
     },
     {
      "id": "suit",
-     "start": 164.112,
-     "end": 174.608,
+     "start": 164.218,
+     "end": 174.714,
      "cap": "**Bound:** For \"to a suitable degree of accuracy\", give the most accurate rounding where both agree and state why: **w = 7 to 1 s.f., as both bounds round to 7**.",
      "who": "bound"
     }
@@ -139,62 +139,62 @@
    "title": "Standard form & recurring proofs",
    "short": "Std form & recur",
    "card": true,
-   "start": 175.508,
-   "end": 294.356,
+   "start": 175.614,
+   "end": 295.145,
    "lines": [
     {
      "id": "sf_def",
-     "start": 177.308,
-     "end": 195.612,
+     "start": 177.414,
+     "end": 195.718,
      "cap": "**Dr Tan:** **Standard form** is **A × 10ⁿ**, with **1 ≤ A < 10** and integer **n**. From Planck's constant (**6.63 × 10⁻³⁴**) to the Sun's mass (**1.99 × 10³⁰ kg**), it spans 64 orders of magnitude.",
      "who": "dr_tan"
     },
     {
      "id": "sf_mul",
-     "start": 195.912,
-     "end": 208.541,
+     "start": 196.018,
+     "end": 208.647,
      "cap": "**Ananya:** Multiplying: **(6 × 10⁷) × (4 × 10⁻³) = 24 × 10⁴**. Too big! Re-normalise **24** into **1 ≤ A < 10**: **2.4 × 10⁵**!",
      "who": "ananya"
     },
     {
      "id": "sf_add",
-     "start": 208.841,
-     "end": 222.239,
+     "start": 208.947,
+     "end": 222.345,
      "cap": "**Gradient:** Adding or subtracting? Never add powers of 10! Match the power first: **4.2 × 10⁵ + 8.5 × 10⁴ = (4.2 + 0.85) × 10⁵ = 5.05 × 10⁵**.",
      "who": "grad"
     },
     {
      "id": "sf_sub",
-     "start": 222.539,
-     "end": 236.491,
+     "start": 222.645,
+     "end": 236.597,
      "cap": "**Ananya:** Same for subtraction: **(7.2 × 10⁻³) − (8.5 × 10⁻⁴) = (7.2 − 0.85) × 10⁻³ = 6.35 × 10⁻³** — already valid!",
      "who": "ananya"
     },
     {
      "id": "rec_disc",
-     "start": 236.791,
-     "end": 252.193,
-     "cap": "**Dr Tan:** Now **recurring decimals** — digits repeating forever. On \"Prove algebraically\", the calculator scores **0 marks**! For **x = 0.2454545…**, why won't **100x − x** cancel? The non-recurring **2** blocks the tail!",
+     "start": 236.897,
+     "end": 252.982,
+     "cap": "**Dr Tan:** Now **recurring decimals** — digits repeating forever. On \"Prove algebraically\", the calculator scores **0 marks**! For **x = 0.2454545…**, **100x − x** leaves **24.3**, a decimal! For a whole number, shift the non-recurring **2** first!",
      "who": "dr_tan"
     },
     {
      "id": "rec_align",
-     "start": 252.493,
-     "end": 266.552,
+     "start": 253.282,
+     "end": 267.341,
      "cap": "**Surd:** Shift non-recurring digits left first! Prove **0.3181818… = 7/22**: write **10x = 3.181818…** and **1000x = 318.181818…**!",
      "who": "surd"
     },
     {
      "id": "rec_sub",
-     "start": 266.852,
-     "end": 280.868,
+     "start": 267.641,
+     "end": 281.657,
      "cap": "**Ananya:** Identical **.181818…** tails cancel! **1000x − 10x = 990x = 315**, so **x = 315/990 = 7/22**. Write those repeating decimals explicitly for M1!",
      "who": "ananya"
     },
     {
      "id": "rec_ex2",
-     "start": 281.168,
-     "end": 293.456,
+     "start": 281.957,
+     "end": 294.245,
      "cap": "**Gradient:** Same recipe for **0.1363636…**: **1000x − 10x = 990x = 135**. Divide by 45: **x = 3/22**. Crisp.",
      "who": "grad"
     }
@@ -205,62 +205,62 @@
    "title": "Negative & fractional indices",
    "short": "Indices",
    "card": true,
-   "start": 294.356,
-   "end": 384.639,
+   "start": 295.145,
+   "end": 385.428,
    "lines": [
     {
      "id": "disc",
-     "start": 296.156,
-     "end": 311.345,
+     "start": 296.945,
+     "end": 312.134,
      "cap": "**Dr Tan:** Index laws prove the meanings: **9^(1/2) × 9^(1/2) = 9¹**, so **9^(1/2) = √9 = 3**. And **5³ × 5⁻³ = 5⁰ = 1**, so **5⁻³ = 1/5³**.",
      "who": "dr_tan"
     },
     {
      "id": "neg_myth",
-     "start": 311.645,
-     "end": 321.992,
+     "start": 312.434,
+     "end": 322.781,
      "cap": "**Gradient:** A **negative index** means **reciprocal** — flip the base! Never negative: **3⁻² = 1/9** (not **−9**), and **8^(−2/3) = 1/4** (not **−4**).",
      "who": "grad"
     },
     {
      "id": "frp",
-     "start": 322.292,
-     "end": 329.844,
+     "start": 323.081,
+     "end": 330.633,
      "cap": "**Ananya:** Use **F-R-P: Flip, Root, Power**! **F**lip for the minus, take the **R**oot first so numbers stay small, then raise to the **P**ower!",
      "who": "ananya"
     },
     {
      "id": "pipe1",
-     "start": 330.144,
-     "end": 339.381,
+     "start": 330.933,
+     "end": 340.17,
      "cap": "**Surd:** Watch **(27/8)^(−2/3)**! Flip to **(8/27)^(2/3)**, cube root to **(2/3)²**, square to **4/9**!",
      "who": "surd"
     },
     {
      "id": "pipe2",
-     "start": 339.681,
-     "end": 349.473,
+     "start": 340.47,
+     "end": 350.262,
      "cap": "**Ananya:** Next: **(16/81)^(−3/4)**. Flip to **(81/16)^(3/4)**. Fourth roots give **(3/2)³**, cubing to **27/8**!",
      "who": "ananya"
     },
     {
      "id": "brack",
-     "start": 349.773,
-     "end": 361.635,
+     "start": 350.562,
+     "end": 362.424,
      "cap": "**Dr Tan:** On brackets, apply the power to EVERY factor — including the coefficient! **(16x⁸ y⁻⁴)^(3/4) = 16^(3/4) × x⁶ y⁻³ = 8x⁶ y⁻³**.",
      "who": "dr_tan"
     },
     {
      "id": "eq1",
-     "start": 361.935,
-     "end": 371.684,
+     "start": 362.724,
+     "end": 372.473,
      "cap": "**Gradient:** Solve **8^(2x − 1) = 4^(x + 3)** via common prime base **2**: **(2³)^(2x − 1) = (2²)^(x + 3)**.",
      "who": "grad"
     },
     {
      "id": "eq2",
-     "start": 371.984,
-     "end": 383.739,
+     "start": 372.773,
+     "end": 384.528,
      "cap": "**Dr Tan:** Multiply **both** terms in each bracket: **2^(6x − 3) = 2^(2x + 6)**. Equate powers: **6x − 3 = 2x + 6**, so **4x = 9**, giving **x = 9/4** (or **2.25**)!",
      "who": "dr_tan"
     }
@@ -271,55 +271,55 @@
    "title": "Simplifying & expanding surds",
    "short": "Surds",
    "card": true,
-   "start": 384.639,
-   "end": 465.064,
+   "start": 385.428,
+   "end": 465.853,
    "lines": [
     {
      "id": "intro",
-     "start": 386.439,
-     "end": 397.596,
+     "start": 387.228,
+     "end": 398.385,
      "cap": "**Surd:** A **surd** is an irrational root — like **√2**, **√3**, or **√5** — kept exact. Even A4 paper uses **1 : √2**, so halving preserves the exact shape!",
      "who": "surd"
     },
     {
      "id": "split",
-     "start": 397.896,
-     "end": 409.48,
+     "start": 398.685,
+     "end": 410.269,
      "cap": "**Dr Tan:** Test **9** and **16**: **√(9 + 16) = 5**, while **√9 + √16 = 7**! Roots never split over **+** or **−** — only over **×** and **÷**: **√(9 × 16) = 12**.",
      "who": "dr_tan"
     },
     {
      "id": "simp",
-     "start": 409.78,
-     "end": 418.036,
+     "start": 410.569,
+     "end": 418.825,
      "cap": "**Ananya:** To simplify **√n**, pull out the **largest square factor** (**4, 9, 16, 25, 36…**): **√72 = √(36 × 2) = 6√2**!",
      "who": "ananya"
     },
     {
      "id": "collect",
-     "start": 418.336,
-     "end": 431.243,
+     "start": 419.125,
+     "end": 432.032,
      "cap": "**Surd:** Simplify before collecting — never add under roots! **√50 + √18 = 5√2 + 3√2 = 8√2** (not **√68**), and **√75 − √12 = 5√3 − 2√3 = 3√3**.",
      "who": "surd"
     },
     {
      "id": "grid1",
-     "start": 431.543,
-     "end": 443.191,
+     "start": 432.332,
+     "end": 443.98,
      "cap": "**Dr Tan:** Expand **(3 + 2√5)(4 − √5)** in a 2×2 grid: **12**, **−3√5**, **+8√5**, and **−2 × (√5)² = −10**.",
      "who": "dr_tan"
     },
     {
      "id": "grid2",
-     "start": 443.491,
-     "end": 452.451,
+     "start": 444.28,
+     "end": 453.24,
      "cap": "**Ananya:** Pair the diagonals! Integers **12 − 10 = 2**; surds **−3√5 + 8√5 = +5√5**. Exact answer: **2 + 5√5**!",
      "who": "ananya"
     },
     {
      "id": "sq_brack",
-     "start": 452.751,
-     "end": 464.164,
+     "start": 453.54,
+     "end": 464.953,
      "cap": "**Gradient:** Write **(5 − 2√3)²** twice: **25 − 10√3 − 10√3 + (2√3)²**. Square BOTH parts of **(2√3)² = 4 × 3 = 12**, giving **37 − 20√3**!",
      "who": "grad"
     }
@@ -330,56 +330,56 @@
    "title": "Rationalising with conjugates",
    "short": "Conjugates",
    "card": true,
-   "start": 465.064,
-   "end": 553.233,
+   "start": 465.853,
+   "end": 554.214,
    "lines": [
     {
      "id": "def",
-     "start": 466.864,
-     "end": 478.384,
+     "start": 467.653,
+     "end": 479.173,
      "cap": "**Dr Tan:** **Rationalising the denominator** clears roots from the bottom. For **12 ÷ √6**, multiply top and bottom by **√6**: **12√6 ÷ 6 = 2√6**.",
      "who": "dr_tan"
     },
     {
      "id": "fail",
-     "start": 478.684,
-     "end": 487.196,
+     "start": 479.473,
+     "end": 487.985,
      "cap": "**Ananya:** Try that on **10 ÷ (3 + √5)**? Multiplying by **√5** gives **3√5 + 5** below — the surd just moved!",
      "who": "ananya"
     },
     {
      "id": "conj",
-     "start": 487.496,
-     "end": 496.627,
+     "start": 488.285,
+     "end": 497.416,
      "cap": "**Surd:** Use the **conjugate** — flip ONLY the middle sign! Multiply by **(3 − √5)**. Difference of Two Squares gives **3² − (√5)² = 9 − 5 = 4**!",
      "who": "surd"
     },
     {
      "id": "dots",
-     "start": 496.927,
-     "end": 512.607,
+     "start": 497.716,
+     "end": 513.396,
      "cap": "**Dr Tan:** Watch **(3 + 2√2)(3 − 2√2) = 9 − 6√2 + 6√2 − 8 = 1** — middle surds vanish! And for **−2 + √5**, flip only the middle sign: **−2 − √5**.",
      "who": "dr_tan"
     },
     {
      "id": "show1",
-     "start": 512.907,
-     "end": 528.523,
+     "start": 513.696,
+     "end": 529.312,
      "cap": "**Ananya:** Exam \"Show that\": **(5 + √3) ÷ (2 − √3)**. Multiply by **(2 + √3)**. Bottom: **4 − 3 = 1**. Top: **10 + 5√3 + 2√3 + 3 = 13 + 7√3**!",
      "who": "ananya"
     },
     {
      "id": "cancel",
-     "start": 528.823,
-     "end": 540.556,
+     "start": 529.612,
+     "end": 541.345,
      "cap": "**Gradient:** Keep factorised tops when they cancel: **14(3 + √2) ÷ 7 = 6 + 2√2**. And divide **BOTH** top terms: **(6 + 2√5) ÷ 2 = 3 + √5**!",
      "who": "grad"
     },
     {
      "id": "show_warn",
-     "start": 540.856,
-     "end": 552.333,
-     "cap": "**Surd:** Edexcel 4MA1 has two calculator papers, so on \"Show that\" or \"Show clear algebraic working\", bare calculator answers score **ZERO marks**! Show every conjugate step!",
+     "start": 541.645,
+     "end": 553.314,
+     "cap": "**Surd:** Edexcel 4MA1 has two calculator papers, so on \"Show that\" or \"Show clear algebraic working\", bare calculator answers score **one mark at most**! Show every conjugate step!",
      "who": "surd"
     }
    ]
@@ -389,62 +389,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 553.233,
-   "end": 633.425,
+   "start": 554.214,
+   "end": 634.684,
    "lines": [
     {
      "id": "intro",
-     "start": 555.033,
-     "end": 562.18,
+     "start": 556.014,
+     "end": 563.161,
      "cap": "**Dr Tan:** Final buzzer in Room M9 — two memory hooks and six Edexcel traps that steal easy Higher marks.",
      "who": "dr_tan"
     },
     {
      "id": "hooks",
-     "start": 562.48,
-     "end": 568.603,
+     "start": 563.461,
+     "end": 569.584,
      "cap": "**Ananya:** Hook 1: **Opposite Bounds for Minus & Divide**. Hook 2: **F-R-P — Flip, Root, Power** for negative fractional indices!",
      "who": "ananya"
     },
     {
      "id": "t1",
-     "start": 568.903,
-     "end": 577.713,
-     "cap": "**Bound:** Trap 1: writing **4.65 ≤ x ≤ 4.75** or **UB = 4.749**! Always use strict **<** on UB, and list individual bounds for M1!",
+     "start": 569.884,
+     "end": 578.972,
+     "cap": "**Bound:** Trap 1: writing **4.65 ≤ x ≤ 4.75** or **UB = 4.749**! Always use strict **<** on UB, and list individual bounds for the B mark!",
      "who": "bound"
     },
     {
      "id": "t2",
-     "start": 578.013,
-     "end": 587.443,
+     "start": 579.272,
+     "end": 588.702,
      "cap": "**Dr Tan:** Trap 2: calculator answers on \"Prove algebraically\" recurring decimals — **0 marks**! Write **10x**, **1000x**, and subtract.",
      "who": "dr_tan"
     },
     {
      "id": "t3",
-     "start": 587.743,
-     "end": 599.604,
+     "start": 589.002,
+     "end": 600.863,
      "cap": "**Gradient:** Trap 3: un-normalised standard form! Fix **24 × 10⁵** to **2.4 × 10⁶**, and **0.4 × 10⁻³** to **4 × 10⁻⁴**.",
      "who": "grad"
     },
     {
      "id": "t4",
-     "start": 599.904,
-     "end": 612.149,
+     "start": 601.163,
+     "end": 613.408,
      "cap": "**Ananya:** Trap 4: missing powers! **(16x⁸)^(1/2) = 4x⁴**, **(2³)^(2x − 1) = 2^(6x − 3)** (not **6x − 1**), and **8^(−2/3) = 1/4** (not **−4**).",
      "who": "ananya"
     },
     {
      "id": "t5",
-     "start": 612.449,
-     "end": 620.833,
+     "start": 613.708,
+     "end": 622.092,
      "cap": "**Surd:** Trap 5: **√50 + √18 = 8√2** (NEVER **√68**!), and **(2√5)² = 4 × 5 = 20** (NEVER **10**!).",
      "who": "surd"
     },
     {
      "id": "t6",
-     "start": 621.133,
-     "end": 632.525,
+     "start": 622.392,
+     "end": 633.784,
      "cap": "**Dr Tan:** Trap 6: bare answers on \"Show that\" surds, or half-cancelling! Show the conjugate, and divide BOTH top terms: **(6 + 2√5) ÷ 2 = 3 + √5**.",
      "who": "dr_tan"
     }
@@ -455,109 +455,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 633.425,
-   "end": 750.949,
+   "start": 634.684,
+   "end": 752.208,
    "lines": [
     {
      "id": "intro",
-     "start": 635.225,
-     "end": 642.031,
+     "start": 636.484,
+     "end": 643.29,
      "cap": "**Ananya:** Five rapid-fire IGCSE Higher questions! Say each answer out loud before the timer finishes.",
      "who": "ananya"
     },
     {
      "id": "q1",
-     "start": 642.331,
-     "end": 651.12,
+     "start": 643.59,
+     "end": 652.379,
      "cap": "**Bound:** Mass **m = 63 g** (nearest g), volume **v = 13 cm³** (nearest cm³). Find **UB** of density **d = m ÷ v**.",
      "who": "bound"
     },
     {
      "id": "a1",
-     "start": 655.42,
-     "end": 661.713,
+     "start": 656.679,
+     "end": 662.972,
      "cap": "**Bound:** **5.08 g/cm³**! **UB(m) ÷ LB(v) = 63.5 ÷ 12.5 = 5.08**.",
      "who": "bound"
     },
     {
      "id": "q2",
-     "start": 662.013,
-     "end": 669.48,
+     "start": 663.272,
+     "end": 670.739,
      "cap": "**Dr Tan:** Express **0.2454545…** (where **45** recurs) as a fraction in its simplest form.",
      "who": "dr_tan"
     },
     {
      "id": "a2",
-     "start": 673.78,
-     "end": 682.996,
+     "start": 675.039,
+     "end": 684.255,
      "cap": "**Ananya:** **27/110**! **1000x − 10x = 990x = 243**, so **243/990 = 27/110**.",
      "who": "ananya"
     },
     {
      "id": "q3",
-     "start": 683.296,
-     "end": 687.584,
+     "start": 684.555,
+     "end": 688.843,
      "cap": "**Gradient:** Solve the index equation **9^(x + 2) = 27^x** using a common base.",
      "who": "grad"
     },
     {
      "id": "a3",
-     "start": 691.884,
-     "end": 696.812,
+     "start": 693.143,
+     "end": 698.071,
      "cap": "**Gradient:** **x = 4**! Base 3 gives **(3²)^(x + 2) = (3³)^x**, so **2x + 4 = 3x**, hence **x = 4**.",
      "who": "grad"
     },
     {
      "id": "q4",
-     "start": 697.112,
-     "end": 702.595,
+     "start": 698.371,
+     "end": 703.854,
      "cap": "**Surd:** Expand and simplify **(4 + 3√2)(2 − √2)**.",
      "who": "surd"
     },
     {
      "id": "a4",
-     "start": 706.895,
-     "end": 711.673,
+     "start": 708.154,
+     "end": 712.932,
      "cap": "**Ananya:** **2 + 2√2**! **8 − 4√2 + 6√2 − 3(2) = 8 − 6 + 2√2 = 2 + 2√2**.",
      "who": "ananya"
     },
     {
      "id": "q5",
-     "start": 711.973,
-     "end": 717.307,
+     "start": 713.232,
+     "end": 718.566,
      "cap": "**Dr Tan:** Rationalise the denominator and simplify **14 ÷ (3 − √2)**.",
      "who": "dr_tan"
     },
     {
      "id": "a5",
-     "start": 721.607,
-     "end": 727.452,
+     "start": 722.866,
+     "end": 728.711,
      "cap": "**Surd:** **6 + 2√2**! Multiply by **(3 + √2)**: bottom **9 − 2 = 7**, giving **2(3 + √2) = 6 + 2√2**.",
      "who": "surd"
     },
     {
      "id": "outro",
-     "start": 727.752,
-     "end": 733.619,
+     "start": 729.011,
+     "end": 734.878,
      "cap": "**Ananya:** How many did you nail? Head to **Practise** now for skill drills and IGCSE exam questions!",
      "who": "ananya"
     },
     {
      "id": "sting1",
-     "start": 733.919,
-     "end": 743.604,
+     "start": 735.178,
+     "end": 744.863,
      "cap": "**Ananya:** Peace offering, Surd — a crisp A4 sheet in exact **1 : √2** ratio, and my mock answer left as **13 + 7√3**.",
      "who": "ananya"
     },
     {
      "id": "sting2",
-     "start": 743.904,
-     "end": 749.749,
+     "start": 745.163,
+     "end": 751.008,
      "cap": "**Bound:** Wait… exact surd form? Zero rounding error?! I can't even put an error interval on this — **Q.E.D.!**",
      "who": "bound"
     }
    ]
   }
  ],
- "total": 750.949
+ "total": 752.208
 }

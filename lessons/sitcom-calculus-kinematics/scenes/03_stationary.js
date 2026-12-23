@@ -96,7 +96,7 @@ scene('stationary', S => {
   /* Method 2: Second derivative Sad / Smiley + worked check */
   const secPanel = G(d.fg);
   E('rect', { x: -365, y: -215, width: 730, height: 430, rx: 22, fill: 'rgba(13,21,40,0.96)', stroke: YM11.violet, 'stroke-width': 4 }, secPanel);
-  T(secPanel, 0, -170, 'METHOD 2: SECOND DERIVATIVE TEST  (d²y/dx²)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(secPanel, 0, -170, 'EXTENSION: SECOND DERIVATIVE TEST  (d²y/dx²)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Sad face Max box
   E('rect', { x: -338, y: -134, width: 322, height: 222, rx: 16, fill: 'rgba(136,19,55,0.35)', stroke: '#FB7185', 'stroke-width': 3 }, secPanel);
   E('circle', { cx: -212, cy: -82, r: 7, fill: '#FDA4AF' }, secPanel);

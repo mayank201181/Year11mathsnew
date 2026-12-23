@@ -66,7 +66,7 @@ scene('powerrule', S => {
   });
 
   /* E-S-I card */
-  const cEsi = ym11Card(d.fg, '**E–S–I BEFORE dy/dx**  (Edexcel 4MA1 Golden Rule)\n• **E**xpand brackets first\n• **S**plit fractions over a single denominator\n• **I**ndex form **axⁿ** for roots & reciprocals — THEN differentiate!', {
+  const cEsi = ym11Card(d.fg, '**E–S–I BEFORE dy/dx**  (Edexcel 4MA1 Golden Rule)\n• **E**xpand brackets first\n• **S**plit fractions over a single denominator\n• **I**ndex form **axⁿ** for reciprocals (extension: roots) — THEN differentiate!', {
     w: 710, size: 26, stroke: YM11.sky, boldFill: '#FFE45C', tab: 'GOLDEN RULE', tabCol: '#0369A1',
   });
 
@@ -93,7 +93,7 @@ scene('powerrule', S => {
   ], { w: 760, stroke: '#56D69B' });
 
   /* Worked example 2: roots */
-  const w2 = ym11Steps(d.fg, 'WORKED:  y = 8√x − 3x² + 9', [
+  const w2 = ym11Steps(d.fg, 'EXTENSION:  y = 8√x − 3x² + 9', [
     ['1. INDEX', 'y = **8x^(1/2) − 3x² + 9**'],
     ['2. POWER', 'dy/dx = (1/2)(8)x^(1/2 − 1) − 2(3)x + **0**'],
     ['3. SIMPLIFY', 'dy/dx = **4x^(−1/2) − 6x = 4/√x − 6x**'],

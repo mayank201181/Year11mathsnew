@@ -88,7 +88,7 @@ scene('optimisation', S => {
 
   /* Real-world optimisation card */
   const cReal = ym11Compare(d.fg,
-    { title: 'PACKAGING (330 ml CAN)', body: 'Engineers solve **dA/dr = 0** to minimise aluminium surface area for a fixed **330 ml** volume.', col: YM11.sky },
+    { title: 'PACKAGING (330 ml CAN)', body: 'Solving **dA/dr = 0** finds the **330 ml** cylinder with least surface area: height = diameter. (Real cans are taller.)', col: YM11.sky },
     { title: 'ECONOMICS (PROFIT)', body: 'Maximum profit occurs where marginal profit **dP/dx = 0** and **d²P/dx² < 0**!', col: YM11.gold },
     { w: 740 }
   );

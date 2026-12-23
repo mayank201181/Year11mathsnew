@@ -103,12 +103,12 @@ scene('similarity', S => {
   // Worked example strip at bottom of bridgeB (hidden on `bridge`, animated on `statue1` & `statue2`)
   const stBar = G(bridgeB);
   E('rect', { x: -342, y: 54, width: 684, height: 168, rx: 18, fill: 'rgba(15,23,42,0.92)', stroke: '#38BDF8', 'stroke-width': 2.5 }, stBar);
-  T(stBar, 0, 86, 'STATUES A & B:  Areas 54 & 150 cm²  ·  V_A = 81 cm³', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(stBar, 0, 86, 'STATUES A & B:  Areas 108 & 300 cm²  ·  V_A = 81 cm³', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   const st1 = G(stBar);
   E('rect', { x: -322, y: 104, width: 204, height: 96, rx: 12, fill: 'rgba(56,189,248,0.16)', stroke: '#38BDF8', 'stroke-width': 2 }, st1);
   T(st1, -220, 134, '1. Simplify k²:', { size: 18, weight: 800, anchor: 'middle', fill: '#7DD3FC' });
-  T(st1, -220, 164, '150 ÷ 54 = 25/9', { size: 21, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
+  T(st1, -220, 164, '300 ÷ 108 = 25/9', { size: 21, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(st1, -220, 188, '(hidden squares!)', { size: 15, weight: 700, anchor: 'middle', fill: '#94A3B8', font: FB });
 
   const st2 = G(stBar);

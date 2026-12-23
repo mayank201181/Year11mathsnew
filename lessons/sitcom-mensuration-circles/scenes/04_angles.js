@@ -128,6 +128,8 @@ scene('angles', S => {
   T(arrPanel, rCx, rCy - 42, 'reflex', { size: 17, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   ep6Dot(arrPanel, rCx, rCy, 'O', 20, -4, { fill: '#EF4444', col: '#FCA5A5', size: 20 });
   ep6Dot(arrPanel, aC[0], aC[1], 'C', 0, 22, { fill: '#FFE45C', col: '#FFE45C', size: 19 });
+  ep6Dot(arrPanel, aA[0], aA[1], 'A', -18, 12, { fill: '#38BDF8', col: '#7DD3FC', size: 19 });
+  ep6Dot(arrPanel, aB[0], aB[1], 'B', 18, 12, { fill: '#38BDF8', col: '#7DD3FC', size: 19 });
   T(arrPanel, rCx, -142, '✗ O AT CENTRE (NOT CYCLIC)', { size: 20, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   T(arrPanel, rCx, 160, 'Do NOT add ∠AOB + ∠ACB = 180°', { size: 19, weight: 800, anchor: 'middle', fill: '#FCA5A5' });
   T(arrPanel, rCx, 190, '∠ACB = ½(360° − ∠AOB)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFE45C' });

@@ -15,7 +15,7 @@ scene('sets', S => {
   const vennP = ep8Panel(d.fg, 740, 466, 'ALGEBRAIC VENN:  n(ξ) = 30  STUDENTS', { stroke: YM11.sky });
   // Universal rectangle
   E('rect', { x: -332, y: -156, width: 664, height: 292, rx: 14, fill: 'rgba(15,23,42,0.85)', stroke: '#94A3B8', 'stroke-width': 3 }, vennP);
-  T(vennP, -314, -124, 'ξ = 30', { size: 22, weight: 800, fill: '#E2E8F0' });
+  T(vennP, -314, -124, 'n(ξ) = 30', { size: 22, weight: 800, fill: '#E2E8F0' });
 
   // Circles S (left) and H (right)
   E('circle', { cx: -75, cy: 2, r: 104, fill: 'rgba(56,189,248,0.20)', stroke: '#38BDF8', 'stroke-width': 4 }, vennP);
@@ -100,7 +100,7 @@ scene('sets', S => {
   const wP = ep8Panel(d.fg, 740, 456, 'WORKED VENN:  n(ξ) = 50,  n(A) = 26,  n(B) = 22', { stroke: YM11.sky });
   // Mini diagram on left
   E('rect', { x: -338, y: -146, width: 320, height: 224, rx: 12, fill: 'rgba(15,23,42,0.9)', stroke: '#94A3B8', 'stroke-width': 2.5 }, wP);
-  T(wP, -322, -120, 'ξ = 50', { size: 19, weight: 800, fill: '#CBD5E1' });
+  T(wP, -322, -120, 'n(ξ) = 50', { size: 19, weight: 800, fill: '#CBD5E1' });
   E('circle', { cx: -222, cy: -34, r: 74, fill: 'rgba(56,189,248,0.2)', stroke: '#38BDF8', 'stroke-width': 3 }, wP);
   E('circle', { cx: -134, cy: -34, r: 74, fill: 'rgba(86,214,155,0.28)', stroke: '#56D69B', 'stroke-width': 3 }, wP);
   T(wP, -254, -90, 'A (26)', { size: 17, weight: 800, anchor: 'middle', fill: '#38BDF8' });

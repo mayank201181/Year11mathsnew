@@ -95,7 +95,7 @@ scene('threed', S => {
   /* Pyramid panel: EDGE (OC) vs FACE (OM) + worked example */
   const pyrPanel = G(d.fg);
   E('rect', { x: -375, y: -230, width: 750, height: 460, rx: 22, fill: 'rgba(13,21,40,0.96)', stroke: YM11.gold, 'stroke-width': 4 }, pyrPanel);
-  T(pyrPanel, 0, -188, 'PYRAMID TRAP: SLOPING EDGE vs SLOPING FACE', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(pyrPanel, 0, -188, 'PYRAMID: SLOPING EDGE vs FACE (EXTENSION)', { size: 24, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   // Pyramid wireframe on left (centred around x=-165)
   // Base square A(-295,92), B(-125,92), C(-45,28), D(-215,28); Centre O(-170,60); Apex V(-170,-122); Midpoint M of BC (-85,60)

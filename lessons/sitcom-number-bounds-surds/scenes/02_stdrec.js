@@ -24,7 +24,7 @@ scene('stdrec', S => {
   const cSub = ym11Card(d.fg, '**Worked subtraction:**\n(7.2 × 10⁻³) − **8.5 × 10⁻⁴**\n= (7.2 − **0.85**) × 10⁻³  =  **6.35 × 10⁻³**', {
     w: 700, size: 28, stroke: '#56D69B', boldFill: '#FFE45C', tab: 'SUBTRACTION', tabCol: '#15803D',
   });
-  const cRecDisc = ym11Card(d.fg, '**“Prove algebraically”** → Calculator button = **0 marks!**\nFor **x = 0.2454545…**, **100x − x** leaves non-recurring **2** misaligned!', {
+  const cRecDisc = ym11Card(d.fg, '**“Prove algebraically”** → Calculator button = **0 marks!**\nFor **x = 0.2454545…**, **100x − x = 24.3** works, but **1000x − 10x** gives a whole number!', {
     w: 700, size: 28, stroke: YM11.rose, boldFill: '#FCA5A5', tab: 'RECURRING PROOF', tabCol: '#BE123C',
   });
   const stZero = ym11Stamp(d.fg, '0 MARKS (CALC)', '#EF4444');

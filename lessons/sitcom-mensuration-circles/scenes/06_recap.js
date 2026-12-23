@@ -24,7 +24,7 @@ scene('recap', S => {
     ['t2', 'TRAP 2', '✗  Solid hemisphere SA = 2πr²  ·  using vertical h in πrl\n✓  **Solid hemisphere = 3πr²** (+ base!)  ·  slant **l = √(r² + h²)**'],
     ['t3', 'TRAP 3', '✗  Plugging (H − h) directly into one cone formula\n✓  **Complete ghost cone:** solve **r/R = h/H**, subtract **V_large − V_small**'],
     ['t4', 'TRAP 4', '✗  Multiplying volume directly by k or k²\n✓  **Cross linear k first** (√ from area, ∛ from volume), then **× k³**'],
-    ['t5', 'TRAP 5', '✗  “Bowtie rule” / “Z-angle”  ·  arrowhead OABC as cyclic\n✓  **Exact wording**, state **radii are equal**, check all **4** on circle!'],
+    ['t5', 'TRAP 5', '✗  “Bowtie rule” / “Z-angle”  ·  arrowhead OACB as cyclic\n✓  **Exact wording**, state **radii are equal**, check all **4** on circle!'],
     ['t6', 'TRAP 6', '✗  Using PA × AB on secants  ·  stopping at PB = 9\n✓  **PA × PB** (Out × Whole!)  ·  subtract for chord **AB = 9 − 4 = 5 cm**'],
   ].map(([id, tab, text]) => [id, ym11Card(d.fg, text, {
     w: 700, size: 26, tab, tabCol: '#C62828', stroke: YM11.gold, boldFill: '#56D69B',

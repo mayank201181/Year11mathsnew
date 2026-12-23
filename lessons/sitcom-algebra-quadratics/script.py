@@ -118,8 +118,8 @@ CHAPTERS = [
              "cap": "**Bound:** Watch negative grouping on **4x² + 5x − 6**! Split **ac = −24** into **+8** and **−3**: factor out **−3** to flip the sign: **4x(x + 2) − 3(x + 2) = (4x − 3)(x + 2)**!",
              "say": "Watch negative grouping on four X squared plus five X minus six! Split minus twenty four into plus eight and minus three, factor out minus three to flip the sign: four X minus three, times X plus two!"},
             {"id": "foil", "who": "dr_tan",
-             "cap": "**Dr Tan:** If **ac > 0**, both split numbers share the sign of **b**; if **ac < 0**, opposite signs. Mentally expand your brackets — five seconds secures full marks!",
-             "say": "If eh C is positive, both split numbers match B's sign; if negative, opposite signs. Mentally expand your brackets: five seconds secures full marks!"},
+             "cap": "**Dr Tan:** If **ac > 0**, both split numbers share the sign of **b**; if **ac < 0**, opposite signs. Mentally expand your brackets — five seconds catches sign slips!",
+             "say": "If eh C is positive, both split numbers match B's sign; if negative, opposite signs. Mentally expand your brackets: five seconds catches sign slips!"},
         ],
     },
 
@@ -199,8 +199,8 @@ CHAPTERS = [
         "short": "Subject & proof",
         "lines": [
             {"id": "subj_bad", "who": "dr_tan",
-             "cap": "**Dr Tan:** Make **x** the **subject** — isolated alone on one side — of **y = (3x − 5) ÷ (2x + 1)**. Stopping at **x = (2xy + y + 5) ÷ 3** gets **ZERO** marks: **x** is on BOTH sides!",
-             "say": "Make X the subject, isolated alone on one side, of Y equals three X minus five, over two X plus one. Leaving X on both sides scores zero marks!"},
+             "cap": "**Dr Tan:** Make **x** the **subject** — isolated alone on one side — of **y = (3x − 5) ÷ (2x + 1)**. Stopping at **x = (2xy + y + 5) ÷ 3** loses the **final** marks: **x** is on BOTH sides!",
+             "say": "Make X the subject, isolated alone on one side, of Y equals three X minus five, over two X plus one. Leaving X on both sides loses the final marks!"},
             {"id": "cffd", "who": "ananya",
              "cap": "**Ananya:** Run **CFFD — Clear, Collect, Factorise, Divide**! 1. **Clear**: **2xy + y = 3x − 5**. 2. **Collect** all **x**-terms together: **y + 5 = 3x − 2xy**.",
              "say": "Run C F F D: Clear, Collect, Factorise, Divide! Clear gives two X Y plus Y equals three X minus five. Collect gives Y plus five equals three X minus two X Y."},

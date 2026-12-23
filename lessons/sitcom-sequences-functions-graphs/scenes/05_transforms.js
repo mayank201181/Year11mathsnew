@@ -22,7 +22,7 @@ scene('transforms', S => {
 
   // Axes origin at (0, 20), 1 unit = 44 px
   const tx = x => x * 44;
-  const ty = y => 20 - y * 36;
+  const ty = y => 20 - y * 44;
   const axT = ep4Axes(trPanel, { x0: -325, x1: 325, y0: -145, y1: 185, ox: 0, oy: 20, grid: 44 });
 
   const makeParaD = (vx, vy, flip) => {
@@ -39,7 +39,7 @@ scene('transforms', S => {
   // Original blue parabola f(x) with vertex (2, -2)
   E('path', { d: makeParaD(2, -2, false), fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.5, 'stroke-linecap': 'round' }, axT);
   E('circle', { cx: tx(2), cy: ty(-2), r: 7, fill: '#38BDF8', stroke: '#FFFFFF', 'stroke-width': 2 }, axT);
-  T(axT, tx(2) + 56, ty(-2) + 32, 'f(x): (2, −2)', { size: 20, weight: 800, fill: '#38BDF8' });
+  T(axT, tx(4.2) + 12, ty(2.3), 'f(x): (2, −2)', { size: 20, weight: 800, fill: '#38BDF8' });
 
   // Sliding teal parabola f(x + 4) moving from vx=2 to vx=-2
   const slideG = G(axT);
@@ -96,7 +96,7 @@ scene('transforms', S => {
   const stMax = ym11Stamp(d.fg, 'MAX (5, 17)!', '#56D69B');
 
   /* Trig column vector & audio equaliser */
-  const cTrig = ym11Card(d.fg, '**y = cos x  →  y = cos(x − 60°):**\n✓ **Translation by column vector (60, 0)**  (NEVER say “shifted”!)\nMaximum **(0°, 1)** moves to **(60°, 1)**\nAudio EQ: volume **k f(t)** · octave **f(2t)** · delay **f(t − d)**', {
+  const cTrig = ym11Card(d.fg, '**y = cos x  →  y = cos(x − 60°):**\n✓ **Translation by column vector (60, 0)**, written stacked  (NEVER say “shifted”!)\nMaximum **(0°, 1)** moves to **(60°, 1)**\nAudio EQ: volume **k f(t)** · octave **f(2t)** · delay **f(t − d)**', {
     w: 715, size: 25, stroke: YM11.teal, boldFill: '#FFE45C', tab: 'EDEXCEL WORDING', tabCol: '#0F766E',
   });
 

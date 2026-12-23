@@ -74,10 +74,10 @@ scene('conjugates', S => {
     w: 710, size: 26, stroke: YM11.sky, boldFill: '#56D69B', tab: 'SIMPLIFY CAREFULLY', tabCol: '#0284C7',
   });
 
-  const cWarn = ym11Card(d.fg, '**Edexcel 4MA1 Calculator Papers:**\nOn “Show that” or “Show clear algebraic working”, a bare calculator answer earns **ZERO marks**! Always show the conjugate step!', {
+  const cWarn = ym11Card(d.fg, '**Edexcel 4MA1 Calculator Papers:**\nOn “Show that” or “Show clear algebraic working”, a bare calculator answer earns **1 mark at most, often 0**! Always show the conjugate step!', {
     w: 690, size: 28, stroke: '#EF4444', boldFill: '#FCA5A5', tab: 'EXAMINER WARNING', tabCol: '#DC2626',
   });
-  const stZero = ym11Stamp(d.fg, 'ZERO MARKS', '#EF4444');
+  const stZero = ym11Stamp(d.fg, 'MARKS LOST', '#EF4444');
 
   /* Shots */
   d.shot(0, { set: 'room', cast: { dr_tan: { x: 195, y: 485, s: 0.94, mood: 'happy' } } })

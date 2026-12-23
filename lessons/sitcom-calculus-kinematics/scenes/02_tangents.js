@@ -41,8 +41,9 @@ scene('tangents', S => {
   // Clean visual geometry: place P at (-150, 32) with clear curve, slope ~0.85 visually so 90 deg is crisp & unmistakable!
   const axTN = ep5Axes(tnPanel, { x0: -340, x1: 55, y0: -145, y1: 195, ox: -295, oy: 155, grid: 65 });
   // Smooth rising curve passing through P(-150, 32) with visual tangent slope dy/dx = -0.85 (screen up-right)
-  E('path', { d: 'M-285,150 Q-205,125 -150,32 T-25,-128', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.5, 'stroke-linecap': 'round' }, axTN);
+  E('path', { d: 'M-285,118 Q-195,86 -150,32 T-70,-128', fill: 'none', stroke: '#38BDF8', 'stroke-width': 4.5, 'stroke-linecap': 'round' }, axTN);
   T(axTN, -252, -124, 'y = x³ − 5x + 4', { size: 20, weight: 800, fill: '#38BDF8' });
+  T(axTN, -252, -102, '(near P, not to scale)', { size: 15, weight: 700, fill: '#94A3B8', font: FB });
 
   // Tangent line through P(-150, 32) with unit dir (0.64, -0.768) => perp unit dir (-0.768, -0.64)
   const px = -150, py = 32, tx = 0.64, ty = -0.768, nx = -0.768, ny = -0.64;
@@ -67,7 +68,7 @@ scene('tangents', S => {
     fill: 'none', stroke: '#FFE45C', 'stroke-width': 2.8,
   }, axTN);
   E('circle', { cx: px, cy: py, r: 7.5, fill: '#FFE45C', stroke: '#0D1528', 'stroke-width': 2.5 }, axTN);
-  T(axTN, px - 18, py + 24, 'P(2, 2)', { size: 20, weight: 800, anchor: 'end', fill: '#FFE45C' });
+  T(axTN, px - 26, py + 14, 'P(2, 2)', { size: 20, weight: 800, anchor: 'end', fill: '#FFE45C' });
 
   // Right-hand algebra box inside tnPanel
   const tnBox = G(tnPanel);
@@ -102,7 +103,7 @@ scene('tangents', S => {
   const tRot = G(tRotWrap);
   E('polygon', { points: '0,0 74,0 74,-128', fill: 'rgba(192,132,252,0.28)', stroke: '#C084FC', 'stroke-width': 4, 'stroke-linejoin': 'round' }, tRot);
   const rotLabels = G(rotPanel);
-  T(rotLabels, 185, 96, 'run = m_T   ·   fall = −1', { size: 22, weight: 800, anchor: 'middle', fill: '#E9D5FF' });
+  T(rotLabels, 185, 96, 'run = m_T   ·   rise = −1', { size: 22, weight: 800, anchor: 'middle', fill: '#E9D5FF' });
   T(rotLabels, 185, 136, 'm_N = −1 / m_T', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   /* Exam alert compare */

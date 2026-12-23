@@ -13,9 +13,9 @@ scene('proof', S => {
   d.who('ananya'); d.who('dr_tan'); d.who('surd'); d.who('grad'); d.who('bound');
 
   const cBadSubj = ym11Card(d.fg, '**Make x the subject of  y = (3x − 5) ÷ (2x + 1)**\n✗  Student stops at:  **x = (2xy + y + 5) ÷ 3**\n**x** still appears on BOTH sides!', {
-    w: 700, size: 28, stroke: YM11.bad, boldFill: '#FCA5A5', tab: 'ZERO MARKS', tabCol: '#B91C1C',
+    w: 700, size: 28, stroke: YM11.bad, boldFill: '#FCA5A5', tab: 'NOT FINISHED', tabCol: '#B91C1C',
   });
-  const stZero = ym11Stamp(d.fg, '0 MARKS', '#EF4444');
+  const stZero = ym11Stamp(d.fg, 'MARKS LOST', '#EF4444');
 
   /* SHOWPIECE 1: Animated CFFD 4-Step Flowchart */
   const cffdP = G(d.fg);

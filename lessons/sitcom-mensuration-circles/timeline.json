@@ -199,7 +199,7 @@
    "short": "k, k² & k³",
    "card": true,
    "start": 271.805,
-   "end": 369.66,
+   "end": 370.3,
    "lines": [
     {
      "id": "cube",
@@ -232,21 +232,21 @@
     {
      "id": "statue1",
      "start": 323.445,
-     "end": 338.229,
-     "cap": "**Ananya:** Similar statues **A** and **B** have areas **54 cm²** and **150 cm²**, and statue **A** has volume **81 cm³**. Simplify BEFORE rooting: **k² = 150 ÷ 54 = 25/9**!",
+     "end": 338.869,
+     "cap": "**Ananya:** Similar statues **A** and **B** have areas **108 cm²** and **300 cm²**, and statue **A** has volume **81 cm³**. Simplify BEFORE rooting: **k² = 300 ÷ 108 = 25/9**!",
      "who": "ananya"
     },
     {
      "id": "statue2",
-     "start": 338.529,
-     "end": 353.207,
+     "start": 339.169,
+     "end": 353.847,
      "cap": "**Dr Tan:** Cross the bridge: **k = √(25/9) = 5/3**. Cube for volume: **k³ = 125/27**. Then **V_B = 81 × (125/27) = 3 × 125 = 375 cm³**!",
      "who": "dr_tan"
     },
     {
      "id": "frustk",
-     "start": 353.507,
-     "end": 368.76,
+     "start": 354.147,
+     "end": 369.4,
      "cap": "**Surd:** Frustum bonus! Linear ratio **r : R** gives small cone to **frustum** volume ratio **r³ : (R³ − r³)** — on **1 : 3**, **1 : 26**, so **18π × 26 = 468π cm³**!",
      "who": "surd"
     }
@@ -257,62 +257,62 @@
    "title": "Circle theorems I: angles",
    "short": "Circle Thms I",
    "card": true,
-   "start": 369.66,
-   "end": 472.679,
+   "start": 370.3,
+   "end": 473.298,
    "lines": [
     {
      "id": "vocab",
-     "start": 371.46,
-     "end": 383.641,
+     "start": 372.1,
+     "end": 384.281,
      "cap": "**Dr Tan:** On \"Give a reason for each stage of your working\", slang like \"bowtie angle\" or \"Z-angle\" scores **zero**! **Subtended** means an angle formed by lines from both ends of an arc or chord.",
      "who": "dr_tan"
     },
     {
      "id": "centre",
-     "start": 383.941,
-     "end": 395.312,
+     "start": 384.581,
+     "end": 395.952,
      "cap": "**Ananya:** Theorem 1: **The angle at the centre is twice the angle at the circumference** (**∠AOB = 2 × ∠ACB**). Radii **OA, OB, OC** split it into isosceles triangles giving **2(α + β)** at **O**!",
      "who": "ananya"
     },
     {
      "id": "semi",
-     "start": 395.612,
-     "end": 406.023,
+     "start": 396.252,
+     "end": 406.663,
      "cap": "**Surd:** Theorem 2: **The angle in a semicircle is 90°**! A diameter gives **180°** at **O**, halving to **90°** at the circumference!",
      "who": "surd"
     },
     {
      "id": "same",
-     "start": 406.323,
-     "end": 415.219,
+     "start": 406.963,
+     "end": 415.859,
      "cap": "**Gradient:** Theorem 3: **Angles in the same segment are equal** — NEVER \"bowtie rule\"! Theatre seats along a circular arc all share the same viewing angle to stage chord **AB**!",
      "who": "grad"
     },
     {
      "id": "cyclic",
-     "start": 415.519,
-     "end": 426.271,
+     "start": 416.159,
+     "end": 426.911,
      "cap": "**Dr Tan:** Theorem 4: a **cyclic quadrilateral** has **all four** vertices on the circle — **opposite angles of a cyclic quadrilateral sum to 180°**!",
      "who": "dr_tan"
     },
     {
      "id": "arrow",
-     "start": 426.571,
-     "end": 437.557,
-     "cap": "**Bound:** Arrowhead trap! If **O** is at the **centre**, **OABC** is NOT cyclic! Never add **∠AOB + ∠ACB = 180°** — obtuse **∠ACB** on the minor arc is half the **reflex** angle **360° − ∠AOB**!",
+     "start": 427.211,
+     "end": 438.176,
+     "cap": "**Bound:** Arrowhead trap! If **O** is at the **centre**, **OACB** is NOT cyclic! Never add **∠AOB + ∠ACB = 180°** — obtuse **∠ACB** on the minor arc is half the **reflex** angle **360° − ∠AOB**!",
      "who": "bound"
     },
     {
      "id": "chain1",
-     "start": 437.857,
-     "end": 453.26,
+     "start": 438.476,
+     "end": 453.879,
      "cap": "**Ananya:** Worked proof: **A, C, B, D** on circle centre **O**, **∠OAB = 32°** (**C** major, **D** minor). **OA = OB** (radii are equal), so **∠OBA = 32°** and **∠AOB = 180° − 64° = 116°**!",
      "who": "ananya"
     },
     {
      "id": "chain2",
-     "start": 453.56,
-     "end": 471.779,
+     "start": 454.179,
+     "end": 472.398,
      "cap": "**Dr Tan:** Then **∠ACB = 116° ÷ 2 = 58°** (the angle at the centre is twice the angle at the circumference), and **∠ADB = 180° − 58° = 122°** (opposite angles of a cyclic quadrilateral sum to 180°)!",
      "who": "dr_tan"
     }
@@ -323,62 +323,62 @@
    "title": "Tangents, alt. segment & chords",
    "short": "Circle Thms II",
    "card": true,
-   "start": 472.679,
-   "end": 584.039,
+   "start": 473.298,
+   "end": 584.658,
    "lines": [
     {
      "id": "tanrad",
-     "start": 474.479,
-     "end": 488.239,
+     "start": 475.098,
+     "end": 488.858,
      "cap": "**Dr Tan:** A **tangent** grazes a circle at one contact point. Theorem 5: **A tangent to a circle is perpendicular to the radius at the point of contact** (**90°**) — like GPS signals grazing Earth's horizon!",
      "who": "dr_tan"
     },
     {
      "id": "twotan",
-     "start": 488.539,
-     "end": 504.624,
+     "start": 489.158,
+     "end": 505.243,
      "cap": "**Ananya:** Theorem 6: **Tangents from an external point are equal in length** (**PA = PB**). So **△PAB** is isosceles, and kite **OAPB** has two **90°** corners so **∠AOB + ∠APB = 180°**!",
      "who": "ananya"
     },
     {
      "id": "altseg",
-     "start": 504.924,
-     "end": 517.724,
+     "start": 505.543,
+     "end": 518.343,
      "cap": "**Surd:** Theorem 7: the **alternate segment theorem**! The angle between a tangent and chord equals the angle subtended by that chord in the **alternate** (opposite) **segment**: **∠BAT = ∠ACB**!",
      "who": "surd"
     },
     {
      "id": "altpf",
-     "start": 518.024,
-     "end": 533.277,
+     "start": 518.643,
+     "end": 533.896,
      "cap": "**Dr Tan:** Proof: diameter **AD ⊥ TA** gives **∠DAB = 90° − x**, semicircle **∠ABD = 90°**, so **∠ADB = x = ∠ACB**! Quote **alternate segment theorem** — never \"tangent-triangle rule\"!",
      "who": "dr_tan"
     },
     {
      "id": "chords",
-     "start": 533.577,
-     "end": 543.497,
+     "start": 534.196,
+     "end": 544.116,
      "cap": "**Gradient:** Now three **length** rules — lengths, NOT angles! Chords **AB** and **CD** crossing **inside** at **P** obey **AP × PB = CP × PD** by similar triangles.",
      "who": "grad"
     },
     {
      "id": "secants",
-     "start": 543.797,
-     "end": 558.773,
+     "start": 544.416,
+     "end": 559.392,
      "cap": "**Bound:** A **secant** cuts through the circle at two points. Outside at **P**, use **Out × Whole = Out × Whole**: **PA × PB = PC × PD**, and **PT² = PA × PB** (**PB = PA + AB**)!",
      "who": "bound"
     },
     {
      "id": "exts",
-     "start": 559.073,
-     "end": 574.967,
+     "start": 559.692,
+     "end": 575.586,
      "cap": "**Ananya:** Worked example: tangent **PT = 6 cm**, secant **PAB** has **PA = 4 cm**. Find chord **AB**: **6² = 4 × PB**, so **36 = 4 × PB**, giving whole secant **PB = 9 cm**!",
      "who": "ananya"
     },
     {
      "id": "exsub",
-     "start": 575.267,
-     "end": 583.139,
+     "start": 575.886,
+     "end": 583.758,
      "cap": "**Bound:** DON'T STOP AT **9**! The question asked for chord **AB** inside the circle: **AB = PB − PA = 9 − 4 = 5 cm**!",
      "who": "bound"
     }
@@ -389,62 +389,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 584.039,
-   "end": 668.839,
+   "start": 584.658,
+   "end": 669.544,
    "lines": [
     {
      "id": "intro",
-     "start": 585.839,
-     "end": 592.004,
+     "start": 586.458,
+     "end": 592.623,
      "cap": "**Dr Tan:** Final buzzer in Room M9 — three memory hooks and six Edexcel 4MA1 traps.",
      "who": "dr_tan"
     },
     {
      "id": "hooks",
-     "start": 592.304,
-     "end": 605.872,
+     "start": 592.923,
+     "end": 606.491,
      "cap": "**Ananya:** Hook 1: **Crust + Two Cuts** (**Arc + 2r**). Hook 2: **1D → k, 2D → k², 3D → k³** (**Cross the k-Bridge**). Hook 3: **Out × Whole = Out × Whole**!",
      "who": "ananya"
     },
     {
      "id": "t1",
-     "start": 606.172,
-     "end": 613.617,
+     "start": 606.791,
+     "end": 614.236,
      "cap": "**Bound:** Trap 1: forgetting **+ 2r** on sector perimeter, or using **3.14** mid-working so **3 s.f.** drifts!",
      "who": "bound"
     },
     {
      "id": "t2",
-     "start": 613.917,
-     "end": 624.691,
+     "start": 614.536,
+     "end": 625.31,
      "cap": "**Surd:** Trap 2: calling solid hemisphere total SA **2πr²** instead of **3πr²**, or using vertical **h** instead of slant **l** in **πrl**!",
      "who": "surd"
     },
     {
      "id": "t3",
-     "start": 624.991,
-     "end": 637.535,
+     "start": 625.61,
+     "end": 638.154,
      "cap": "**Dr Tan:** Trap 3: plugging **(H − h)** into one cone formula for a frustum! Draw the ghost cone, use **r/R = h/H**, and subtract volumes.",
      "who": "dr_tan"
     },
     {
      "id": "t4",
-     "start": 637.835,
-     "end": 646.432,
+     "start": 638.454,
+     "end": 647.051,
      "cap": "**Gradient:** Trap 4: multiplying volume by **k** or **k²**! Cross linear **k** first (**√** from area, **∛** from volume), then cube for **k³**!",
      "who": "grad"
     },
     {
      "id": "t5",
-     "start": 646.732,
-     "end": 658.145,
-     "cap": "**Ananya:** Trap 5: writing \"bowtie rule\" or \"Z-angle\", omitting **radii are equal**, confusing alternate segment with **90°** tangent, or calling arrowhead **OABC** cyclic!",
+     "start": 647.351,
+     "end": 658.85,
+     "cap": "**Ananya:** Trap 5: writing \"bowtie rule\" or \"Z-angle\", omitting **radii are equal**, confusing alternate segment with **90°** tangent, or calling arrowhead **OACB** cyclic!",
      "who": "ananya"
     },
     {
      "id": "t6",
-     "start": 658.445,
-     "end": 667.939,
+     "start": 659.15,
+     "end": 668.644,
      "cap": "**Bound:** Trap 6: using **PA × AB** instead of **PA × PB**, or stopping at **PB = 9** instead of chord **AB = 5 cm**!",
      "who": "bound"
     }
@@ -455,109 +455,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 668.839,
-   "end": 814.331,
+   "start": 669.544,
+   "end": 815.036,
    "lines": [
     {
      "id": "intro",
-     "start": 670.639,
-     "end": 677.785,
+     "start": 671.344,
+     "end": 678.49,
      "cap": "**Ananya:** Five rapid-fire IGCSE Higher questions! Say each answer out loud before the timer finishes.",
      "who": "ananya"
     },
     {
      "id": "q1",
-     "start": 678.085,
-     "end": 686.704,
+     "start": 678.79,
+     "end": 687.409,
      "cap": "**Dr Tan:** Sector radius **6 cm**, angle **120°**. Find its exact **perimeter** in terms of **π**.",
      "who": "dr_tan"
     },
     {
      "id": "a1",
-     "start": 691.004,
-     "end": 696.252,
+     "start": 691.709,
+     "end": 696.957,
      "cap": "**Ananya:** **12 + 4π cm**! Arc **(120/360) × 2π(6) = 4π cm**, plus two radii **12 cm**!",
      "who": "ananya"
     },
     {
      "id": "q2",
-     "start": 696.552,
-     "end": 707.837,
+     "start": 697.257,
+     "end": 708.542,
      "cap": "**Surd:** Solid cone **r = 5 cm**, **h = 12 cm**: find exact **total** SA, plus the total SA of a solid hemisphere.",
      "who": "surd"
     },
     {
      "id": "a2",
-     "start": 712.137,
-     "end": 720.841,
+     "start": 712.842,
+     "end": 721.546,
      "cap": "**Surd:** **90π cm²** (**l = 13**, **65π + 25π**), and solid hemisphere total SA = **3πr²**!",
      "who": "surd"
     },
     {
      "id": "q3",
-     "start": 721.141,
-     "end": 729.867,
+     "start": 721.846,
+     "end": 730.572,
      "cap": "**Gradient:** Two similar bottles hold **160 ml** and **540 ml**. Smaller height is **12 cm**; find the larger height.",
      "who": "grad"
     },
     {
      "id": "a3",
-     "start": 734.167,
-     "end": 740.183,
+     "start": 734.872,
+     "end": 740.888,
      "cap": "**Gradient:** **18 cm**! **k³ = 540/160 = 27/8**, so **k = 3/2**, giving **12 × 3/2 = 18 cm**!",
      "who": "grad"
     },
     {
      "id": "q4",
-     "start": 740.483,
-     "end": 752.024,
+     "start": 741.188,
+     "end": 752.729,
      "cap": "**Dr Tan:** Circle centre **O**, **P, Q, R** on circumference (**Q** major arc), **∠PQR = 67°**. Find **∠OPR** and state two reasons.",
      "who": "dr_tan"
     },
     {
      "id": "a4",
-     "start": 756.324,
-     "end": 767.353,
+     "start": 757.029,
+     "end": 768.058,
      "cap": "**Ananya:** **23°**! **∠POR = 134°** (centre = 2 × circumference); **OP = OR** (radii equal), so **(180° − 134°) ÷ 2 = 23°**!",
      "who": "ananya"
     },
     {
      "id": "q5",
-     "start": 767.653,
-     "end": 779.387,
+     "start": 768.358,
+     "end": 780.092,
      "cap": "**Bound:** Chords **AB, CD** cross inside at **P**: **AP = 6 cm**, **PB = 8 cm**, **CP = 4 cm**. Find **PD**, and name the tangent-chord theorem!",
      "who": "bound"
     },
     {
      "id": "a5",
-     "start": 783.687,
-     "end": 789.276,
+     "start": 784.392,
+     "end": 789.981,
      "cap": "**Surd:** **PD = 12 cm** (**6 × 8 = 4 × PD ⇒ 48 = 4 × PD**), and the **alternate segment theorem**!",
      "who": "surd"
     },
     {
      "id": "outro",
-     "start": 789.576,
-     "end": 795.827,
+     "start": 790.281,
+     "end": 796.532,
      "cap": "**Ananya:** How many did you nail? Head to **Practise** now for skill drills and IGCSE exam questions!",
      "who": "ananya"
     },
     {
      "id": "sting1",
-     "start": 796.127,
-     "end": 802.271,
+     "start": 796.832,
+     "end": 802.976,
      "cap": "**Dr Tan:** Court is adjourned, Ananya. Let's inspect your redrafted mock — and that frustum coffee cup.",
      "who": "dr_tan"
     },
     {
      "id": "sting2",
-     "start": 802.571,
-     "end": 813.131,
+     "start": 803.276,
+     "end": 813.836,
      "cap": "**Surd:** Exact **468π cm³**, solid hemisphere **3πr²**, and \"angles in the same segment are equal\" — zero bowties! **Q.E.D.!**",
      "who": "surd"
     }
    ]
   }
  ],
- "total": 814.331
+ "total": 815.036
 }

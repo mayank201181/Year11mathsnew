@@ -29,24 +29,24 @@ scene('vectors', S => {
   E('rect', { x: -16, y: -136, width: 348, height: 292, rx: 16, fill: 'rgba(30,41,59,0.9)', stroke: YM11.violet, 'stroke-width': 3 }, magBox);
   T(magBox, 158, -98, 'MAGNITUDE  |v| = √(x² + y²)', { size: 19, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Right triangle for (3, -4)
-  E('line', { x1: 36, y1: -56, x2: 146, y2: -56, stroke: '#56D69B', 'stroke-width': 4, 'stroke-dasharray': '6 4' }, magBox);
-  E('line', { x1: 146, y1: -56, x2: 146, y2: 52, stroke: '#FB7185', 'stroke-width': 4, 'stroke-dasharray': '6 4' }, magBox);
-  const magArr = arrow(magBox, 36, -56, 146, 52, { color: '#FFE45C', width: 5, head: 16 });
+  E('line', { x1: 50, y1: -56, x2: 131, y2: -56, stroke: '#56D69B', 'stroke-width': 4, 'stroke-dasharray': '6 4' }, magBox);
+  E('line', { x1: 131, y1: -56, x2: 131, y2: 52, stroke: '#FB7185', 'stroke-width': 4, 'stroke-dasharray': '6 4' }, magBox);
+  const magArr = arrow(magBox, 50, -56, 131, 52, { color: '#FFE45C', width: 5, head: 16 });
   T(magBox, 91, -68, '+3', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(magBox, 174, 2, '−4', { size: 20, weight: 800, anchor: 'start', fill: '#FB7185' });
+  T(magBox, 141, 4, '−4', { size: 20, weight: 800, anchor: 'start', fill: '#FB7185' });
   T(magBox, 245, -18, '(−4)² = +16', { size: 20, weight: 800, anchor: 'middle', fill: '#86EFAC' });
   T(magBox, 158, 96, '√(3² + (−4)²) = √(9 + 16)', { size: 21, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(magBox, 158, 134, '|v| = √25 = 5', { size: 27, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
   /* Beat 2: Reverse & Scalar Multiples */
   const revPanel = ep8Panel(d.fg, 710, 390, 'REVERSE & SCALAR MULTIPLES', { stroke: YM11.gold });
-  const rA1 = arrow(revPanel, -270, -70, -70, -110, { color: '#38BDF8', width: 6, head: 18 });
+  const rA1 = arrow(revPanel, -240, -72, -110, -98, { color: '#38BDF8', width: 6, head: 18 });
   T(revPanel, -170, -116, 'AB = a', { size: 23, weight: 800, anchor: 'middle', fill: '#38BDF8' });
-  const rA2 = arrow(revPanel, -70, -10, -270, 30, { color: '#FB7185', width: 6, head: 18 });
+  const rA2 = arrow(revPanel, -110, -2, -240, 24, { color: '#FB7185', width: 6, head: 18 });
   T(revPanel, -170, 52, 'BA = −AB = −a', { size: 23, weight: 800, anchor: 'middle', fill: '#FDA4AF' });
-  const rA3 = arrow(revPanel, 10, -68, 290, -124, { color: '#56D69B', width: 6, head: 18 });
+  const rA3 = arrow(revPanel, 20, -58, 280, -110, { color: '#56D69B', width: 6, head: 18 });
   T(revPanel, 150, -122, '2a  (parallel, 2× length)', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  const rA4 = arrow(revPanel, 255, 8, 45, 50, { color: '#FFE45C', width: 6, head: 18 });
+  const rA4 = arrow(revPanel, 247, 8, 52, 47, { color: '#FFE45C', width: 6, head: 18 });
   T(revPanel, 150, 74, '−1.5a  (parallel, opposite)', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   E('rect', { x: -315, y: 106, width: 630, height: 62, rx: 14, fill: 'rgba(30,41,59,0.9)', stroke: YM11.gold, 'stroke-width': 2.5 }, revPanel);
   T(revPanel, 0, 145, 'k·a  is PARALLEL to  a   (length |k| times as long)', { size: 22, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
@@ -104,7 +104,7 @@ scene('vectors', S => {
   // O=(-325, 165), A=(-235, -90), B=(-55, 165)
   // P = A + (2/5)(B - A) = (-235 + 72, -90 + 102) = (-163, 12)
   // Direction OP = (162, -153). To fit Q nicely inside diagram, plot Q at O + 1.9 * OP = (-17, -126) labelled "OQ = 3 OP"
-  const cO = [-325, 146], cA = [-235, -96], cB = [-55, 146], cP = [-163, 1], cQ = [-17, -128];
+  const cO = [-325, 146], cA = [-267, -6], cB = [-155, 146], cP = [-222, 55], cQ = [-17, -128];
 
   const cOA = arrow(colPanel, cO[0], cO[1], cA[0], cA[1], { color: '#38BDF8', width: 4.5, head: 15 });
   const cOB = arrow(colPanel, cO[0], cO[1], cB[0], cB[1], { color: '#38BDF8', width: 4.5, head: 15 });
@@ -117,7 +117,7 @@ scene('vectors', S => {
   const oHalo = E('circle', { cx: cO[0], cy: cO[1], r: 28, fill: glow('#FFE45C') }, colPanel);
   const oRing = E('circle', { cx: cO[0], cy: cO[1], r: 18, fill: 'none', stroke: '#FFE45C', 'stroke-width': 4 }, colPanel);
 
-  [[cO, 'O', -345, 166, '#FFE45C'], [cA, 'A', -245, -112, '#FFFFFF'], [cB, 'B', -34, 158, '#FFFFFF']].forEach(([pt, lbl, lx, ly, col]) => {
+  [[cO, 'O', -345, 166, '#FFE45C'], [cA, 'A', -274, -20, '#FFFFFF'], [cB, 'B', -136, 158, '#FFFFFF']].forEach(([pt, lbl, lx, ly, col]) => {
     E('circle', { cx: pt[0], cy: pt[1], r: 6.5, fill: col, stroke: '#0D1528', 'stroke-width': 2 }, colPanel);
     T(colPanel, lx, ly, lbl, { size: 22, weight: 800, anchor: 'middle', fill: col });
   });
@@ -129,8 +129,8 @@ scene('vectors', S => {
   E('circle', { cx: cQ[0], cy: cQ[1], r: 8, fill: '#FFE45C', stroke: '#FFFFFF', 'stroke-width': 2.5 }, dotQ);
   T(dotQ, cQ[0] + 12, cQ[1] - 4, 'Q', { size: 23, weight: 800, anchor: 'start', fill: '#FFE45C' });
 
-  T(colPanel, -296, 26, 'a', { size: 23, weight: 800, anchor: 'middle', fill: '#38BDF8' });
-  T(colPanel, -190, 174, 'b', { size: 23, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  T(colPanel, -314, 66, 'a', { size: 23, weight: 800, anchor: 'middle', fill: '#38BDF8' });
+  T(colPanel, -236, 174, 'b', { size: 23, weight: 800, anchor: 'middle', fill: '#38BDF8' });
   const sharedTag = chip(colPanel, 'SHARED POINT O!', { size: 17, fill: '#B45309', stroke: '#FFE45C', sw: 2.5, color: '#FFFFFF' });
   tr(sharedTag, -238, 204);
 
@@ -151,7 +151,7 @@ scene('vectors', S => {
   });
 
   /* Beat 6: P + P hook & Real-World */
-  const cReal = ym11Card(d.fg, '**HOOK:  P + P = Parallel + Point**\n1. Show scalar multiple **OQ = k · OP** (parallel).\n2. Name the **common point O**!\n\n**Real world:** Aircraft add airspeed + crosswind nose-to-tail; ray-tracers test collinear hits using **OP = a + t(b − a)**.', {
+  const cReal = ym11Card(d.fg, '**HOOK:  P + P = Parallel + Point**\n1. Show scalar multiple **OQ = k · OP** (parallel).\n2. Name the **common point O**!\n\n**Real world:** Pilots add air velocity + wind velocity nose-to-tail; ray-tracers test collinear hits using **OP = a + t(b − a)**.', {
     w: 710, size: 25, stroke: '#56D69B', boldFill: '#FFE45C', tab: 'PARALLEL + POINT', tabCol: '#047857',
   });
 

@@ -94,7 +94,7 @@ scene('factorise', S => {
     T(signTbl, -315, ry + 8, cond, { size: 22, weight: 800, fill: col });
     T(signTbl, -142, ry + 8, desc, { size: 21, weight: 700, fill: '#F8FAFC', boldFill: col, font: FB });
   });
-  T(signTbl, 0, 148, 'Mentally expand your brackets — 5 seconds secures full marks!', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
+  T(signTbl, 0, 148, 'Mentally expand your brackets — 5 seconds catches sign slips!', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B', font: FB });
 
   /* Shots */
   d.shot(0, { set: 'room', cast: { dr_tan: { x: 195, y: 490, s: 0.92, mood: 'happy' } } })

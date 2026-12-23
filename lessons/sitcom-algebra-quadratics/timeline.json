@@ -133,7 +133,7 @@
    "short": "Factorising",
    "card": true,
    "start": 157.523,
-   "end": 257.576,
+   "end": 257.598,
    "lines": [
     {
      "id": "check",
@@ -187,8 +187,8 @@
     {
      "id": "foil",
      "start": 246.287,
-     "end": 256.676,
-     "cap": "**Dr Tan:** If **ac > 0**, both split numbers share the sign of **b**; if **ac < 0**, opposite signs. Mentally expand your brackets — five seconds secures full marks!",
+     "end": 256.698,
+     "cap": "**Dr Tan:** If **ac > 0**, both split numbers share the sign of **b**; if **ac < 0**, opposite signs. Mentally expand your brackets — five seconds catches sign slips!",
      "who": "dr_tan"
     }
    ]
@@ -198,69 +198,69 @@
    "title": "Completing the square & turning points",
    "short": "Complete square",
    "card": true,
-   "start": 257.576,
-   "end": 366.463,
+   "start": 257.598,
+   "end": 366.485,
    "lines": [
     {
      "id": "disc",
-     "start": 259.376,
-     "end": 273.499,
+     "start": 259.398,
+     "end": 273.521,
      "cap": "**Dr Tan:** **Completing the square** rewrites **ax² + bx + c** into **a(x + p)² + q** so **x** appears **once only**. Why can **x² − 6x + 13 = (x − 3)² + 4** NEVER drop below **4**?",
      "who": "dr_tan"
     },
     {
      "id": "nonneg",
-     "start": 273.799,
-     "end": 285.937,
+     "start": 273.821,
+     "end": 285.959,
      "cap": "**Ananya:** Any real square is never negative! **(x − 3)² ≥ 0**, hitting **0** at **x = 3**. So **(x − 3)² + 4 ≥ 4 > 0** always — minimum **4** at **(3, 4)**!",
      "who": "ananya"
     },
     {
      "id": "geom",
-     "start": 286.237,
-     "end": 296.541,
+     "start": 286.259,
+     "end": 296.563,
      "cap": "**Surd:** For **a = 1**, halve **b** and subtract the extra square: **(x + b/2)² − (b/2)² + c** — geometrically filling the missing **(b/2)²** corner square!",
      "who": "surd"
     },
     {
      "id": "lies",
-     "start": 296.841,
-     "end": 308.425,
+     "start": 296.863,
+     "end": 308.447,
      "cap": "**Gradient:** Every parabola turns at its **turning point** (or **vertex**) on its mirror line, the **axis of symmetry**. Hook: **“Inside LIES, Outside TELLS THE TRUTH”** — **a(x + p)² + q** gives vertex **(−p, q)** on **x = −p**!",
      "who": "grad"
     },
     {
      "id": "case2",
-     "start": 308.725,
-     "end": 321.269,
+     "start": 308.747,
+     "end": 321.291,
      "cap": "**Dr Tan:** When **a > 1**, factor **a** from the **first two terms ONLY** inside an outer shield! **2x² − 12x + 11 = 2((x − 3)² − 9) + 11 = 2(x − 3)² − 18 + 11 = 2(x − 3)² − 7**!",
      "who": "dr_tan"
     },
     {
      "id": "parab1",
-     "start": 321.569,
-     "end": 334.071,
+     "start": 321.591,
+     "end": 334.093,
      "cap": "**Gradient:** Watch **y = 2(x − 3)² − 7** lock in! Positive **a** gives a U-shape, **minimum (3, −7)** on **x = 3**. On **2x² + 12x + 7**, remember **2(−9) + 7 = −11**, NOT **−2**!",
      "who": "grad"
     },
     {
      "id": "case3",
-     "start": 334.371,
-     "end": 347.085,
+     "start": 334.393,
+     "end": 347.107,
      "cap": "**Ananya:** For **a < 0**, like **7 + 8x − 2x²**, factor **−2** from the **x**-terms — flip the sign! **−2(x² − 4x) + 7 = −2((x − 2)² − 4) + 7 = 15 − 2(x − 2)²**!",
      "who": "ananya"
     },
     {
      "id": "parab2",
-     "start": 347.385,
-     "end": 354.873,
+     "start": 347.407,
+     "end": 354.895,
      "cap": "**Gradient:** Negative **a** flips the parabola upside down! Subtracting **2(x − 2)² ≥ 0** makes **15 − 2(x − 2)²** peak at **x = 2**: **maximum (2, 15)**!",
      "who": "grad"
     },
     {
      "id": "fountain",
-     "start": 355.173,
-     "end": 365.563,
+     "start": 355.195,
+     "end": 365.585,
      "cap": "**Bound:** Real fountain arcs skip calculus! **h(t) = −5t² + 20t + 1.5** completes to **21.5 − 5(t − 2)²** — peak height **21.5 m** at **t = 2 s**!",
      "who": "bound"
     }
@@ -271,62 +271,62 @@
    "title": "Simplifying & combining algebraic fractions",
    "short": "Alg. fractions",
    "card": true,
-   "start": 366.463,
-   "end": 467.775,
+   "start": 366.485,
+   "end": 467.797,
    "lines": [
     {
      "id": "crime",
-     "start": 368.263,
-     "end": 381.063,
+     "start": 368.285,
+     "end": 381.085,
      "cap": "**Ananya:** Back to **(x² + 5x + 6) ÷ (x² − 4)**. At **x = 4**, the true value is **42 ÷ 12 = 7/2**, whereas crossing out **x²** gave **−13/2**!",
      "who": "ananya"
     },
     {
      "id": "married",
-     "start": 381.363,
-     "end": 392.157,
+     "start": 381.385,
+     "end": 392.179,
      "cap": "**Surd:** Hook: **“Married by +, Divorced by ×”**! Terms joined by **+** or **−** stay glued — so **(x + 3) ÷ x** CANNOT cancel **x**! Only multiplied **factors** cancel!",
      "who": "surd"
     },
     {
      "id": "machine",
-     "start": 392.457,
-     "end": 408.735,
+     "start": 392.479,
+     "end": 408.757,
      "cap": "**Dr Tan:** Run it through the **Factor-Before-Cancel Machine**! Factorise top and bottom: **((x + 2)(x + 3)) ÷ ((x − 2)(x + 2))**. Cancel whole bracket **(x + 2)** to get **(x + 3) ÷ (x − 2)** — **7/2** at **x = 4**!",
      "who": "dr_tan"
     },
     {
      "id": "rev",
-     "start": 409.035,
-     "end": 419.168,
+     "start": 409.057,
+     "end": 419.19,
      "cap": "**Gradient:** Extract numbers first: **(3x² − 12) ÷ (x² + 5x + 6) = 3(x − 2) ÷ (x + 3)**. And spot **reversed subtraction**: **b − a = −(a − b)**, so **(3 − x) ÷ (x − 3) = −1**!",
      "who": "grad"
     },
     {
      "id": "div_ex",
-     "start": 419.468,
-     "end": 430.519,
+     "start": 419.49,
+     "end": 430.541,
      "cap": "**Ananya:** Dividing fractions? Flip, multiply, and factorise FIRST! **((2x − 1)(x + 3)) ÷ ((x − 3)(x + 3)) × (x + 4) ÷ (2x − 1)** cancels **(x + 3)** and **(2x − 1)** to leave **(x + 4) ÷ (x − 3)**!",
      "who": "ananya"
     },
     {
      "id": "lcd",
-     "start": 430.819,
-     "end": 446.072,
+     "start": 430.841,
+     "end": 446.094,
      "cap": "**Dr Tan:** Subtracting **4 ÷ (x − 2) − (x + 18) ÷ (x² + x − 6)**? Factorise **x² + x − 6 = (x − 2)(x + 3)** FIRST! It already contains **(x − 2)** — your **lowest common denominator (LCD)**!",
      "who": "dr_tan"
     },
     {
      "id": "sub_num",
-     "start": 446.372,
-     "end": 455.759,
+     "start": 446.394,
+     "end": 455.781,
      "cap": "**Bound:** Scale **4 ÷ (x − 2)** by **(x + 3)** and bracket the subtracted numerator: **(4(x + 3) − (x + 18)) ÷ ((x − 2)(x + 3))**. Expanding gives **4x + 12 − x − 18 = 3x − 6**!",
      "who": "bound"
     },
     {
      "id": "final_c",
-     "start": 456.059,
-     "end": 466.875,
+     "start": 456.081,
+     "end": 466.897,
      "cap": "**Ananya:** NEVER stop one line early on a 4-mark question! Factor **3x − 6 = 3(x − 2)**, cancel **(x − 2)**, and collapse it to **3 ÷ (x + 3)**!",
      "who": "ananya"
     }
@@ -337,69 +337,69 @@
    "title": "Changing the subject & algebraic proof",
    "short": "Subject & proof",
    "card": true,
-   "start": 467.775,
-   "end": 579.093,
+   "start": 467.797,
+   "end": 579.52,
    "lines": [
     {
      "id": "subj_bad",
-     "start": 469.575,
-     "end": 480.775,
-     "cap": "**Dr Tan:** Make **x** the **subject** — isolated alone on one side — of **y = (3x − 5) ÷ (2x + 1)**. Stopping at **x = (2xy + y + 5) ÷ 3** gets **ZERO** marks: **x** is on BOTH sides!",
+     "start": 469.597,
+     "end": 481.202,
+     "cap": "**Dr Tan:** Make **x** the **subject** — isolated alone on one side — of **y = (3x − 5) ÷ (2x + 1)**. Stopping at **x = (2xy + y + 5) ÷ 3** loses the **final** marks: **x** is on BOTH sides!",
      "who": "dr_tan"
     },
     {
      "id": "cffd",
-     "start": 481.075,
-     "end": 493.917,
+     "start": 481.502,
+     "end": 494.344,
      "cap": "**Ananya:** Run **CFFD — Clear, Collect, Factorise, Divide**! 1. **Clear**: **2xy + y = 3x − 5**. 2. **Collect** all **x**-terms together: **y + 5 = 3x − 2xy**.",
      "who": "ananya"
     },
     {
      "id": "cffd2",
-     "start": 494.217,
-     "end": 507.444,
+     "start": 494.644,
+     "end": 507.871,
      "cap": "**Gradient:** 3. **Factorise** out **x**: **y + 5 = x(3 − 2y)**. 4. **Divide**: **x = (y + 5) ÷ (3 − 2y)** — or **(−y − 5) ÷ (2y − 3)**! Lens optics **1/u + 1/v = 1/f → v = uf ÷ (u − f)** works identically!",
      "who": "grad"
     },
     {
      "id": "proof_why",
-     "start": 507.744,
-     "end": 516.917,
+     "start": 508.171,
+     "end": 517.344,
      "cap": "**Dr Tan:** Now **algebraic proof**! Testing **1, 3, 5** proves NOTHING — use an integer variable **n** so one piece of algebra proves **infinitely many** cases at once!",
      "who": "dr_tan"
     },
     {
      "id": "parity",
-     "start": 517.217,
-     "end": 530.977,
+     "start": 517.644,
+     "end": 531.404,
      "cap": "**Bound:** Parity toolkit for integers **n, m**: **even = 2n**, **odd = 2n + 1**, consecutive odds jump by **2** (**2n − 1, 2n + 1** — NEVER **2n + 2**!), and two **unrelated** evens need **2m** and **2n**!",
      "who": "bound"
     },
     {
      "id": "blk1",
-     "start": 531.277,
-     "end": 541.453,
+     "start": 531.704,
+     "end": 541.88,
      "cap": "**Ananya:** Prove the difference of squares of any two consecutive odd integers is a **multiple of 8**! Let them be **2n − 1** and **2n + 1**, forming **(2n + 1)² − (2n − 1)²**!",
      "who": "ananya"
     },
     {
      "id": "blk2",
-     "start": 541.753,
-     "end": 553.935,
+     "start": 542.18,
+     "end": 554.362,
      "cap": "**Surd:** Watch the expansion blocks! **(4n² + 4n + 1) − (4n² − 4n + 1)**. Inside protective brackets, **4n²** cancels, **1** cancels, and **4n − (−4n) = 8n**!",
      "who": "surd"
     },
     {
      "id": "conclude",
-     "start": 554.235,
-     "end": 565.264,
+     "start": 554.662,
+     "end": 565.691,
      "cap": "**Dr Tan:** End with a sentence: **“Since n is an integer, 8n is a multiple of 8.”** And if you reach **8n + 8**, explicitly factor out **8(n + 1)** first!",
      "who": "dr_tan"
     },
     {
      "id": "counter",
-     "start": 565.564,
-     "end": 578.193,
+     "start": 565.991,
+     "end": 578.62,
      "cap": "**Bound:** To **disprove** “**n² + n + 41** is always prime”, ONE **counterexample** — a number breaking the rule — suffices! At **n = 41**: **41² + 41 + 41 = 41 × 43**, composite!",
      "who": "bound"
     }
@@ -410,62 +410,62 @@
    "title": "Save yourself some marks",
    "short": "★",
    "card": true,
-   "start": 579.093,
-   "end": 662.891,
+   "start": 579.52,
+   "end": 663.318,
    "lines": [
     {
      "id": "intro",
-     "start": 580.893,
-     "end": 589.341,
+     "start": 581.32,
+     "end": 589.768,
      "cap": "**Dr Tan:** Final whistle in Room M9 — three memory hooks and six Edexcel 4MA1 traps that cost easy algebra marks.",
      "who": "dr_tan"
     },
     {
      "id": "hooks",
-     "start": 589.641,
-     "end": 600.201,
+     "start": 590.068,
+     "end": 600.628,
      "cap": "**Ananya:** Hook 1: **Inside LIES, Outside TELLS THE TRUTH** for **(−p, q)**. Hook 2: **Married by +, Divorced by ×**. Hook 3: **CFFD — Clear, Collect, Factorise, Divide**!",
      "who": "ananya"
     },
     {
      "id": "t1",
-     "start": 600.501,
-     "end": 610.848,
+     "start": 600.928,
+     "end": 611.275,
      "cap": "**Surd:** Trap 1: **(3x − 4)² = 9x² − 24x + 16** (NEVER **9x² − 16**!), and ALWAYS keep protective brackets on subtracted expansions!",
      "who": "surd"
     },
     {
      "id": "t2",
-     "start": 611.148,
-     "end": 620.129,
+     "start": 611.575,
+     "end": 620.556,
      "cap": "**Ananya:** Trap 2: **“Factorise fully”** means common factors FIRST — **2(3x − 2)(x + 2)**, not **(6x − 4)(x + 2)** — and **A² + B²** never factorises!",
      "who": "ananya"
     },
     {
      "id": "t3",
-     "start": 620.429,
-     "end": 631.48,
+     "start": 620.856,
+     "end": 631.907,
      "cap": "**Gradient:** Trap 3: multiply **a** through BOTH parts! **2x² + 12x + 7 = 2(x + 3)² − 11** (not **−2**!), flip signs when factoring **−2**, and read **(x − 4)² − 5** as vertex **(4, −5)**!",
      "who": "grad"
     },
     {
      "id": "t4",
-     "start": 631.78,
-     "end": 640.591,
+     "start": 632.207,
+     "end": 641.018,
      "cap": "**Bound:** Trap 4: never cancel across **+** or **−**, bracket subtracted numerators (**5 − (x + 3) = 2 − x**), factor denominators for LCD, and check for a final cancel!",
      "who": "bound"
     },
     {
      "id": "t5",
-     "start": 640.891,
-     "end": 648.101,
+     "start": 641.318,
+     "end": 648.528,
      "cap": "**Dr Tan:** Trap 5: never leave the target letter on both sides — collect all **x**-terms together and **factorise out x**!",
      "who": "dr_tan"
     },
     {
      "id": "t6",
-     "start": 648.401,
-     "end": 661.991,
+     "start": 648.828,
+     "end": 662.418,
      "cap": "**Surd:** Trap 6: testing **1, 3, 5** proves nothing! Consecutive odds are **2n − 1, 2n + 1**, unrelated evens are **2m, 2n**, and factor **8(n + 1)** plus a conclusion!",
      "who": "surd"
     }
@@ -476,109 +476,109 @@
    "title": "Quick-fire quiz",
    "short": "?",
    "card": true,
-   "start": 662.891,
-   "end": 798.036,
+   "start": 663.318,
+   "end": 798.463,
    "lines": [
     {
      "id": "intro",
-     "start": 664.691,
-     "end": 671.496,
+     "start": 665.118,
+     "end": 671.923,
      "cap": "**Ananya:** Five rapid-fire IGCSE Higher questions! Say each answer out loud before the timer finishes.",
      "who": "ananya"
     },
     {
      "id": "q1",
-     "start": 671.796,
-     "end": 678.751,
+     "start": 672.223,
+     "end": 679.178,
      "cap": "**Dr Tan:** Expand and simplify **(2x + 3)² − (x − 4)²**.",
      "who": "dr_tan"
     },
     {
      "id": "a1",
-     "start": 683.051,
-     "end": 689.216,
+     "start": 683.478,
+     "end": 689.643,
      "cap": "**Ananya:** **3x² + 20x − 7**! **(4x² + 12x + 9) − (x² − 8x + 16) = 3x² + 20x − 7**.",
      "who": "ananya"
     },
     {
      "id": "q2",
-     "start": 689.516,
-     "end": 693.953,
+     "start": 689.943,
+     "end": 694.38,
      "cap": "**Surd:** Factorise fully **18x² − 50y²**.",
      "who": "surd"
     },
     {
      "id": "a2",
-     "start": 698.253,
-     "end": 706.211,
+     "start": 698.68,
+     "end": 706.638,
      "cap": "**Surd:** **2(3x − 5y)(3x + 5y)**! Common factor **2** first, then Difference of Two Squares!",
      "who": "surd"
     },
     {
      "id": "q3",
-     "start": 706.511,
-     "end": 713.401,
+     "start": 706.938,
+     "end": 713.828,
      "cap": "**Gradient:** Write **3x² + 12x + 5** as **a(x + p)² + q**, and state its minimum turning point.",
      "who": "grad"
     },
     {
      "id": "a3",
-     "start": 717.701,
-     "end": 725.36,
+     "start": 718.128,
+     "end": 725.787,
      "cap": "**Gradient:** **3(x + 2)² − 7**, turning point **(−2, −7)**! **3((x + 2)² − 4) + 5 = 3(x + 2)² − 12 + 5**.",
      "who": "grad"
     },
     {
      "id": "q4",
-     "start": 725.66,
-     "end": 734.257,
+     "start": 726.087,
+     "end": 734.684,
      "cap": "**Bound:** Simplify **(3x² − 12) ÷ (x² + 5x + 6)**, and give **(3 − x) ÷ (x − 3)** (for **x ≠ 3**).",
      "who": "bound"
     },
     {
      "id": "a4",
-     "start": 738.557,
-     "end": 745.576,
+     "start": 738.984,
+     "end": 746.003,
      "cap": "**Ananya:** **3(x − 2) ÷ (x + 3)** (cancel **(x + 2)**!), and **(3 − x) ÷ (x − 3) = −1**!",
      "who": "ananya"
     },
     {
      "id": "q5",
-     "start": 745.876,
-     "end": 755.092,
+     "start": 746.303,
+     "end": 755.519,
      "cap": "**Dr Tan:** Make **x** the subject of **y = (4x + 3) ÷ (x − 2)** — and write two **unrelated** odd integers.",
      "who": "dr_tan"
     },
     {
      "id": "a5",
-     "start": 759.392,
-     "end": 770.101,
+     "start": 759.819,
+     "end": 770.528,
      "cap": "**Dr Tan:** **x = (2y + 3) ÷ (y − 4)** via CFFD (**x(y − 4) = 2y + 3**), and **2m + 1** and **2n + 1**!",
      "who": "dr_tan"
     },
     {
      "id": "outro",
-     "start": 770.401,
-     "end": 777.121,
+     "start": 770.828,
+     "end": 777.548,
      "cap": "**Ananya:** How many did you ace? Head to **Practise** now for the Quick check, skill drills, and IGCSE exam questions!",
      "who": "ananya"
     },
     {
      "id": "sting1",
-     "start": 777.421,
-     "end": 787.192,
+     "start": 777.848,
+     "end": 787.619,
      "cap": "**Ananya:** Whiteboard peace offering! **(x² + 5x + 6) ÷ (x² − 4)** factored cleanly to **(x + 3) ÷ (x − 2)**, protective brackets on every minus, and **8(n + 1)** factored!",
      "who": "ananya"
     },
     {
      "id": "sting2",
-     "start": 787.492,
-     "end": 796.836,
+     "start": 787.919,
+     "end": 797.263,
      "cap": "**Gradient:** Wait… she even flipped the inside sign on **y = 2(x − 3)² − 7** to nail vertex **(3, −7)**?! Somebody call Edexcel — **Q.E.D.!**",
      "who": "grad"
     }
    ]
   }
  ],
- "total": 798.036
+ "total": 798.463
 }

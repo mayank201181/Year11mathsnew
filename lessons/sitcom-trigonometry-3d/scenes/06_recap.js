@@ -21,7 +21,7 @@ scene('recap', S => {
 
   const TRAPS = [
     ['t1', 'TRAP 1', '✗  Calculator in RAD/GRAD mode · rounding mid-working\n✓  **Check sin 30° = 0.5** first · keep exact surds in memory!'],
-    ['t2', 'TRAP 2', '✗  Depression from vertical wall · pyramid FACE using OC\n✓  **Measure from horizontal** · FACE uses edge **midpoint M (OM)**!'],
+    ['t2', 'TRAP 2', '✗  Depression from vertical wall · pyramid FACE using OC\n✓  **Measure from horizontal** · extension: a FACE uses **midpoint M (OM)**!'],
     ['t3', 'TRAP 3', '✗  Leaving acute **55.5°** when stem states “angle R is obtuse”\n✓  Subtract from **180°**:  **180° − 55.5° = 124.5°**!'],
     ['t4', 'TRAP 4', '✗  Doing 49 + 64 − 112 first · sign slip · leaving a² = 169\n✓  **BIDMAS on −2bc cos A** · negative cos adds · **√169 = 13**!'],
     ['t5', 'TRAP 5', '✗  Non-included angle in ½ab sin C · writing 65° for a bearing\n✓  **SAS included angle only** · pad 3 digits: **065°** (North at FROM)!'],

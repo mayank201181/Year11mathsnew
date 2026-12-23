@@ -13,7 +13,7 @@
     },
     series: {
       title: "Arithmetic series & quadratic sequences",
-      words: [["Arithmetic sequence", "Starts at a and adds a constant common difference d each step."], ["Arithmetic nth term", "Formula u n equals a plus n minus 1 times d."], ["Arithmetic series sum", "Half n times two a plus n minus 1 times d."], ["Valid term count n", "When solving a sum equation for n, keep only a positive integer."], ["Second difference", "Constant change between first differences in a quadratic sequence; always equals two a."], ["Quadratic nth term", "Find a from half the second difference, subtract a n squared, then add remainder."]],
+      words: [["Arithmetic sequence", "Starts at a and adds a constant common difference d each step."], ["Arithmetic nth term", "Formula u n equals a, plus d times the bracket n minus 1."], ["Arithmetic series sum", "Half n times the whole of: two a plus d times the bracket n minus 1."], ["Valid term count n", "When solving a sum equation for n, keep only a positive integer."], ["Second difference", "Constant change between first differences in a quadratic sequence; always equals two a."], ["Quadratic nth term", "Find a from half the second difference, subtract a n squared, then add remainder."]],
       qs: [
         { q: "In a quadratic sequence an² + bn + c, what does the constant second difference equal?", o: ["2a", "a", "a + b", "2b"], a: 0, e: "The constant second difference of an² + bn + c always equals 2a, so halve it to find a." },
         { q: "An arithmetic series has first term a = 6 and common difference d = 4. What is the sum of the first 10 terms, S₁₀?", o: ["210", "260", "480", "240"], a: 3, e: "Using Sₙ = (n/2)(2a + (n − 1)d), S₁₀ = 5(12 + 36) = 5 × 48 = 240." }

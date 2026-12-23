@@ -158,8 +158,8 @@ CHAPTERS = [
         "short": "Non-linear simul.",
         "lines": [
             {"id": "subonly", "who": "dr_tan",
-             "cap": "**Dr Tan:** A **non-linear simultaneous** pair mixes a straight line with **x²**, **xy**, or **y²**. Elimination fails — **always use substitution**, a **5-mark Grade 8–9** staple, just like GPS radar intersecting flight path **y = mx + c** with circle **x² + y² = r²**!",
-             "say": "A non linear simultaneous pair mixes a line with X squared, X Y, or Y squared. Elimination fails: always use substitution, a five mark Grade eight to nine staple, like G P S radar crossing a circular zone!"},
+             "cap": "**Dr Tan:** A **non-linear simultaneous** pair mixes a straight line with **x²**, **xy**, or **y²**. Elimination fails — **always use substitution**, a **5-mark Grade 8–9** staple, just like air-traffic radar intersecting flight path **y = mx + c** with circle **x² + y² = r²**!",
+             "say": "A non linear simultaneous pair mixes a line with X squared, X Y, or Y squared. Elimination fails: always use substitution, a five mark Grade eight to nine staple, like a flight path crossing a radar circle!"},
             {"id": "step12", "who": "ananya",
              "cap": "**Ananya:** Run the **5-step Grade 9 routine** on **y = 2x − 1** and **x² + y² = 29**! Step 1: isolate the easiest letter in the **linear** equation. Step 2: substitute with brackets: **x² + (2x − 1)² = 29**.",
              "say": "Run the five step Grade nine routine on Y equals two X minus one and X squared plus Y squared equals twenty nine! Isolate the linear letter first, then sub in: X squared plus two X minus one all squared equals twenty nine."},

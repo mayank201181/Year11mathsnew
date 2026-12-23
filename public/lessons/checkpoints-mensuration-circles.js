@@ -40,7 +40,7 @@
       words: [["Subtended angle", "An angle formed by lines from both ends of an arc or chord."], ["Angle at the centre", "The angle at the centre is twice the angle at the circumference."], ["Angle in a semicircle", "The angle in a semicircle subtended by a diameter is 90 degrees."], ["Same segment theorem", "Angles in the same segment are equal; never write bowtie rule."], ["Cyclic quadrilateral", "All four vertices lie on the circle; opposite angles sum to 180 degrees."], ["Arrowhead reflex trap", "Not cyclic when O is centre; minor arc angle is half the reflex angle."]],
       qs: [
         { q: "Which exact Edexcel geometric reason replaces the banned slang 'bowtie rule' when two angles stand on the same arc?", o: ["Opposite angles of a cyclic quadrilateral sum to 180°", "The angle at the centre is twice the angle at the circumference", "The angle in a semicircle is 90°", "Angles in the same segment are equal"], a: 3, e: "Always write the exact Edexcel wording 'angles in the same segment are equal' instead of informal slang like 'bowtie rule'." },
-        { q: "Points A, B and C lie on a circle with centre O, with C on the minor arc AB. If the non-reflex angle ∠AOB = 140°, what is ∠ACB?", o: ["40°", "70°", "110°", "220°"], a: 2, e: "OABC is not cyclic because O is at the centre; reflex ∠AOB = 360° − 140° = 220°, so ∠ACB = 220° ÷ 2 = 110°." }
+        { q: "Points A, B and C lie on a circle with centre O, with C on the minor arc AB. If the non-reflex angle ∠AOB = 140°, what is ∠ACB?", o: ["40°", "70°", "110°", "220°"], a: 2, e: "OACB is not cyclic because O is at the centre; reflex ∠AOB = 360° − 140° = 220°, so ∠ACB = 220° ÷ 2 = 110°." }
       ]
     },
     tangents: {

@@ -26,7 +26,7 @@ scene('recap', S => {
     ['t3', 'TRAP 3', '✗  2[(x − 3)² − 9] + 11 = 2(x − 3)² − 9 + 11   ·   2/5 → −2/5\n✓  Distribute **a**: **2(x − 3)² − 7**  ·  flip AND switch: **−5/2**!'],
     ['t4', 'TRAP 4', '✗  Ruler lines on cubics  ·  bridging k/x across x = 0  ·  (x, y) pairs\n✓  **Smooth curves**  ·  respect asymptotes  ·  **x-coordinates only**!'],
     ['t5', 'TRAP 5', '✗  f(x + 3) shifts right (+3)   ·   f(2x) multiplies x by 2\n✓  **f(x + 3)** shifts **left (−3)**  ·  **f(2x)** **divides x by 2** (s.f. 1/2)!'],
-    ['t6', 'TRAP 6', '✗  −f(x) reflects in y-axis   ·   writing “shifted left by 3”\n✓  **−f(x)** reflects in **x-axis**  ·  **“translation by column vector (−3, 0)”**!'],
+    ['t6', 'TRAP 6', '✗  −f(x) reflects in y-axis   ·   writing “shifted left by 3”\n✓  **−f(x)** reflects in **x-axis**  ·  **“translation by column vector (−3, 0)”** (stack the numbers)!'],
   ].map(([id, tab, text]) => [id, ym11Card(d.fg, text, {
     w: 710, size: 25, tab, tabCol: '#C62828', stroke: YM11.gold, boldFill: '#56D69B',
   })]);

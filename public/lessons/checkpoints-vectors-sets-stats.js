@@ -7,7 +7,7 @@
       title: "Cold open",
       words: [["Shared point", "Parallel vectors only prove points are collinear when they also share a common point."], ["Without replacement", "Taking one item out reduces the remaining total denominator by one."], ["Wide histogram bars", "Drawing equal heights for wider intervals inflates bars where data is less crowded."]],
       qs: [
-        { q: "Why does proving OQ = 3 OP alone lose the final collinearity mark?", o: ["You must also calculate the magnitude of both vectors", "Parallel vectors alone do not prove points are collinear; you must also state a shared point", "The scalar multiple must always be a fraction rather than a whole number", "Collinearity can only be proved using column vectors"], a: 1, e: "Parallel lines like railway tracks can be separate, so you must also state the shared point O to prove collinearity." },
+        { q: "Why is “OQ = 3 OP, so they are parallel” not yet a complete proof that O, P and Q are collinear?", o: ["You must also calculate the magnitude of both vectors", "Parallel vectors alone do not prove points are collinear; you must also state a shared point", "The scalar multiple must always be a fraction rather than a whole number", "Collinearity can only be proved using column vectors"], a: 1, e: "Parallel lines like railway tracks can be separate, so you must also state the shared point O to prove collinearity." },
         { q: "A bag contains 12 counters. If one counter is picked without replacement, what denominator should you use before simplifying for the second pick?", o: ["12", "10", "11", "13"], a: 2, e: "Without replacement, removing one counter leaves 11 counters in the bag, so the second pick's denominator drops from 12 to 11." }
       ]
     },

@@ -33,7 +33,7 @@ scene('sinerule', S => {
   // Why it works strip
   E('rect', { x: -340, y: 54, width: 680, height: 126, rx: 16, fill: 'rgba(30,41,59,0.88)', stroke: '#56D69B', 'stroke-width': 2.5 }, formP);
   T(formP, 0, 96, 'Why it works:  h = b sin A = a sin B  →  a / sin A = b / sin B', { size: 22, weight: 800, anchor: 'middle', fill: '#56D69B' });
-  T(formP, 0, 142, 'Used in GPS triangulation & river surveying', { size: 21, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
+  T(formP, 0, 142, 'Used in triangulation & river surveying', { size: 21, weight: 700, anchor: 'middle', fill: '#CBD5E1', font: FB });
 
   /* Panel 3: Worked Side Example (ABC: 42 deg, 73 deg, BC = 11 cm -> AC = 15.7 cm) */
   const sideP = G(d.fg);
@@ -94,7 +94,7 @@ scene('sinerule', S => {
   T(ssaPanel, -85, -96, 'Q', { size: 22, weight: 800, anchor: 'middle', fill: '#FFFFFF' });
   T(ssaPanel, -296, 76, '32°', { size: 20, weight: 800, fill: '#FFE45C' });
   T(ssaPanel, -236, -12, '14 cm', { size: 21, weight: 800, anchor: 'end', fill: '#E2E8F0' });
-  T(ssaPanel, -168, -4, '9 cm', { size: 20, weight: 800, anchor: 'end', fill: '#F06A8A' });
+  T(ssaPanel, -128, 24, '9 cm', { size: 20, weight: 800, anchor: 'start', fill: '#F06A8A' });
   T(ssaPanel, -12, 2, '9 cm', { size: 20, weight: 800, anchor: 'start', fill: '#38BDF8' });
   T(ssaPanel, -189, 116, 'R₁ (obtuse)', { size: 19, weight: 800, anchor: 'middle', fill: '#F06A8A' });
   T(ssaPanel, 19, 116, 'R₂ (acute)', { size: 19, weight: 800, anchor: 'middle', fill: '#38BDF8' });
@@ -112,7 +112,7 @@ scene('sinerule', S => {
   const oL5 = T(obtSteps, 235, 116, '= 124.5° (1 d.p.)', { size: 22, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
   // Bottom bar
-  T(ssaPanel, 0, 184, 'Scan the question for “obtuse” → ALWAYS compute 180° − θ!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ssaPanel, 0, 184, 'Sine Rule + “obtuse” in the question → use 180° − θ!', { size: 22, weight: 800, anchor: 'middle', fill: '#FFE45C' });
 
   /* Shots */
   d.shot(0, { set: 'stage', cast: { dr_tan: { x: 185, y: 495, s: 0.92, mood: 'happy' } } })

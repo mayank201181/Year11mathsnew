@@ -60,7 +60,7 @@ scene('exact', S => {
   /* Panel 3: Root Ladder Exact Values Table */
   const tbl = G(d.fg);
   E('rect', { x: -375, y: -225, width: 750, height: 450, rx: 22, fill: 'rgba(13,21,40,0.96)', stroke: YM11.gold, 'stroke-width': 4 }, tbl);
-  T(tbl, 0, -182, 'EXACT TRIG VALUES · ROOT LADDER', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(tbl, 0, -182, 'EXTRA: EXACT TRIG VALUES · ROOT LADDER', { size: 26, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   const cols = [-270, -162, -54, 54, 162, 270];
   const hdrs = ['Angle θ', '0°', '30°', '45°', '60°', '90°'];
   hdrs.forEach((h, i) => T(tbl, cols[i], -130, h, { size: 22, weight: 800, anchor: 'middle', fill: i === 0 ? '#94A3B8' : '#FFE45C' }));

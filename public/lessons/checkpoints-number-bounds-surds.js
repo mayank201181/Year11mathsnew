@@ -45,7 +45,7 @@
     },
     conjugates: {
       title: "Rationalising with conjugates",
-      words: [["Rationalising the denominator", "Rewriting a fraction so its denominator is a rational integer with no roots."], ["Conjugate", "Pair formed by flipping only the middle sign between two terms to cancel surds."], ["Difference of two squares", "A plus B times A minus B equals A squared minus B squared."], ["Dividing both numerator terms", "When cancelling a fraction, divide every term in the numerator by that factor."], ["Show clear algebraic working", "Show every conjugate multiplication and expansion step; bare calculator answers earn zero marks."]],
+      words: [["Rationalising the denominator", "Rewriting a fraction so its denominator is a rational integer with no roots."], ["Conjugate", "Pair formed by flipping only the middle sign between two terms to cancel surds."], ["Difference of two squares", "A plus B times A minus B equals A squared minus B squared."], ["Dividing both numerator terms", "When cancelling a fraction, divide every term in the numerator by that factor."], ["Show clear algebraic working", "Show every conjugate multiplication and expansion step; bare calculator answers earn one mark at most."]],
       qs: [
         { q: "To rationalise a denominator of 3 + 2√2, what conjugate should you multiply top and bottom by?", o: ["−3 − 2√2", "2√2", "3 − 2√2", "3 + 2√2"], a: 2, e: "Flip only the middle sign to get the conjugate 3 − 2√2, so (3 + 2√2)(3 − 2√2) = 9 − 8 = 1." },
         { q: "Rationalise the denominator and simplify 8 ÷ (3 − √5).", o: ["6 − 2√5", "6 + 8√5", "24 + 8√5", "6 + 2√5"], a: 3, e: "Multiply top and bottom by 3 + √5 to get 8(3 + √5) ÷ (9 − 5) = 8(3 + √5) ÷ 4 = 2(3 + √5) = 6 + 2√5." }

@@ -43,20 +43,20 @@ scene('beargraphs', S => {
   E('rect', { x: -375, y: -225, width: 750, height: 450, rx: 22, fill: 'rgba(13,21,40,0.96)', stroke: YM11.teal, 'stroke-width': 4 }, ferryP);
   T(ferryP, 0, -182, 'PARALLEL NORTH LINES & FERRY JOURNEY', { size: 25, weight: 800, anchor: 'middle', fill: '#FFE45C' });
   // Map vertices on left: A(-290, 96), B(-125, -42), C(-88, 128)
-  E('polygon', { points: '-290,96 -125,-42 -88,128', fill: 'rgba(20,184,166,0.18)', stroke: '#14B8A6', 'stroke-width': 3.5, 'stroke-linejoin': 'round' }, ferryP);
+  E('polygon', { points: '-290,8 -194,-72 -159,125', fill: 'rgba(20,184,166,0.18)', stroke: '#14B8A6', 'stroke-width': 3.5, 'stroke-linejoin': 'round' }, ferryP);
   // Parallel North arrows at A and B
-  arrow(ferryP, -290, 96, -290, -48, { color: '#FFE45C', width: 3.5, head: 12 });
-  T(ferryP, -290, -60, 'N', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  arrow(ferryP, -125, -42, -125, -142, { color: '#FFE45C', width: 3.5, head: 12 });
-  T(ferryP, -125, -152, 'N', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
-  T(ferryP, -310, 108, 'A', { size: 22, weight: 800, fill: '#FFFFFF' });
-  T(ferryP, -108, -42, 'B', { size: 22, weight: 800, fill: '#FFFFFF' });
-  T(ferryP, -72, 138, 'C', { size: 22, weight: 800, fill: '#FFFFFF' });
-  T(ferryP, -270, 44, '050°', { size: 19, weight: 800, fill: '#38BDF8' });
-  T(ferryP, -228, -8, '10 km', { size: 19, weight: 800, anchor: 'end', fill: '#E2E8F0' });
-  T(ferryP, -86, 46, '16 km', { size: 19, weight: 800, fill: '#E2E8F0' });
-  T(ferryP, -162, 6, '60°', { size: 21, weight: 800, fill: '#F06A8A' });
-  T(ferryP, -196, 136, 'AC = 14 km', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B' });
+  arrow(ferryP, -290, 8, -290, -98, { color: '#FFE45C', width: 3.5, head: 12 });
+  T(ferryP, -290, -108, 'N', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  arrow(ferryP, -194, -72, -194, -142, { color: '#FFE45C', width: 3.5, head: 12 });
+  T(ferryP, -194, -152, 'N', { size: 20, weight: 800, anchor: 'middle', fill: '#FFE45C' });
+  T(ferryP, -312, 20, 'A', { size: 22, weight: 800, fill: '#FFFFFF' });
+  T(ferryP, -178, -70, 'B', { size: 22, weight: 800, fill: '#FFFFFF' });
+  T(ferryP, -144, 134, 'C', { size: 22, weight: 800, fill: '#FFFFFF' });
+  T(ferryP, -284, -48, '050°', { size: 19, weight: 800, fill: '#38BDF8' });
+  T(ferryP, -226, 2, '10 km', { size: 19, weight: 800, anchor: 'middle', fill: '#E2E8F0' });
+  T(ferryP, -160, 42, '16 km', { size: 19, weight: 800, fill: '#E2E8F0' });
+  T(ferryP, -207, -30, '60°', { size: 19, weight: 800, anchor: 'middle', fill: '#F06A8A' });
+  T(ferryP, -266, 104, 'AC = 14 km', { size: 20, weight: 800, anchor: 'middle', fill: '#56D69B' });
 
   // Right-side working cards
   const backBox = G(ferryP); tr(backBox, 180, -64);
@@ -87,10 +87,11 @@ scene('beargraphs', S => {
     E('line', { x1: x, y1: 0, x2: x, y2: 12, stroke: '#CBD5E1', 'stroke-width': 2 }, graphP);
     if (deg > 0) T(graphP, x, 34, `${deg}°`, { size: 19, weight: 800, anchor: 'middle', fill: '#CBD5E1' });
   });
-  T(graphP, -296, gy(1) + 7, '+1', { size: 19, weight: 800, anchor: 'end', fill: '#94A3B8' });
-  T(graphP, -296, gy(-1) + 7, '−1', { size: 19, weight: 800, anchor: 'end', fill: '#94A3B8' });
-  E('line', { x1: -280, y1: gy(1), x2: 280, y2: gy(1), stroke: '#334155', 'stroke-width': 1.5, 'stroke-dasharray': '5 5' }, graphP);
-  E('line', { x1: -280, y1: gy(-1), x2: 280, y2: gy(-1), stroke: '#334155', 'stroke-width': 1.5, 'stroke-dasharray': '5 5' }, graphP);
+  const unitG = G(graphP);
+  T(unitG, -296, gy(1) + 7, '+1', { size: 19, weight: 800, anchor: 'end', fill: '#94A3B8' });
+  T(unitG, -296, gy(-1) + 7, '−1', { size: 19, weight: 800, anchor: 'end', fill: '#94A3B8' });
+  E('line', { x1: -280, y1: gy(1), x2: 280, y2: gy(1), stroke: '#334155', 'stroke-width': 1.5, 'stroke-dasharray': '5 5' }, unitG);
+  E('line', { x1: -280, y1: gy(-1), x2: 280, y2: gy(-1), stroke: '#334155', 'stroke-width': 1.5, 'stroke-dasharray': '5 5' }, unitG);
 
   // Build exact sin & cos paths
   let dSin = '', dCos = '';
@@ -131,6 +132,10 @@ scene('beargraphs', S => {
     }
     return E('path', { d: s, fill: 'none', stroke: '#F5B731', 'stroke-width': 4.5, 'stroke-linecap': 'round' }, tanG);
   };
+  [1, -1].forEach(v => {
+    E('line', { x1: -280, y1: gyTan(v), x2: 280, y2: gyTan(v), stroke: '#334155', 'stroke-width': 1.5, 'stroke-dasharray': '5 5' }, tanG);
+    T(tanG, -296, gyTan(v) + 7, v > 0 ? '+1' : '−1', { size: 19, weight: 800, anchor: 'end', fill: '#94A3B8' });
+  });
   tanSeg(0, 74); tanSeg(106, 254); tanSeg(286, 360);
   // Asymptotes at 90 and 270
   [90, 270].forEach(deg => {
@@ -184,7 +189,8 @@ scene('beargraphs', S => {
     d.upd(t);
     op(ferryCalc, P(t, at('ferry') + 0.1, 0.35, pop));
 
-    // Trig graphs mode switching
+    // Trig graphs mode switching (the ±1 marks for sin and cos do not fit the tan scale)
+    op(unitG, t < at('tanw') ? 1 : 0);
     if (t < at('sinw')) {
       setText(gTitle, 'TRIG GRAPHS ON 0° ≤ x ≤ 360°');
       setText(gFoot, 'sin x (blue) & cos x (pink) · Period 360° · Range −1 ≤ y ≤ 1');
